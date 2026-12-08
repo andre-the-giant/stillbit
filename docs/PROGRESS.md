@@ -41,3 +41,8 @@ Each finished step adds 3 lines here. Run `xcodegen generate` after pulling.
 1. Rules tab › Daily limits: add a 5-minute limit on a list with one app you can use freely.
 2. Use that app for about 5 minutes. It gets shielded and the card shows "Used up at …" with a Blocking badge (StillBit can be closed).
 3. The next morning, the app is free again. On iOS older than 17.4, usage counts only from when the limit was created.
+
+## Step 9: strict mode
+1. Settings › Strict mode: the warning screen lists the costs; turn it on by holding the button about 1.5 s (letting go early resets it).
+2. Start a 15-min focus: there's no End button, only "+15 min". During a strict schedule, its switch and editor are locked, and the list editor refuses to remove apps.
+3. Try to turn strict mode off while something is blocking: you get an explanation. Once the block ends, it turns off normally.

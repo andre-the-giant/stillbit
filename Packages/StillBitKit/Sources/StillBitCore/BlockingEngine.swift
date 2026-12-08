@@ -40,6 +40,26 @@ public final class BlockingEngine: Sendable {
         StrictPolicy(state: store.loadState(), activeSources: store.appliedSources, now: now(), calendar: calendar)
     }
 
+    // MARK: Strict mode
+
+    /// Turning strict mode on applies at once, to the running session too.
+    /// It can only be turned off when nothing is blocking.
+    public func setStrictMode(_ on: Bool) throws(BlockingError) {
+        var settings = store.settings
+        guard settings.strictMode != on else { return }
+        if !on {
+            reconcile()
+            guard policy().canTurnOffStrictMode else { throw .forbiddenByStrictMode }
+        }
+        settings.strictMode = on
+        store.settings = settings
+        if on, var session = store.session, session.isRunning(at: now()) {
+            session.isStrict = true
+            store.session = session
+        }
+        reconcile()
+    }
+
     // MARK: Focus session
 
     @discardableResult

@@ -221,6 +221,16 @@
         }
       }
     },
+    "About": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "À propos"
+          }
+        }
+      }
+    },
     "Add 15 minutes": {
       "localizations": {
         "fr": {
@@ -271,12 +281,32 @@
         }
       }
     },
+    "Allowed": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autorisé"
+          }
+        }
+      }
+    },
     "Apps, categories and websites": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Apps, catégories et sites web"
+          }
+        }
+      }
+    },
+    "Before you turn on strict mode": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avant d'activer le mode strict"
           }
         }
       }
@@ -347,6 +377,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Annuler"
+          }
+        }
+      }
+    },
+    "Change": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifier"
           }
         }
       }
@@ -487,6 +527,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Limites quotidiennes"
+          }
+        }
+      }
+    },
+    "Daily total is off": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total du jour désactivé"
+          }
+        }
+      }
+    },
+    "Daily total is on": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total du jour activé"
           }
         }
       }
@@ -761,6 +821,16 @@
         }
       }
     },
+    "Hold to turn on strict mode": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maintenez pour activer le mode strict"
+          }
+        }
+      }
+    },
     "How StillBit works": {
       "localizations": {
         "fr": {
@@ -777,6 +847,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dans la liste, sélectionnez toutes les catégories."
+          }
+        }
+      }
+    },
+    "iOS always lets you remove StillBit's Screen Time access in Settings, or delete the app, and either lifts every block. Strict mode stops impulses; it can't lock you out of your own iPhone.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS vous laisse toujours retirer l'accès de StillBit à Temps d'écran dans Réglages, ou supprimer l'app, et chacune de ces actions lève tous les blocages. Le mode strict freine les impulsions ; il ne peut pas vous enfermer hors de votre propre iPhone."
           }
         }
       }
@@ -951,6 +1031,26 @@
         }
       }
     },
+    "Not allowed": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non autorisé"
+          }
+        }
+      }
+    },
+    "Not now": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas maintenant"
+          }
+        }
+      }
+    },
     "Nothing selected yet.": {
       "localizations": {
         "fr": {
@@ -981,6 +1081,16 @@
         }
       }
     },
+    "On. Running blocks can't be cancelled, shortened or unlocked.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activé. Les blocages en cours ne peuvent être ni annulés, ni raccourcis, ni débloqués."
+          }
+        }
+      }
+    },
     "Open Settings": {
       "localizations": {
         "fr": {
@@ -1007,6 +1117,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Payé une fois. Pas de compte, pas de pub, aucun pistage. Tout reste sur votre iPhone."
+          }
+        }
+      }
+    },
+    "Paid once. No subscription, no account, no ads, no tracking. Everything you set up stays on this iPhone.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Payé une fois. Pas d'abonnement, pas de compte, pas de pub, aucun pistage. Tous vos réglages restent sur cet iPhone."
           }
         }
       }
@@ -1081,6 +1201,16 @@
         }
       }
     },
+    "Screen Time access": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accès à Temps d'écran"
+          }
+        }
+      }
+    },
     "Screen Time access is off": {
       "localizations": {
         "fr": {
@@ -1131,6 +1261,16 @@
         }
       }
     },
+    "Shows your approximate screen time today in the widget, to the nearest 15 minutes. Select every category to count everything.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Affiche votre temps d'écran approximatif du jour dans le widget, à 15 minutes près. Sélectionnez toutes les catégories pour tout compter."
+          }
+        }
+      }
+    },
     "Skip for now": {
       "localizations": {
         "fr": {
@@ -1147,6 +1287,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Réseaux sociaux"
+          }
+        }
+      }
+    },
+    "Something is blocking right now. You can turn strict mode off once every session, schedule and limit has ended.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un blocage est en cours. Vous pourrez désactiver le mode strict quand toutes les sessions, tous les horaires et toutes les limites seront terminés."
           }
         }
       }
@@ -1261,6 +1411,16 @@
         }
       }
     },
+    "Strict mode": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mode strict"
+          }
+        }
+      }
+    },
     "Strict mode is on": {
       "localizations": {
         "fr": {
@@ -1277,6 +1437,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "Le mode strict est activé. Ce blocage ne peut pas être allégé avant sa fin."
+          }
+        }
+      }
+    },
+    "Strict mode itself can only be turned off when nothing is blocking.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le mode strict lui-même ne peut être désactivé que lorsque rien ne bloque."
+          }
+        }
+      }
+    },
+    "Strict mode makes your blocks hold when willpower doesn't. Here is what you give up:": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le mode strict fait tenir vos blocages quand la volonté flanche. Voici ce à quoi vous renoncez :"
+          }
+        }
+      }
+    },
+    "Strict mode stays on for now": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le mode strict reste activé pour l'instant"
           }
         }
       }
@@ -1331,6 +1521,16 @@
         }
       }
     },
+    "The blocking screen has no unlock button, only “Close app”.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'écran de blocage n'a pas de bouton de déblocage, seulement « Fermer l'app »."
+          }
+        }
+      }
+    },
     "This list already has a daily limit.": {
       "localizations": {
         "fr": {
@@ -1361,6 +1561,16 @@
         }
       }
     },
+    "To be honest with you": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En toute honnêteté"
+          }
+        }
+      }
+    },
     "Today": {
       "localizations": {
         "fr": {
@@ -1377,6 +1587,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Réessayer"
+          }
+        }
+      }
+    },
+    "Turn off": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Désactiver"
+          }
+        }
+      }
+    },
+    "Turn on": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activer"
           }
         }
       }
@@ -1411,6 +1641,16 @@
         }
       }
     },
+    "Version %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version %@"
+          }
+        }
+      }
+    },
     "Video": {
       "localizations": {
         "fr": {
@@ -1441,12 +1681,52 @@
         }
       }
     },
+    "When on, running blocks can't be cancelled, shortened or unlocked from StillBit or the blocking screen.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une fois activé, les blocages en cours ne peuvent être ni annulés, ni raccourcis, ni débloqués depuis StillBit ou l'écran de blocage."
+          }
+        }
+      }
+    },
+    "While a schedule or limit is blocking, you can't turn it off, edit it, or remove apps from its lists.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tant qu'un horaire ou une limite bloque, vous ne pouvez ni le désactiver, ni le modifier, ni retirer des apps de ses listes."
+          }
+        }
+      }
+    },
+    "Widget": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Widget"
+          }
+        }
+      }
+    },
     "Work hours": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Heures de travail"
+          }
+        }
+      }
+    },
+    "You can't end or shorten a focus session once it starts. You can still make it longer.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous ne pouvez ni terminer ni raccourcir une session focus une fois lancée. Vous pouvez toujours la prolonger."
           }
         }
       }

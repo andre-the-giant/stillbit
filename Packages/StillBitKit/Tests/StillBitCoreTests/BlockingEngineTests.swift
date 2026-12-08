@@ -254,3 +254,48 @@ import Testing
         #expect(h.store.widget?.activeKind == nil)
     }
 }
+
+@Suite struct StrictModeEngineTests {
+    @Test func turningOnMakesTheRunningSessionStrict() throws {
+        let h = Harness()
+        let list = h.addList()
+        try h.engine.startSession(listIDs: [list.id], minutes: 30)
+        try h.engine.setStrictMode(true)
+        #expect(h.store.session?.isStrict == true)
+        #expect(throws: BlockingError.forbiddenByStrictMode) { try h.engine.endSession() }
+    }
+
+    @Test func cannotTurnOffWhileBlockingButCanAfterwards() throws {
+        let h = Harness()
+        let list = h.addList()
+        try h.engine.setStrictMode(true)
+        try h.engine.startSession(listIDs: [list.id], minutes: 15)
+        #expect(throws: BlockingError.forbiddenByStrictMode) { try h.engine.setStrictMode(false) }
+        #expect(h.store.settings.strictMode)
+        h.clock.advance(minutes: 16)
+        try h.engine.setStrictMode(false)
+        #expect(!h.store.settings.strictMode)
+    }
+
+    @Test func strictModeProtectsActiveSchedulesFromBreaks() throws {
+        let h = Harness()
+        let list = h.addList()
+        let s = Schedule(name: "Work", listIDs: [list.id], weekdays: Weekday.everyDay, start: .init(hour: 9, minute: 0), end: .init(hour: 17, minute: 0))
+        h.store.schedules = [s]
+        try h.engine.syncMonitoring()
+        try h.engine.setStrictMode(true)
+        #expect(throws: BlockingError.forbiddenByStrictMode) { try h.engine.startBreak() }
+        #expect(h.shields.sources == [.schedule(s.id)])
+        #expect(h.store.widget?.isStrict == true)
+    }
+
+    @Test func breakStartedBeforeStrictKeepsStrictSourcesShielded() throws {
+        let h = Harness()
+        let list = h.addList()
+        try h.engine.startSession(listIDs: [list.id], minutes: 60)
+        try h.engine.startBreak()
+        #expect(h.shields.sources.isEmpty)
+        try h.engine.setStrictMode(true) // session becomes strict: the break no longer lifts it
+        #expect(h.shields.sources == [.session])
+    }
+}

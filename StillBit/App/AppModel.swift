@@ -198,6 +198,12 @@ final class AppModel {
         perform { try engine.syncMonitoring() }
     }
 
+    // MARK: Strict mode
+
+    func setStrictMode(_ on: Bool) {
+        perform { try engine.setStrictMode(on) }
+    }
+
     // MARK: Helpers
 
     /// Runs an engine action, records its error, and refreshes the state.

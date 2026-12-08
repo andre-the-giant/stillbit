@@ -138,3 +138,64 @@ public struct StillMark: View {
         .accessibilityHidden(true)
     }
 }
+
+// MARK: Hold to confirm
+
+/// A primary button that must be held for `duration` seconds. The fill shows progress;
+/// letting go early resets it. VoiceOver users confirm with a regular activation.
+public struct HoldToConfirmButton: View {
+    let title: LocalizedStringKey
+    let duration: Double
+    let action: () -> Void
+
+    @State private var progress: CGFloat = 0
+    @State private var holding = false
+    @State private var done = false
+    @GestureState private var pressing = false
+
+    public init(_ title: LocalizedStringKey, duration: Double = 1.6, action: @escaping () -> Void) {
+        self.title = title; self.duration = duration; self.action = action
+    }
+
+    public var body: some View {
+        ZStack(alignment: .leading) {
+            Capsule().fill(Theme.accent.opacity(0.25))
+            GeometryReader { geo in
+                Capsule().fill(Theme.accent)
+                    .frame(width: max(geo.size.height, geo.size.width * progress))
+                    .opacity(progress > 0 ? 1 : 0)
+            }
+            Text(title)
+                .font(.headline)
+                .foregroundStyle(progress > 0.5 ? Theme.onAccent : Theme.ink)
+                .frame(maxWidth: .infinity)
+        }
+        .frame(minHeight: 54)
+        .contentShape(.capsule)
+        .scaleEffect(pressing ? 0.98 : 1)
+        .animation(Theme.Motion.snappy, value: pressing)
+        .gesture(
+            LongPressGesture(minimumDuration: duration)
+                .updating($pressing) { value, state, _ in state = value }
+                .onEnded { _ in finish() }
+        )
+        .onChange(of: pressing) { _, isPressing in
+            if isPressing {
+                withAnimation(.linear(duration: duration)) { progress = 1 }
+            } else if !done {
+                withAnimation(Theme.Motion.exit) { progress = 0 }
+            }
+        }
+        .sensoryFeedback(.impact(weight: .heavy), trigger: done) { _, new in new }
+        .accessibilityElement()
+        .accessibilityLabel(Text(title))
+        .accessibilityAddTraits(.isButton)
+        .accessibilityAction { finish() }
+    }
+
+    private func finish() {
+        done = true
+        progress = 1
+        action()
+    }
+}
