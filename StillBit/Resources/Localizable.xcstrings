@@ -1,6 +1,26 @@
 {
   "sourceLanguage": "en",
   "strings": {
+    "%@ enabled": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ activé"
+          }
+        }
+      }
+    },
+    "%@ · %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$@"
+          }
+        }
+      }
+    },
     "%lld apps": {
       "localizations": {
         "en": {
@@ -171,6 +191,16 @@
         }
       }
     },
+    "A schedule must last at least 15 minutes.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un horaire doit durer au moins 15 minutes."
+          }
+        }
+      }
+    },
     "Add 15 minutes": {
       "localizations": {
         "fr": {
@@ -301,12 +331,32 @@
         }
       }
     },
+    "Choose at least one day.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisissez au moins un jour."
+          }
+        }
+      }
+    },
     "Choose at least one list with apps in it.": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Choisissez au moins une liste qui contient des apps."
+          }
+        }
+      }
+    },
+    "Choose at least one list.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisissez au moins une liste."
           }
         }
       }
@@ -361,6 +411,16 @@
         }
       }
     },
+    "Create this schedule": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Créer cet horaire"
+          }
+        }
+      }
+    },
     "Daily limit reached": {
       "localizations": {
         "fr": {
@@ -371,12 +431,32 @@
         }
       }
     },
+    "Days": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jours"
+          }
+        }
+      }
+    },
     "Delete list": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Supprimer la liste"
+          }
+        }
+      }
+    },
+    "Delete schedule": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer l'horaire"
           }
         }
       }
@@ -401,6 +481,16 @@
         }
       }
     },
+    "e.g. Deep work": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ex. Travail concentré"
+          }
+        }
+      }
+    },
     "e.g. Social media": {
       "localizations": {
         "fr": {
@@ -417,6 +507,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Modifier la liste"
+          }
+        }
+      }
+    },
+    "Edit schedule": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifier l'horaire"
           }
         }
       }
@@ -457,6 +557,46 @@
           "stringUnit": {
             "state": "translated",
             "value": "Terminer cette session focus ?"
+          }
+        }
+      }
+    },
+    "Ends": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fin"
+          }
+        }
+      }
+    },
+    "Ends the next day.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se termine le lendemain."
+          }
+        }
+      }
+    },
+    "Evening": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Soirée"
+          }
+        }
+      }
+    },
+    "Every day": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tous les jours"
           }
         }
       }
@@ -621,6 +761,16 @@
         }
       }
     },
+    "New schedule": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouvel horaire"
+          }
+        }
+      }
+    },
     "News": {
       "localizations": {
         "fr": {
@@ -631,12 +781,32 @@
         }
       }
     },
+    "Night": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuit"
+          }
+        }
+      }
+    },
     "No focus session is running.": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Aucune session focus en cours."
+          }
+        }
+      }
+    },
+    "No list": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune liste"
           }
         }
       }
@@ -667,6 +837,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "OK"
+          }
+        }
+      }
+    },
+    "On": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activé"
           }
         }
       }
@@ -721,6 +901,16 @@
         }
       }
     },
+    "Recurring blocks on the days and hours you choose.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Des blocages récurrents, aux jours et heures de votre choix."
+          }
+        }
+      }
+    },
     "Rules": {
       "localizations": {
         "fr": {
@@ -737,6 +927,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Enregistrer"
+          }
+        }
+      }
+    },
+    "Schedules": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Horaires"
           }
         }
       }
@@ -841,6 +1041,16 @@
         }
       }
     },
+    "Starts": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Début"
+          }
+        }
+      }
+    },
     "Stats": {
       "localizations": {
         "fr": {
@@ -941,6 +1151,16 @@
         }
       }
     },
+    "Strict mode: this schedule is blocking right now and can't be changed until it ends.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mode strict : cet horaire bloque en ce moment et ne peut pas être modifié avant sa fin."
+          }
+        }
+      }
+    },
     "Strict mode: this session can't be ended early.": {
       "localizations": {
         "fr": {
@@ -981,6 +1201,16 @@
         }
       }
     },
+    "Time": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heure"
+          }
+        }
+      }
+    },
     "Today": {
       "localizations": {
         "fr": {
@@ -1017,6 +1247,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "Vidéo"
+          }
+        }
+      }
+    },
+    "Weekdays": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En semaine"
+          }
+        }
+      }
+    },
+    "Weekends": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le week-end"
+          }
+        }
+      }
+    },
+    "Work hours": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heures de travail"
           }
         }
       }

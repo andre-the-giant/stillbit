@@ -32,3 +32,39 @@ enum DurationText {
         Duration.seconds(m * 60).formatted(.units(allowed: [.hours, .minutes], width: .abbreviated))
     }
 }
+
+enum TimeText {
+    static func time(_ t: TimeOfDay, calendar: Calendar = .current) -> String {
+        let date = calendar.date(bySettingHour: t.hour, minute: t.minute, second: 0, of: .now) ?? .now
+        return date.formatted(.dateTime.hour().minute())
+    }
+
+    /// "09:00 – 17:00"
+    static func range(_ start: TimeOfDay, _ end: TimeOfDay) -> String {
+        "\(time(start)) – \(time(end))"
+    }
+
+    static func date(_ t: TimeOfDay, calendar: Calendar = .current) -> Date {
+        calendar.date(bySettingHour: t.hour, minute: t.minute, second: 0, of: .now) ?? .now
+    }
+}
+
+enum WeekdayText {
+    static func short(_ d: Weekday, calendar: Calendar = .current) -> String {
+        calendar.shortStandaloneWeekdaySymbols[d.rawValue - 1]
+    }
+    static func veryShort(_ d: Weekday, calendar: Calendar = .current) -> String {
+        calendar.veryShortStandaloneWeekdaySymbols[d.rawValue - 1]
+    }
+    static func full(_ d: Weekday, calendar: Calendar = .current) -> String {
+        calendar.standaloneWeekdaySymbols[d.rawValue - 1]
+    }
+
+    /// "Every day", "Weekdays", "Weekends" or "Mon, Wed, Fri".
+    static func summary(_ days: Set<Weekday>, calendar: Calendar = .current) -> String {
+        if days == Weekday.everyDay { return String(localized: "Every day") }
+        if days == Weekday.weekdays { return String(localized: "Weekdays") }
+        if days == Weekday.weekend { return String(localized: "Weekends") }
+        return Weekday.ordered(for: calendar).filter(days.contains).map { short($0, calendar: calendar) }.joined(separator: ", ")
+    }
+}

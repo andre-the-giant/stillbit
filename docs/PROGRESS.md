@@ -31,3 +31,8 @@ Each finished step adds 3 lines here. Run `xcodegen generate` after pulling.
 1. Today tab: choose 15 min and a list, Start. The card turns into a countdown ring, and opening a blocked app shows the system shield (custom design comes in step 10).
 2. Tap "+ 15 min" (the end time moves), then End → confirm. The apps open again right away.
 3. Start a 15-min session and leave it alone: when it ends, the apps unlock even with StillBit closed, and the card is back to "Focus now".
+
+## Step 7: schedules
+1. Rules tab: tap the "Work hours" template, set it to start 2 minutes from now and end 17 minutes later, Save. When the start time comes, the apps are blocked, even with StillBit closed.
+2. Create an overnight schedule (22:30 → 07:00) on today's weekday only. It shows "Ends the next day" and blocks only from tonight.
+3. Turn a schedule off with its switch while it's blocking (strict mode off): the apps open again within seconds.

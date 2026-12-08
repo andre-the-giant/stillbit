@@ -35,6 +35,5 @@ struct MainView: View {
 }
 
 // Placeholders, replaced feature by feature.
-struct RulesView: View { var body: some View { Color.clear.stillBackground().navigationTitle("Rules") } }
 struct StatsView: View { var body: some View { Color.clear.stillBackground().navigationTitle("Stats") } }
 struct SettingsView: View { var body: some View { Color.clear.stillBackground().navigationTitle("Settings") } }

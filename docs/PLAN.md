@@ -153,7 +153,7 @@ Each step: build → test → commit → 3-line "test on your phone" summary →
 - [x] 4. Onboarding + authorization (+ refusal path)
 - [x] 5. Block lists (FamilyActivityPicker, several named lists)
 - [x] 6. Focus session now
-- [ ] 7. Schedules (+ ScheduleRule tests)
+- [x] 7. Schedules (+ ScheduleRule tests)
 - [ ] 8. Daily limits (+ LimitRule tests)
 - [ ] 9. Strict mode (+ StrictPolicy tests, the warning screen before turning it on)
 - [ ] 10. Blocking screen (ShieldConfig + ShieldAction)

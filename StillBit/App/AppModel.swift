@@ -120,6 +120,40 @@ final class AppModel {
         perform { try engine.endSession() }
     }
 
+    // MARK: Schedules
+
+    var sortedSchedules: [Schedule] { state.schedules.sorted { ($0.start, $0.name) < ($1.start, $1.name) } }
+
+    /// Inserts or updates a schedule. Returns false if it was refused.
+    @discardableResult
+    func saveSchedule(_ schedule: Schedule) -> Bool {
+        let existing = store.schedules.first { $0.id == schedule.id }
+        if let existing, existing != schedule, !policy.canWeakenSchedule(schedule.id) {
+            lastError = .forbiddenByStrictMode; return false
+        }
+        let enablingNew = schedule.isEnabled && !(existing?.isEnabled ?? false)
+        if enablingNew, !ActivityBudget.canEnableAnother(schedules: store.schedules, limits: store.limits) {
+            lastError = .activityLimitReached; return false
+        }
+        var all = store.schedules
+        if let i = all.firstIndex(where: { $0.id == schedule.id }) { all[i] = schedule } else { all.append(schedule) }
+        store.schedules = all
+        perform { try engine.syncMonitoring() }
+        return true
+    }
+
+    func setSchedule(_ id: UUID, enabled: Bool) {
+        guard var s = store.schedules.first(where: { $0.id == id }) else { return }
+        s.isEnabled = enabled
+        saveSchedule(s)
+    }
+
+    func deleteSchedule(_ id: UUID) {
+        guard policy.canWeakenSchedule(id) else { lastError = .forbiddenByStrictMode; return }
+        store.schedules.removeAll { $0.id == id }
+        perform { try engine.syncMonitoring() }
+    }
+
     // MARK: Helpers
 
     /// Runs an engine action, records its error, and refreshes the state.
