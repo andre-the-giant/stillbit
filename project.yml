@@ -44,6 +44,11 @@ targets:
       - target: StillBitShieldConfig
       - target: StillBitShieldAction
       - target: StillBitReport
+        # ExtensionKit extension: copied into StillBit.app/Extensions (relative to the app bundle,
+        # so the archive's validation finds it where it expects).
+        copy:
+          destination: wrapper
+          subpath: Extensions
       - target: StillBitWidget
     info:
       path: StillBit/Info.plist
