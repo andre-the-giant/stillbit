@@ -6,7 +6,7 @@ A calm, honest Screen Time blocker for iPhone. Paid once: no subscription, no ac
 - Apple frameworks only: FamilyControls, ManagedSettings, ManagedSettingsUI, DeviceActivity, WidgetKit
 - English and French
 
-See [docs/PLAN.md](docs/PLAN.md) for architecture and roadmap, [docs/DESIGN.md](docs/DESIGN.md) for the design system, [docs/PROGRESS.md](docs/PROGRESS.md) for what to test on the iPhone, [docs/ENTITLEMENTS.md](docs/ENTITLEMENTS.md) for bundle IDs and entitlements, and [docs/PRIVACY.md](docs/PRIVACY.md) for the privacy policy.
+See [docs/RELEASE.md](docs/RELEASE.md) to publish on the App Store, [docs/PLAN.md](docs/PLAN.md) for architecture and roadmap, [docs/DESIGN.md](docs/DESIGN.md) for the design system, [docs/PROGRESS.md](docs/PROGRESS.md) for what to test on the iPhone, [docs/ENTITLEMENTS.md](docs/ENTITLEMENTS.md) for bundle IDs and entitlements, and [docs/PRIVACY.md](docs/PRIVACY.md) for the privacy policy.
 
 ## Requirements
 
