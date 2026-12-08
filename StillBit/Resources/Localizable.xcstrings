@@ -1571,6 +1571,16 @@
         }
       }
     },
+    "Opens our website in Safari.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvre notre site dans Safari."
+          }
+        }
+      }
+    },
     "Optional. Select all apps and categories once, and StillBit will show your approximate screen time today, to the nearest 15 minutes.": {
       "localizations": {
         "fr": {
@@ -2407,6 +2417,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Vidéo"
+          }
+        }
+      }
+    },
+    "We develop apps with respect for your privacy. No tracking shit.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nous développons des apps qui respectent votre vie privée. Pas de pistage à la con."
           }
         }
       }

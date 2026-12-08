@@ -145,6 +145,8 @@ struct SettingsView: View {
         }
     }
 
+    private static let website = URL(string: "https://yourwebsquad.com")!
+
     private var aboutCard: some View {
         VStack(alignment: .leading, spacing: Theme.Space.s) {
             SectionLabel("About")
@@ -161,6 +163,27 @@ struct SettingsView: View {
                     .font(.subheadline)
                     .foregroundStyle(Theme.inkSecondary)
                     .fixedSize(horizontal: false, vertical: true)
+                Divider().overlay(Theme.hairline)
+                VStack(alignment: .leading, spacing: Theme.Space.s) {
+                    Image("YourWebSquadLogo")
+                        .resizable()
+                        .scaledToFit()
+                        .frame(height: 30)
+                        .accessibilityLabel(Text(verbatim: "Your Web Squad"))
+                    Text("We develop apps with respect for your privacy. No tracking shit.")
+                        .font(.subheadline)
+                        .foregroundStyle(Theme.ink)
+                        .fixedSize(horizontal: false, vertical: true)
+                    Link(destination: Self.website) {
+                        Label {
+                            Text(verbatim: "yourwebsquad.com")
+                        } icon: {
+                            Image(systemName: "arrow.up.right")
+                        }
+                    }
+                    .buttonStyle(.stillQuiet)
+                    .accessibilityHint(Text("Opens our website in Safari."))
+                }
                 Divider().overlay(Theme.hairline)
                 Text("Photos from Unsplash by \(BackdropCatalog.photographers.formatted(.list(type: .and))).")
                     .font(.footnote)
