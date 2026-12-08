@@ -56,3 +56,8 @@ Each finished step adds 3 lines here. Run `xcodegen generate` after pulling.
 1. Today tab: the bottom card shows today's screen time and your top 3 apps (with icons) after a few minutes of normal use.
 2. Stats tab: "7 days" shows a bar chart (today in full brass), the total, the daily average and top apps; "Today" shows the top 10 and pickups.
 3. VoiceOver on the chart reads each day and its duration. Note: the first report can take a few seconds to appear, since iOS computes it.
+
+## Step 12: widget
+1. Add the StillBit widget (small and medium) to the Home Screen. With nothing running, it shows the next schedule or "Nothing scheduled".
+2. Start a focus session: within a few seconds the widget shows "Focus", the list name and a live countdown (a lock icon in strict mode).
+3. With the daily total on (Settings › Widget), the total rises in 15-minute steps as you use the phone ("≈ 1 hr 15 min").

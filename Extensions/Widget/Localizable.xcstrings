@@ -1,12 +1,142 @@
 {
   "sourceLanguage": "en",
   "strings": {
+    "Daily limit": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limite quotidienne"
+          }
+        }
+      }
+    },
+    "Focus": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Focus"
+          }
+        }
+      }
+    },
+    "Next": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ensuite"
+          }
+        }
+      }
+    },
+    "No block": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun blocage"
+          }
+        }
+      }
+    },
+    "Nothing scheduled": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rien de prévu"
+          }
+        }
+      }
+    },
+    "Schedule": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Horaire"
+          }
+        }
+      }
+    },
+    "Screen time today": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Temps d'écran aujourd'hui"
+          }
+        }
+      }
+    },
+    "Social media": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réseaux sociaux"
+          }
+        }
+      }
+    },
     "StillBit": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "StillBit"
+          }
+        }
+      }
+    },
+    "Today's screen time and the current block.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le temps d'écran du jour et le blocage en cours."
+          }
+        }
+      }
+    },
+    "Turn on the daily total in StillBit settings.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activez le total du jour dans les réglages de StillBit."
+          }
+        }
+      }
+    },
+    "until %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "jusqu'à %@"
+          }
+        }
+      }
+    },
+    "≈ %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "≈ %@"
+          }
+        }
+      }
+    },
+    "≈ %@ today": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "≈ %@ aujourd'hui"
           }
         }
       }

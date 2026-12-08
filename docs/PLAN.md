@@ -158,7 +158,7 @@ Each step: build → test → commit → 3-line "test on your phone" summary →
 - [x] 9. Strict mode (+ StrictPolicy tests, the warning screen before turning it on)
 - [x] 10. Blocking screen (ShieldConfig + ShieldAction)
 - [x] 11. Stats (report extension)
-- [ ] 12. Widget
+- [x] 12. Widget
 - [ ] 13. Permission health check (PermissionLost screen, deep link to Settings)
 - [ ] 14. Accessibility + French copy pass, final review
 
