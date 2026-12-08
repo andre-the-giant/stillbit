@@ -151,7 +151,7 @@ Each step: build → test → commit → 3-line "test on your phone" summary →
 - [x] 2. README (build, run on device, Family Controls Distribution request, one request per bundle ID) + `docs/PRIVACY.md`
 - [x] 3. Core: SharedStore, models, protocols, fakes, BlockingEngine skeleton + first tests
 - [x] 4. Onboarding + authorization (+ refusal path)
-- [ ] 5. Block lists (FamilyActivityPicker, several named lists)
+- [x] 5. Block lists (FamilyActivityPicker, several named lists)
 - [ ] 6. Focus session now
 - [ ] 7. Schedules (+ ScheduleRule tests)
 - [ ] 8. Daily limits (+ LimitRule tests)

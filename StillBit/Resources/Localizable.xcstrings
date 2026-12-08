@@ -1,6 +1,166 @@
 {
   "sourceLanguage": "en",
   "strings": {
+    "%lld apps": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld app"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld apps"
+                }
+              }
+            }
+          }
+        },
+        "fr": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld app"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld apps"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld categories": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld category"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld categories"
+                }
+              }
+            }
+          }
+        },
+        "fr": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld catégorie"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld catégories"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld websites": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld website"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld websites"
+                }
+              }
+            }
+          }
+        },
+        "fr": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld site web"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld sites web"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "+%lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+%lld"
+          }
+        }
+      }
+    },
+    "A block must last at least 15 minutes.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un blocage doit durer au moins 15 minutes."
+          }
+        }
+      }
+    },
+    "A focus session is already running.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une session focus est déjà en cours."
+          }
+        }
+      }
+    },
+    "A list groups the apps, categories and websites you want to block together, like “Social” or “Games”.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une liste regroupe les apps, catégories et sites que vous voulez bloquer ensemble, comme « Réseaux sociaux » ou « Jeux »."
+          }
+        }
+      }
+    },
     "Allow access": {
       "localizations": {
         "fr": {
@@ -17,6 +177,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Autoriser l'accès à Temps d'écran"
+          }
+        }
+      }
+    },
+    "Apps, categories and websites": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apps, catégories et sites web"
           }
         }
       }
@@ -41,12 +211,52 @@
         }
       }
     },
+    "Blocking": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bloqué"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annuler"
+          }
+        }
+      }
+    },
     "Change selection": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Modifier la sélection"
+          }
+        }
+      }
+    },
+    "Choose apps and websites": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisir des apps et des sites"
+          }
+        }
+      }
+    },
+    "Choose at least one list with apps in it.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisissez au moins une liste qui contient des apps."
           }
         }
       }
@@ -71,6 +281,76 @@
         }
       }
     },
+    "Couldn't do that": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Action impossible"
+          }
+        }
+      }
+    },
+    "Create a list": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Créer une liste"
+          }
+        }
+      }
+    },
+    "Delete list": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer la liste"
+          }
+        }
+      }
+    },
+    "Delete “%@”?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer « %@ » ?"
+          }
+        }
+      }
+    },
+    "e.g. Social media": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ex. Réseaux sociaux"
+          }
+        }
+      }
+    },
+    "Edit list": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifier la liste"
+          }
+        }
+      }
+    },
+    "Empty list": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liste vide"
+          }
+        }
+      }
+    },
     "Finish": {
       "localizations": {
         "fr": {
@@ -87,6 +367,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Focus, horaires, limites"
+          }
+        }
+      }
+    },
+    "Games": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jeux"
           }
         }
       }
@@ -121,6 +411,16 @@
         }
       }
     },
+    "iOS refused to schedule this block. Check that Screen Time access is on, then try again.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS a refusé de programmer ce blocage. Vérifiez que l'accès à Temps d'écran est activé, puis réessayez."
+          }
+        }
+      }
+    },
     "iOS turned off StillBit's Screen Time access. This can happen after an iOS update. Your lists and schedules are safe, but nothing is blocked until you allow access again.": {
       "localizations": {
         "fr": {
@@ -147,6 +447,86 @@
           "stringUnit": {
             "state": "translated",
             "value": "Faites de la place pour l'essentiel."
+          }
+        }
+      }
+    },
+    "Name": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nom"
+          }
+        }
+      }
+    },
+    "Name suggestions": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggestions de noms"
+          }
+        }
+      }
+    },
+    "New list": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouvelle liste"
+          }
+        }
+      }
+    },
+    "News": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualités"
+          }
+        }
+      }
+    },
+    "No focus session is running.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune session focus en cours."
+          }
+        }
+      }
+    },
+    "No lists yet": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas encore de liste"
+          }
+        }
+      }
+    },
+    "Nothing selected yet.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rien de sélectionné pour l'instant."
+          }
+        }
+      }
+    },
+    "OK": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
           }
         }
       }
@@ -211,6 +591,26 @@
         }
       }
     },
+    "Save": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistrer"
+          }
+        }
+      }
+    },
+    "Schedules and limits that use this list will stop blocking it.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les horaires et limites qui utilisent cette liste cesseront de la bloquer."
+          }
+        }
+      }
+    },
     "Screen Time access is off": {
       "localizations": {
         "fr": {
@@ -251,12 +651,32 @@
         }
       }
     },
+    "Shopping": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shopping"
+          }
+        }
+      }
+    },
     "Skip for now": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Plus tard"
+          }
+        }
+      }
+    },
+    "Social media": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réseaux sociaux"
           }
         }
       }
@@ -331,12 +751,52 @@
         }
       }
     },
+    "Strict mode is on": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le mode strict est activé"
+          }
+        }
+      }
+    },
+    "Strict mode is on. This block can't be weakened until it ends.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le mode strict est activé. Ce blocage ne peut pas être allégé avant sa fin."
+          }
+        }
+      }
+    },
+    "Strict mode: while this list is blocking, you can add apps but not remove them.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mode strict : tant que cette liste bloque, vous pouvez ajouter des apps mais pas en retirer."
+          }
+        }
+      }
+    },
     "Tap Try again and confirm with Face ID or your passcode. If no prompt appears, open Settings › Screen Time and allow StillBit, then come back.": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Touchez Réessayer et confirmez avec Face ID ou votre code. Si rien ne s'affiche, ouvrez Réglages › Temps d'écran, autorisez StillBit, puis revenez."
+          }
+        }
+      }
+    },
+    "This list is blocking right now. You can add apps to it, but not remove any until the block ends.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cette liste bloque en ce moment. Vous pouvez y ajouter des apps, mais pas en retirer avant la fin du blocage."
           }
         }
       }
@@ -357,6 +817,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Réessayer"
+          }
+        }
+      }
+    },
+    "Video": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vidéo"
+          }
+        }
+      }
+    },
+    "You've reached the maximum number of active schedules and limits.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous avez atteint le nombre maximum d'horaires et de limites actifs."
           }
         }
       }

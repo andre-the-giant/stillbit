@@ -21,3 +21,8 @@ Each finished step adds 3 lines here. Run `xcodegen generate` after pulling.
 1. Fresh install: go through Welcome → How it works → Allow access. The Screen Time prompt appears; approve with Face ID.
 2. Refusal: delete the app, reinstall, tap "Don't Allow". You should see the refusal card, "Try again" and "Open Settings". Then try again and approve.
 3. Tracking step: choose "Choose what to track", select every category, Finish. The app lands on the 5 tabs. Switch the iPhone to French and check the texts.
+
+## Step 5: block lists
+1. Lists tab: create "Social media" (use a suggestion chip), pick 2–3 apps and a website, Save. The card shows icons and "3 apps · 1 website".
+2. Create a second list, edit it (change the selection, rename), then delete it from the editor (confirmation dialog).
+3. Check VoiceOver on a list card (reads name, summary, "Edit list") and the largest Dynamic Type size.

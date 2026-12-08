@@ -16,6 +16,13 @@ public enum SelectionCoding {
         return s
     }
 
+    /// True when `new` keeps every app, category and website of `old` (it only adds).
+    public static func isSuperset(_ new: FamilyActivitySelection, of old: FamilyActivitySelection) -> Bool {
+        new.applicationTokens.isSuperset(of: old.applicationTokens)
+            && new.categoryTokens.isSuperset(of: old.categoryTokens)
+            && new.webDomainTokens.isSuperset(of: old.webDomainTokens)
+    }
+
     /// Union of several selections' tokens.
     public struct Tokens {
         public var applications: Set<ApplicationToken> = []

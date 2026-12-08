@@ -77,6 +77,33 @@ final class AppModel {
         perform { try engine.syncMonitoring() }
     }
 
+    // MARK: Block lists
+
+    var sortedLists: [BlockList] { state.lists.sorted { $0.createdAt < $1.createdAt } }
+
+    /// Inserts or updates a list, then re-applies shields and monitoring that use it.
+    func saveList(_ list: BlockList) {
+        var lists = store.lists
+        if let i = lists.firstIndex(where: { $0.id == list.id }) { lists[i] = list } else { lists.append(list) }
+        store.lists = lists
+        perform { try engine.syncMonitoring() }
+    }
+
+    /// Deletes a list and removes it from schedules, limits and the running session.
+    func deleteList(_ id: UUID) {
+        guard policy.canWeakenList(id) else { lastError = .forbiddenByStrictMode; return }
+        store.lists.removeAll { $0.id == id }
+        store.schedules = store.schedules.map { s in
+            var s = s; s.listIDs.removeAll { $0 == id }; return s
+        }
+        store.limits.removeAll { $0.listID == id }
+        if var session = store.session {
+            session.listIDs.removeAll { $0 == id }
+            store.session = session
+        }
+        perform { try engine.syncMonitoring() }
+    }
+
     // MARK: Helpers
 
     /// Runs an engine action, records its error, and refreshes the state.
