@@ -36,3 +36,8 @@ Each finished step adds 3 lines here. Run `xcodegen generate` after pulling.
 1. Rules tab: tap the "Work hours" template, set it to start 2 minutes from now and end 17 minutes later, Save. When the start time comes, the apps are blocked, even with StillBit closed.
 2. Create an overnight schedule (22:30 → 07:00) on today's weekday only. It shows "Ends the next day" and blocks only from tonight.
 3. Turn a schedule off with its switch while it's blocking (strict mode off): the apps open again within seconds.
+
+## Step 8: daily limits
+1. Rules tab › Daily limits: add a 5-minute limit on a list with one app you can use freely.
+2. Use that app for about 5 minutes. It gets shielded and the card shows "Used up at …" with a Blocking badge (StillBit can be closed).
+3. The next morning, the app is free again. On iOS older than 17.4, usage counts only from when the limit was created.

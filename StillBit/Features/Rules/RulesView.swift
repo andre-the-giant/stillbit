@@ -191,6 +191,3 @@ private struct TemplateRow: View {
         .accessibilityHint(Text("Create this schedule"))
     }
 }
-
-// Daily limits are added in the next step.
-struct LimitsSection: View { var body: some View { EmptyView() } }

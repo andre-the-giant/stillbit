@@ -154,6 +154,50 @@ final class AppModel {
         perform { try engine.syncMonitoring() }
     }
 
+    // MARK: Daily limits
+
+    var sortedLimits: [DailyLimit] {
+        state.limits.sorted { (state.list($0.listID)?.name ?? "") < (state.list($1.listID)?.name ?? "") }
+    }
+
+    func reachedToday(_ limit: DailyLimit) -> LimitStatus? {
+        let today = DayKey(now, calendar: engine.calendar)
+        return state.limitStatuses.first { $0.limitID == limit.id && $0.day == today }
+    }
+
+    /// Inserts or updates a limit. Returns false if it was refused.
+    @discardableResult
+    func saveLimit(_ limit: DailyLimit) -> Bool {
+        guard LimitRule.isValidBudget(limit.budgetMinutes) else { return false }
+        let existing = store.limits.first { $0.id == limit.id }
+        if let existing {
+            let weakens = limit.budgetMinutes > existing.budgetMinutes || (existing.isEnabled && !limit.isEnabled)
+                || limit.listID != existing.listID
+            if weakens && !policy.canWeakenLimit(limit.id) { lastError = .forbiddenByStrictMode; return false }
+        }
+        let enablingNew = limit.isEnabled && !(existing?.isEnabled ?? false)
+        if enablingNew, !ActivityBudget.canEnableAnother(schedules: store.schedules, limits: store.limits) {
+            lastError = .activityLimitReached; return false
+        }
+        var all = store.limits
+        if let i = all.firstIndex(where: { $0.id == limit.id }) { all[i] = limit } else { all.append(limit) }
+        store.limits = all
+        perform { try engine.syncMonitoring() }
+        return true
+    }
+
+    func setLimit(_ id: UUID, enabled: Bool) {
+        guard var l = store.limits.first(where: { $0.id == id }) else { return }
+        l.isEnabled = enabled
+        saveLimit(l)
+    }
+
+    func deleteLimit(_ id: UUID) {
+        guard policy.canWeakenLimit(id) else { lastError = .forbiddenByStrictMode; return }
+        store.limits.removeAll { $0.id == id }
+        perform { try engine.syncMonitoring() }
+    }
+
     // MARK: Helpers
 
     /// Runs an engine action, records its error, and refreshes the state.

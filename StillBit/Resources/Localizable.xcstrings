@@ -1,6 +1,16 @@
 {
   "sourceLanguage": "en",
   "strings": {
+    "%@ a day": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ par jour"
+          }
+        }
+      }
+    },
     "%@ enabled": {
       "localizations": {
         "fr": {
@@ -201,12 +211,42 @@
         }
       }
     },
+    "A time budget per list. Once it's used up, the list is blocked until midnight.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un budget de temps par liste. Une fois épuisé, la liste est bloquée jusqu'à minuit."
+          }
+        }
+      }
+    },
     "Add 15 minutes": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Ajouter 15 minutes"
+          }
+        }
+      }
+    },
+    "Add a daily limit": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajouter une limite quotidienne"
+          }
+        }
+      }
+    },
+    "Adjust": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajuster"
           }
         }
       }
@@ -421,6 +461,16 @@
         }
       }
     },
+    "Daily budget": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Budget quotidien"
+          }
+        }
+      }
+    },
     "Daily limit reached": {
       "localizations": {
         "fr": {
@@ -431,12 +481,32 @@
         }
       }
     },
+    "Daily limits": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limites quotidiennes"
+          }
+        }
+      }
+    },
     "Days": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Jours"
+          }
+        }
+      }
+    },
+    "Delete limit": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer la limite"
           }
         }
       }
@@ -457,6 +527,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Supprimer l'horaire"
+          }
+        }
+      }
+    },
+    "Delete this limit?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer cette limite ?"
           }
         }
       }
@@ -497,6 +577,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "ex. Réseaux sociaux"
+          }
+        }
+      }
+    },
+    "Edit limit": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifier la limite"
           }
         }
       }
@@ -641,6 +731,16 @@
         }
       }
     },
+    "For example, 30 minutes of social media a day.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Par exemple, 30 minutes de réseaux sociaux par jour."
+          }
+        }
+      }
+    },
     "Games": {
       "localizations": {
         "fr": {
@@ -711,6 +811,26 @@
         }
       }
     },
+    "Limit enabled": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limite activée"
+          }
+        }
+      }
+    },
+    "List": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liste"
+          }
+        }
+      }
+    },
     "Lists": {
       "localizations": {
         "fr": {
@@ -747,6 +867,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Suggestions de noms"
+          }
+        }
+      }
+    },
+    "New daily limit": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouvelle limite quotidienne"
           }
         }
       }
@@ -1151,6 +1281,16 @@
         }
       }
     },
+    "Strict mode: this limit is blocking right now. You can lower the budget, but not raise it or turn it off until midnight.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mode strict : cette limite bloque en ce moment. Vous pouvez réduire le budget, mais pas l'augmenter ni la désactiver avant minuit."
+          }
+        }
+      }
+    },
     "Strict mode: this schedule is blocking right now and can't be changed until it ends.": {
       "localizations": {
         "fr": {
@@ -1187,6 +1327,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Touchez Réessayer et confirmez avec Face ID ou votre code. Si rien ne s'affiche, ouvrez Réglages › Temps d'écran, autorisez StillBit, puis revenez."
+          }
+        }
+      }
+    },
+    "This list already has a daily limit.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cette liste a déjà une limite quotidienne."
           }
         }
       }
@@ -1237,6 +1387,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "jusqu'à %@"
+          }
+        }
+      }
+    },
+    "Usage so far today is shown in Stats. iOS doesn't share it with StillBit.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'usage du jour est visible dans Stats. iOS ne le partage pas avec StillBit."
+          }
+        }
+      }
+    },
+    "Used up at %@. Resets at midnight.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Épuisé à %@. Remise à zéro à minuit."
           }
         }
       }
