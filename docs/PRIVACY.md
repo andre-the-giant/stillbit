@@ -7,8 +7,6 @@ One page for all our apps, published in English and French:
 
 Every app's App Store record points to this page. For a new app, add a section under "App by app" in both languages, and update the date.
 
-Before publishing, replace ‹contact email› (two places).
-
 **App Store Connect › App Privacy**, for every app: **"Data Not Collected"**.
 
 ---
@@ -60,7 +58,7 @@ If this policy changes, we update this page and its date.
 
 ### Contact
 
-Your Web Squad LTD, Canada: ‹contact email›
+Your Web Squad LTD, Canada: [hello@yourwebsquad.com](mailto:hello@yourwebsquad.com)
 
 ---
 
@@ -111,4 +109,4 @@ Si cette politique change, nous mettons à jour cette page et sa date.
 
 ### Contact
 
-Your Web Squad LTD, Canada : ‹contact email›
+Your Web Squad LTD, Canada : [hello@yourwebsquad.com](mailto:hello@yourwebsquad.com)

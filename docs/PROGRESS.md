@@ -9,7 +9,7 @@ Each finished step adds 3 lines here. Run `xcodegen generate` after pulling.
 
 ## Step 2: README and privacy
 1. Nothing to run. Read README.md › "Requesting the Family Controls (Distribution) entitlement".
-2. Add your contact email to docs/PRIVACY.md (look for ‹contact email›).
+2. Add your contact email to docs/PRIVACY.md. Done: hello@yourwebsquad.com.
 3. Once step 1 has signed on your device, you can submit the 5 Distribution requests at any time, since approval takes a while.
 
 ## Step 3: core logic
