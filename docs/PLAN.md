@@ -147,7 +147,7 @@ Small and medium sizes. Shows the active block (name + `Text(endsAt, style: .tim
 Each step: build → test → commit → 3-line "test on your phone" summary → update the checklist below → I suggest `/clear`.
 
 - [x] 0. Plan approved, decisions D1–D5 answered
-- [ ] 1. XcodeGen project, all 6 targets, StillBitKit package skeleton, entitlements, App Group, xcstrings, PrivacyInfo, `.gitignore`, `docs/ENTITLEMENTS.md`. `xcodebuild build` for the Simulator passes.
+- [x] 1. XcodeGen project, all 6 targets, StillBitKit package skeleton, entitlements, App Group, xcstrings, PrivacyInfo, `.gitignore`, `docs/ENTITLEMENTS.md`. `xcodebuild build` for the Simulator passes.
 - [ ] 2. README (build, run on device, Family Controls Distribution request, one request per bundle ID) + `docs/PRIVACY.md`
 - [ ] 3. Core: SharedStore, models, protocols, fakes, BlockingEngine skeleton + first tests
 - [ ] 4. Onboarding + authorization (+ refusal path)
