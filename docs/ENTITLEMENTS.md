@@ -3,7 +3,7 @@
 Team: Your Web Squad LTD (`G3W725JXPX`)
 App Group: `group.com.yourwebsquad.stillbit`
 
-## Family Controls (Distribution): one request per bundle ID
+## Family Controls (Distribution): one team-wide request, then enabled on each App ID below
 
 Submit one request at <https://developer.apple.com/contact/request/family-controls-distribution> for **each** of these 5 bundle IDs:
 

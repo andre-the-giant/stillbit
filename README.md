@@ -82,7 +82,7 @@ The Simulator can't show the authorization prompt for real, can't list your apps
 
 ## Requesting the Family Controls (Distribution) entitlement
 
-Development signing works without it, but TestFlight and the App Store need **Family Controls (Distribution)**. Since 2026 Apple grants it **once per team**, not per bundle ID.
+Development signing works without it, but TestFlight and the App Store need **Family Controls (Distribution)**. Apple now grants it **once per team**, with a single form (no longer one request per bundle ID).
 
 1. Sign in to developer.apple.com as the Account Holder of team `G3W725JXPX`.
 2. Open <https://developer.apple.com/contact/request/family-controls-distribution>. The form shows your name, email and team, and Apple's terms.
