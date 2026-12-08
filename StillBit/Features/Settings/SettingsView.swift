@@ -20,6 +20,7 @@ struct SettingsView: View {
                 strictCard
                 trackingCard
                 accessCard
+                helpCard
                 aboutCard
             }
             .padding(.horizontal, Theme.Space.m)
@@ -117,6 +118,30 @@ struct SettingsView: View {
             }
             .stillCard()
             .accessibilityElement(children: .combine)
+        }
+    }
+
+    private var helpCard: some View {
+        VStack(alignment: .leading, spacing: Theme.Space.s) {
+            SectionLabel("Help")
+            NavigationLink { GuideView() } label: {
+                HStack(spacing: Theme.Space.m) {
+                    IconTile("book")
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text("User guide").font(.headline).foregroundStyle(Theme.ink)
+                        Text("How to use every feature of StillBit.")
+                            .font(.subheadline).foregroundStyle(Theme.inkSecondary)
+                    }
+                    Spacer(minLength: Theme.Space.xs)
+                    Image(systemName: "chevron.right")
+                        .font(.footnote.weight(.semibold))
+                        .foregroundStyle(Theme.inkTertiary)
+                        .accessibilityHidden(true)
+                }
+                .stillCard()
+                .accessibilityElement(children: .combine)
+            }
+            .buttonStyle(PressScaleStyle())
         }
     }
 

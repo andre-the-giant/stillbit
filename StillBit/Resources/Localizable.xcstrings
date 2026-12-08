@@ -31,6 +31,16 @@
         }
       }
     },
+    "%lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
+          }
+        }
+      }
+    },
     "%lld apps": {
       "localizations": {
         "en": {
@@ -181,12 +191,32 @@
         }
       }
     },
+    "A block didn't start or end on time.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un blocage n'a pas commencé ou fini à l'heure."
+          }
+        }
+      }
+    },
     "A block must last at least 15 minutes.": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Un blocage doit durer au moins 15 minutes."
+          }
+        }
+      }
+    },
+    "A daily time budget for a list.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un temps quotidien maximum pour une liste."
           }
         }
       }
@@ -211,12 +241,32 @@
         }
       }
     },
+    "A list is a named group, like “Social media” or “Games”. Focus sessions, schedules and limits all block lists, so you set your apps up once and reuse them.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une liste est un groupe nommé, comme « Réseaux sociaux » ou « Jeux ». Les sessions focus, les horaires et les limites bloquent tous des listes : vous choisissez vos apps une fois et les réutilisez partout."
+          }
+        }
+      }
+    },
     "A schedule must last at least 15 minutes.": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Un horaire doit durer au moins 15 minutes."
+          }
+        }
+      }
+    },
+    "A session lasts at least 15 minutes: that's the shortest timer iOS allows.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une session dure au moins 15 minutes : c'est la durée la plus courte permise par iOS."
           }
         }
       }
@@ -351,6 +401,16 @@
         }
       }
     },
+    "Block your lists right away, for a set time.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bloquez vos listes tout de suite, pour une durée choisie."
+          }
+        }
+      }
+    },
     "Blocking": {
       "localizations": {
         "fr": {
@@ -367,6 +427,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bloqué en ce moment"
+          }
+        }
+      }
+    },
+    "Blocking screen": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écran de blocage"
           }
         }
       }
@@ -461,6 +531,26 @@
         }
       }
     },
+    "Choosing a category blocks every app in it, including apps you install later.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisir une catégorie bloque toutes ses apps, y compris celles que vous installerez plus tard."
+          }
+        }
+      }
+    },
+    "Close app takes you back to the Home Screen.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fermer l'app vous ramène à l'écran d'accueil."
+          }
+        }
+      }
+    },
     "Continue": {
       "localizations": {
         "fr": {
@@ -477,6 +567,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Action impossible"
+          }
+        }
+      }
+    },
+    "Create a block list with the apps and websites that distract you.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Créez une liste avec les apps et les sites qui vous distraient."
           }
         }
       }
@@ -621,6 +721,26 @@
         }
       }
     },
+    "Deleting StillBit erases all of its data and lifts every block.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer StillBit efface toutes ses données et lève tous les blocages."
+          }
+        }
+      }
+    },
+    "Does StillBit work on my other devices?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "StillBit fonctionne-t-il sur mes autres appareils ?"
+          }
+        }
+      }
+    },
     "Duration": {
       "localizations": {
         "fr": {
@@ -761,6 +881,26 @@
         }
       }
     },
+    "Everything stays on your iPhone. There's no account to create.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tout reste sur votre iPhone. Aucun compte à créer."
+          }
+        }
+      }
+    },
+    "Everything StillBit can do, in a few minutes.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tout ce que fait StillBit, en quelques minutes."
+          }
+        }
+      }
+    },
     "Finish": {
       "localizations": {
         "fr": {
@@ -831,6 +971,16 @@
         }
       }
     },
+    "Getting started": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bien démarrer"
+          }
+        }
+      }
+    },
     "Good afternoon": {
       "localizations": {
         "fr": {
@@ -861,6 +1011,26 @@
         }
       }
     },
+    "Group the apps, categories and websites to block.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regroupez les apps, catégories et sites à bloquer."
+          }
+        }
+      }
+    },
+    "Help": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aide"
+          }
+        }
+      }
+    },
     "Hold to turn on strict mode": {
       "localizations": {
         "fr": {
@@ -881,12 +1051,62 @@
         }
       }
     },
+    "How to use every feature of StillBit.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comment utiliser chaque fonction de StillBit."
+          }
+        }
+      }
+    },
+    "If no prompt appears, open Settings › Screen Time and allow StillBit.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si rien ne s'affiche, ouvrez Réglages › Temps d'écran et autorisez StillBit."
+          }
+        }
+      }
+    },
+    "If the end time is earlier than the start time, the schedule runs overnight and ends the next day. It counts as the day it starts on.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si l'heure de fin est avant l'heure de début, l'horaire passe la nuit et se termine le lendemain. Il compte pour le jour où il commence."
+          }
+        }
+      }
+    },
+    "In Rules › Daily limits, tap Add a daily limit.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dans Règles › Limites quotidiennes, touchez Ajouter une limite quotidienne."
+          }
+        }
+      }
+    },
     "In the list, select every category.": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Dans la liste, sélectionnez toutes les catégories."
+          }
+        }
+      }
+    },
+    "iOS always lets you remove Screen Time access or delete the app, which lifts every block. Strict mode stops impulses; it can't lock you out.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS permet toujours de retirer l'accès à Temps d'écran ou de supprimer l'app, ce qui lève tous les blocages. Le mode strict freine les impulsions ; il ne peut pas vous enfermer."
           }
         }
       }
@@ -901,6 +1121,36 @@
         }
       }
     },
+    "iOS computes these numbers and keeps them private: they're shown inside StillBit but never leave iOS. They can take a few seconds to appear.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS calcule ces chiffres et les garde privés : ils s'affichent dans StillBit mais ne quittent jamais iOS. Ils peuvent mettre quelques secondes à apparaître."
+          }
+        }
+      }
+    },
+    "iOS counts the time, not StillBit, and doesn't share it: StillBit only learns when the budget is used up. Your usage so far appears in Stats.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "C'est iOS qui compte le temps, pas StillBit, et il ne le partage pas : StillBit apprend seulement quand la durée est épuisée. Votre utilisation du jour apparaît dans Stats."
+          }
+        }
+      }
+    },
+    "iOS lets an app watch about 20 activities. StillBit allows up to 16 schedules and limits switched on at once, so that sessions and breaks always work.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS permet à une app de surveiller environ 20 activités. StillBit autorise jusqu'à 16 horaires et limites activés en même temps, pour que les sessions et les pauses fonctionnent toujours."
+          }
+        }
+      }
+    },
     "iOS refused to schedule this block. Check that Screen Time access is on, then try again.": {
       "localizations": {
         "fr": {
@@ -911,12 +1161,42 @@
         }
       }
     },
+    "iOS shows app names and icons on StillBit's screens, but StillBit itself never learns which apps you picked.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS affiche le nom et l'icône des apps dans StillBit, mais StillBit lui-même ne sait jamais quelles apps vous avez choisies."
+          }
+        }
+      }
+    },
+    "iOS sometimes turns this access off, for example after an update. StillBit checks every time it opens and shows a screen to turn it back on.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS désactive parfois cet accès, par exemple après une mise à jour. StillBit vérifie à chaque ouverture et affiche un écran pour le réactiver."
+          }
+        }
+      }
+    },
     "iOS turned off StillBit's Screen Time access. This can happen after an iOS update. Your lists and schedules are safe, but nothing is blocked until you allow access again.": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "iOS a désactivé l'accès de StillBit à Temps d'écran. Cela peut arriver après une mise à jour d'iOS. Vos listes et horaires sont conservés, mais rien n'est bloqué tant que vous n'autorisez pas de nouveau l'accès."
+          }
+        }
+      }
+    },
+    "It's the shortest block iOS can schedule.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "C'est le blocage le plus court qu'iOS sait programmer."
           }
         }
       }
@@ -981,6 +1261,16 @@
         }
       }
     },
+    "Make your blocks hold when willpower doesn't.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Des blocages qui tiennent quand la volonté flanche."
+          }
+        }
+      }
+    },
     "Name": {
       "localizations": {
         "fr": {
@@ -997,6 +1287,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Suggestions de noms"
+          }
+        }
+      }
+    },
+    "Name the list, then tap Choose apps and websites.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nommez la liste, puis touchez Choisir des apps et des sites."
+          }
+        }
+      }
+    },
+    "Need more time? Tap + 15 min. Done early? Tap End (not in strict mode).": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Besoin de plus de temps ? Touchez + 15 min. Fini plus tôt ? Touchez Terminer (sauf en mode strict)."
           }
         }
       }
@@ -1051,6 +1361,16 @@
         }
       }
     },
+    "No account, no ads, no analytics, no tracking. Your lists, schedules and settings are stored only on this iPhone.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas de compte, pas de pub, pas de statistiques d'usage, pas de pistage. Vos listes, horaires et réglages sont enregistrés uniquement sur cet iPhone."
+          }
+        }
+      }
+    },
     "No focus session is running.": {
       "localizations": {
         "fr": {
@@ -1101,6 +1421,16 @@
         }
       }
     },
+    "Not yet. This version works on this iPhone only.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas encore. Cette version fonctionne uniquement sur cet iPhone."
+          }
+        }
+      }
+    },
     "Nothing selected yet.": {
       "localizations": {
         "fr": {
@@ -1131,6 +1461,26 @@
         }
       }
     },
+    "On iOS versions older than 17.4, time is counted from when you create or change the limit.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avant iOS 17.4, le temps est compté à partir de la création ou de la modification de la limite."
+          }
+        }
+      }
+    },
+    "On Today, choose a duration and one or more lists.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dans Aujourd'hui, choisissez une durée et une ou plusieurs listes."
+          }
+        }
+      }
+    },
     "On. Running blocks can't be cancelled, shortened or unlocked.": {
       "localizations": {
         "fr": {
@@ -1141,12 +1491,82 @@
         }
       }
     },
+    "Once the apps in that list have been used that long today, they're blocked until midnight.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une fois ce temps atteint aujourd'hui, les apps de la liste sont bloquées jusqu'à minuit."
+          }
+        }
+      }
+    },
+    "Open a blocked app: StillBit's blocking screen appears instead.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrez une app bloquée : l'écran de blocage de StillBit s'affiche à la place."
+          }
+        }
+      }
+    },
+    "Open Lists and tap +.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrez Listes et touchez +."
+          }
+        }
+      }
+    },
+    "Open Rules and tap a template (Work hours, Evening, Night) or +.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrez Règles et touchez un modèle (Heures de travail, Soirée, Nuit) ou +."
+          }
+        }
+      }
+    },
     "Open Settings": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Ouvrir Réglages"
+          }
+        }
+      }
+    },
+    "Open Settings › Strict mode.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrez Réglages › Mode strict."
+          }
+        }
+      }
+    },
+    "Open StillBit: it checks and repairs blocks each time it opens. Also check that Screen Time access is on.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrez StillBit : il vérifie et répare les blocages à chaque ouverture. Vérifiez aussi que l'accès à Temps d'écran est activé."
+          }
+        }
+      }
+    },
+    "Opening a blocked app or website shows StillBit's screen, with the app's name and when the block ends.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir une app ou un site bloqué affiche l'écran de StillBit, avec le nom de l'app et l'heure de fin du blocage."
           }
         }
       }
@@ -1181,6 +1601,16 @@
         }
       }
     },
+    "Paid once. Nothing leaves your iPhone.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Payé une fois. Rien ne quitte votre iPhone."
+          }
+        }
+      }
+    },
     "Period": {
       "localizations": {
         "fr": {
@@ -1201,6 +1631,26 @@
         }
       }
     },
+    "Pick a list and a budget, like 30 minutes.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisissez une liste et une durée, par exemple 30 minutes."
+          }
+        }
+      }
+    },
+    "Pick apps, whole categories or websites, then tap Save.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisissez des apps, des catégories entières ou des sites, puis touchez Enregistrer."
+          }
+        }
+      }
+    },
     "Pick the apps, categories and websites that distract you.": {
       "localizations": {
         "fr": {
@@ -1211,12 +1661,42 @@
         }
       }
     },
+    "Privacy": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confidentialité"
+          }
+        }
+      }
+    },
     "Private by design": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Privé par conception"
+          }
+        }
+      }
+    },
+    "Questions": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Questions"
+          }
+        }
+      }
+    },
+    "Read what you give up, then hold the button to confirm.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lisez ce à quoi vous renoncez, puis maintenez le bouton pour confirmer."
           }
         }
       }
@@ -1291,6 +1771,16 @@
         }
       }
     },
+    "Search for StillBit and pick the small or medium size.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cherchez StillBit et choisissez la petite ou la moyenne taille."
+          }
+        }
+      }
+    },
     "See today's total in the widget": {
       "localizations": {
         "fr": {
@@ -1311,6 +1801,26 @@
         }
       }
     },
+    "Set the start and end times, the days, and the lists to block.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réglez les heures de début et de fin, les jours et les listes à bloquer."
+          }
+        }
+      }
+    },
+    "Set up StillBit in three steps.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configurez StillBit en trois étapes."
+          }
+        }
+      }
+    },
     "Settings": {
       "localizations": {
         "fr": {
@@ -1327,6 +1837,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Shopping"
+          }
+        }
+      }
+    },
+    "Short answers to common questions.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Des réponses courtes aux questions fréquentes."
           }
         }
       }
@@ -1377,6 +1897,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Lancer %@ de focus"
+          }
+        }
+      }
+    },
+    "Start a focus session now, or add a schedule or a daily limit.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lancez une session focus maintenant, ou ajoutez un horaire ou une limite quotidienne."
           }
         }
       }
@@ -1441,6 +1971,16 @@
         }
       }
     },
+    "StillBit needs it to block anything.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "StillBit en a besoin pour bloquer quoi que ce soit."
+          }
+        }
+      }
+    },
     "StillBit never sees which apps you use. iOS keeps that private.": {
       "localizations": {
         "fr": {
@@ -1467,6 +2007,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "StillBit utilise Temps d'écran d'Apple pour bloquer les apps. iOS vous demandera de confirmer avec Face ID ou votre code."
+          }
+        }
+      }
+    },
+    "StillBit uses Apple's Screen Time to block apps. Without access nothing is blocked, but your lists and schedules are kept.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "StillBit utilise Temps d'écran d'Apple pour bloquer les apps. Sans accès, rien n'est bloqué, mais vos listes et horaires sont conservés."
           }
         }
       }
@@ -1581,6 +2131,46 @@
         }
       }
     },
+    "Take a 15-min break lifts your blocks for 15 minutes. They come back by themselves.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faire une pause de 15 min lève vos blocages pendant 15 minutes. Ils reviennent tout seuls."
+          }
+        }
+      }
+    },
+    "Tap Allow access and confirm with Face ID or your passcode.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touchez Autoriser l'accès et confirmez avec Face ID ou votre code."
+          }
+        }
+      }
+    },
+    "Tap Save. The block starts and ends by itself, even with StillBit closed.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touchez Enregistrer. Le blocage commence et finit tout seul, même StillBit fermé."
+          }
+        }
+      }
+    },
+    "Tap Start. The ring shows the time left.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touchez Lancer. L'anneau indique le temps restant."
+          }
+        }
+      }
+    },
     "Tap Try again and confirm with Face ID or your passcode. If no prompt appears, open Settings › Screen Time and allow StillBit, then come back.": {
       "localizations": {
         "fr": {
@@ -1597,6 +2187,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "L'écran de blocage n'a pas de bouton de déblocage, seulement « Fermer l'app »."
+          }
+        }
+      }
+    },
+    "The break button isn't available in strict mode.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le bouton de pause n'est pas disponible en mode strict."
+          }
+        }
+      }
+    },
+    "The session keeps running and ends on time, even if you close StillBit.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La session continue et se termine à l'heure, même si vous fermez StillBit."
+          }
+        }
+      }
+    },
+    "The widget shows the current block and its countdown, or your next schedule.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le widget affiche le blocage en cours et son compte à rebours, ou votre prochain horaire."
           }
         }
       }
@@ -1641,12 +2261,52 @@
         }
       }
     },
+    "To show today's approximate screen time, turn on the daily total in Settings › Widget and select every category. It counts in 15-minute steps.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour afficher votre temps d'écran approximatif du jour, activez le total quotidien dans Réglages › Widget et sélectionnez toutes les catégories. Il compte par tranches de 15 minutes."
+          }
+        }
+      }
+    },
+    "To turn it off, wait until nothing is blocking.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour le désactiver, attendez que plus rien ne soit bloqué."
+          }
+        }
+      }
+    },
     "Today": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Aujourd'hui"
+          }
+        }
+      }
+    },
+    "Today shows your total and your top apps. Stats shows the last 7 days: a bar per day, the total, the daily average and your most used apps, plus today's pickups.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aujourd'hui affiche votre total et vos apps les plus utilisées. Stats montre les 7 derniers jours : une barre par jour, le total, la moyenne quotidienne et vos apps les plus utilisées, ainsi que les prises en main du jour."
+          }
+        }
+      }
+    },
+    "Touch and hold the Home Screen, then tap Edit › Add Widget.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maintenez le doigt sur l'écran d'accueil, puis touchez Modifier › Ajouter un widget."
           }
         }
       }
@@ -1701,12 +2361,32 @@
         }
       }
     },
+    "Use the switch on a schedule to pause it without deleting it.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilisez l'interrupteur d'un horaire pour le mettre en pause sans le supprimer."
+          }
+        }
+      }
+    },
     "Used up at %@. Resets at midnight.": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Épuisé à %@. Remise à zéro à minuit."
+          }
+        }
+      }
+    },
+    "User guide": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guide d'utilisation"
           }
         }
       }
@@ -1751,6 +2431,16 @@
         }
       }
     },
+    "What you see when you open a blocked app.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce que vous voyez en ouvrant une app bloquée."
+          }
+        }
+      }
+    },
     "When on, running blocks can't be cancelled, shortened or unlocked from StillBit or the blocking screen.": {
       "localizations": {
         "fr": {
@@ -1761,12 +2451,42 @@
         }
       }
     },
+    "When strict mode is on, a focus session can't be ended or shortened, a schedule or limit that is blocking can't be turned off or edited, apps can't be removed from a list that is blocking, and the blocking screen has no break button.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En mode strict, une session focus ne peut être ni terminée ni raccourcie, un horaire ou une limite qui bloque ne peut être ni désactivé ni modifié, aucune app ne peut être retirée d'une liste qui bloque, et l'écran de blocage n'a pas de bouton de pause."
+          }
+        }
+      }
+    },
     "While a schedule or limit is blocking, you can't turn it off, edit it, or remove apps from its lists.": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Tant qu'un horaire ou une limite bloque, vous ne pouvez ni le désactiver, ni le modifier, ni retirer des apps de ses listes."
+          }
+        }
+      }
+    },
+    "Why at least 15 minutes?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pourquoi au moins 15 minutes ?"
+          }
+        }
+      }
+    },
+    "Why can't I turn on more schedules or limits?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pourquoi ne puis-je pas activer plus de horaires ou de limites ?"
           }
         }
       }
@@ -1787,6 +2507,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Heures de travail"
+          }
+        }
+      }
+    },
+    "You can always make a block stronger: extend a session, add apps, or lower a budget.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous pouvez toujours renforcer un blocage : prolonger une session, ajouter des apps ou réduire une durée."
           }
         }
       }
@@ -1817,6 +2547,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Vous avez atteint le nombre maximum d'horaires et de limites actifs."
+          }
+        }
+      }
+    },
+    "Your day at a glance on the Home Screen.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre journée d'un coup d'œil sur l'écran d'accueil."
+          }
+        }
+      }
+    },
+    "Your screen time today and over 7 days.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre temps d'écran aujourd'hui et sur 7 jours."
           }
         }
       }
