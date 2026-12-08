@@ -9,48 +9,62 @@ struct TodayView: View {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @Namespace private var focusSpace
 
+    /// How much of the next section peeks above the bottom edge, to hint that the screen scrolls.
+    private let peek: CGFloat = 28
+
     var body: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: Theme.Space.l) {
-                VStack(alignment: .leading, spacing: Theme.Space.xxs) {
-                    Text(Greeting.text())
-                        .font(.stillDisplay)
-                        .foregroundStyle(Theme.ink)
-                        .accessibilityAddTraits(.isHeader)
-                    Text(Date.now, format: .dateTime.weekday(.wide).day().month(.wide))
-                        .font(.subheadline)
-                        .foregroundStyle(Theme.inkSecondary)
-                }
-                .padding(.top, Theme.Space.xl)
-                .padding(.bottom, Theme.Space.s)
-
-                Group {
-                    if let session = model.runningSession {
-                        ActiveSessionCard(session: session, namespace: focusSpace)
-                    } else {
-                        StartFocusCard(namespace: focusSpace)
+        GeometryReader { geo in
+            ScrollView {
+                VStack(alignment: .leading, spacing: Theme.Space.l) {
+                    // First screen: greeting at the top, the photo in the middle, Focus at the bottom.
+                    VStack(alignment: .leading, spacing: 0) {
+                        greeting
+                        Spacer(minLength: Theme.Space.xl)
+                        Group {
+                            if let session = model.runningSession {
+                                ActiveSessionCard(session: session, namespace: focusSpace)
+                            } else {
+                                StartFocusCard(namespace: focusSpace)
+                            }
+                        }
+                        .animation(Theme.Motion.animation(Theme.Motion.smooth, reduceMotion: reduceMotion),
+                                   value: model.runningSession?.id)
                     }
+                    .frame(minHeight: max(geo.size.height - peek - Theme.Space.l, 0), alignment: .top)
+
+                    // Below the fold.
+                    ActiveBlocksSection()
+
+                    // The report draws transparently on the glass, so no spinner behind it
+                    // (it would show through once the stats are loaded).
+                    DeviceActivityReport(.todaySummary, filter: ReportFilters.today())
+                        .frame(height: 290)
+                        .stillGlassCard(padding: 0)
+                        .clipShape(.rect(cornerRadius: Theme.Radius.card, style: .continuous))
                 }
-                .animation(Theme.Motion.animation(Theme.Motion.smooth, reduceMotion: reduceMotion), value: model.runningSession?.id)
-
-                ActiveBlocksSection()
-
-                // The report draws transparently on the glass, so no spinner behind it
-                // (it would show through once the stats are loaded).
-                DeviceActivityReport(.todaySummary, filter: ReportFilters.today())
-                    .frame(height: 290)
-                .stillGlassCard(padding: 0)
-                .clipShape(.rect(cornerRadius: Theme.Radius.card, style: .continuous))
+                .padding(.horizontal, Theme.Space.m)
+                .padding(.bottom, Theme.Space.l)
+                .frame(maxWidth: 640)
+                .frame(maxWidth: .infinity)
             }
-            .padding(.horizontal, Theme.Space.m)
-            .padding(.vertical, Theme.Space.s)
-            .frame(maxWidth: 640)
-            .frame(maxWidth: .infinity)
+            .scrollIndicators(.hidden)
         }
-        .scrollIndicators(.hidden)
         .onBackdrop()
         .navigationTitle("Today")
         .toolbar(.hidden, for: .navigationBar)
+    }
+
+    private var greeting: some View {
+        VStack(alignment: .leading, spacing: Theme.Space.xxs) {
+            Text(Greeting.text())
+                .font(.stillDisplay)
+                .foregroundStyle(Theme.ink)
+                .accessibilityAddTraits(.isHeader)
+            Text(Date.now, format: .dateTime.weekday(.wide).day().month(.wide))
+                .font(.subheadline)
+                .foregroundStyle(Theme.inkSecondary)
+        }
+        .padding(.top, Theme.Space.xl)
     }
 }
 
