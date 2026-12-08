@@ -14,7 +14,7 @@ struct LimitsSection: View {
                     .foregroundStyle(Theme.ink)
                     .accessibilityAddTraits(.isHeader)
                 Spacer()
-                Button { editing = LimitDraft(limit: newLimit(), isNew: true) } label: {
+                Button { if model.requireFull(.limits) { editing = LimitDraft(limit: newLimit(), isNew: true) } } label: {
                     Label("New daily limit", systemImage: "plus")
                 }
                 .buttonStyle(.stillRing)
@@ -26,7 +26,7 @@ struct LimitsSection: View {
                 .fixedSize(horizontal: false, vertical: true)
 
             if model.sortedLimits.isEmpty {
-                Button { editing = LimitDraft(limit: newLimit(), isNew: true) } label: {
+                Button { if model.requireFull(.limits) { editing = LimitDraft(limit: newLimit(), isNew: true) } } label: {
                     HStack(spacing: Theme.Space.m) {
                         IconTile("hourglass")
                         VStack(alignment: .leading, spacing: 2) {
@@ -45,7 +45,7 @@ struct LimitsSection: View {
             } else {
                 VStack(spacing: Theme.Space.s) {
                     ForEach(model.sortedLimits) { limit in
-                        LimitCard(limit: limit) { editing = LimitDraft(limit: limit, isNew: false) }
+                        LimitCard(limit: limit) { if model.requireFull(.limits) { editing = LimitDraft(limit: limit, isNew: false) } }
                     }
                 }
                 .animation(Theme.Motion.smooth, value: model.sortedLimits)
@@ -98,7 +98,7 @@ private struct LimitCard: View {
             .buttonStyle(.plain)
             .accessibilityHint(Text("Edit limit"))
 
-            Toggle(isOn: Binding(get: { limit.isEnabled }, set: { model.setLimit(limit.id, enabled: $0) })) { Text("On") }
+            Toggle(isOn: Binding(get: { limit.isEnabled && model.isFull }, set: { on in if model.requireFull(.limits) { model.setLimit(limit.id, enabled: on) } })) { Text("On") }
                 .labelsHidden()
                 .toggleStyle(.still)
                 .disabled(locked && limit.isEnabled)

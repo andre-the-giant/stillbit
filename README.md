@@ -112,6 +112,17 @@ If you ever change a bundle ID, you need to submit a new request for it.
 
 ## App Store notes
 
-- Pricing: a paid app (one-time price). There is no in-app purchase code.
-- Turn on **Family Sharing** in App Store Connect under *Pricing and Availability*.
-- App Privacy: "Data Not Collected" (see [docs/PRIVACY.md](docs/PRIVACY.md)).
+StillBit is **free to download**, with a free 7-day trial and a one-time unlock (StoreKit 2, no server, no subscription).
+
+- Free version: one list and focus sessions. Full version: unlimited lists, schedules, daily limits, strict mode, widget daily total. The rule lives in `License` and `FreeTier` (StillBitCore); the engine ignores schedules and limits without the full version, but keeps their data.
+- In App Store Connect, under *In-App Purchases*, create two **Non-Consumable** products:
+
+  | Product ID | Reference name | Price | Family Sharing |
+  |---|---|---|---|
+  | `com.yourwebsquad.stillbit.unlock` | StillBit for life | CA$4.99 | On |
+  | `com.yourwebsquad.stillbit.trial7` | 7-Day Trial | Free (CA$0) | Off |
+
+  Apple asks non-subscription apps to offer trials as a free non-consumable named this way (App Review Guideline 3.1.1). Add an English and a French display name to each, and a review screenshot of the unlock screen.
+- Set the app's price to **Free**. Join the **App Store Small Business Program** (15% commission instead of 30%).
+- Local testing: the scheme uses `StillBit/Resources/StillBit.storekit`, so purchases work in the Simulator and on a device run from Xcode without App Store Connect. Reset them in Xcode with *Debug › StoreKit › Manage Transactions*.
+- App Privacy: "Data Not Collected" (see [docs/PRIVACY.md](docs/PRIVACY.md)). Apple handles payments; StillBit only reads what you own from StoreKit on the device.

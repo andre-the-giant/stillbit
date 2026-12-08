@@ -71,9 +71,10 @@ struct Harness {
     let clock: TestClock
     let engine: BlockingEngine
 
-    init(now: Date = monday(10), includesPastActivity: Bool = false) {
+    init(now: Date = monday(10), includesPastActivity: Bool = false, license: License = .unlocked) {
         let clock = TestClock(now)
         self.clock = clock
+        store.license = license
         engine = BlockingEngine(store: store, shields: shields, scheduler: scheduler, calendar: testCalendar,
                                 includesPastActivity: includesPastActivity, now: { clock.now })
     }

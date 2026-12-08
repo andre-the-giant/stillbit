@@ -30,7 +30,7 @@ struct ListsView: View {
         .navigationTitle("Lists")
         .toolbar {
             ToolbarItem(placement: .primaryAction) {
-                Button { creating = true } label: { Label("New list", systemImage: "plus") }
+                Button { if model.canAddList { creating = true } else { model.unlockReason = .lists } } label: { Label("New list", systemImage: "plus") }
                     .buttonStyle(.stillRing)
             }
         }

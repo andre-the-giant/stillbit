@@ -18,11 +18,15 @@ Apps and websites you pick are stored as **opaque tokens** created by iOS. Still
 
 Usage statistics (time spent, top apps) are computed by iOS and shown inside a protected Apple view (DeviceActivityReport). iOS doesn't let StillBit export this data, and StillBit never tries to.
 
+## Purchases
+
+The free trial and the one-time unlock are handled entirely by Apple through the App Store. StillBit never sees your payment details or your Apple ID. On your device, it only asks StoreKit whether you have started the trial or bought the unlock, and keeps that answer on the device.
+
 ## What StillBit does not do
 
 - No account, no sign-in.
 - No analytics, no crash-reporting services, no advertising, no tracking across apps or websites.
-- No network requests. StillBit doesn't send anything to us or to anyone else.
+- No data sent to us or to anyone else. The only connection is Apple's own App Store, for purchases.
 - No third-party SDKs.
 
 ## Your control

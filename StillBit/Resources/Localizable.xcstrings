@@ -191,6 +191,16 @@
         }
       }
     },
+    "^[%lld day](inflect: true) left. Everything is unlocked.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Encore ^[%lld jour](inflect: true). Tout est débloqué."
+          }
+        }
+      }
+    },
     "A block didn't start or end on time.": {
       "localizations": {
         "fr": {
@@ -267,6 +277,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Une session dure au moins 15 minutes : c'est la durée la plus courte permise par iOS."
+          }
+        }
+      }
+    },
+    "A small studio, not a big corporation": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un petit studio, pas une multinationale"
           }
         }
       }
@@ -541,6 +561,16 @@
         }
       }
     },
+    "Close": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fermer"
+          }
+        }
+      }
+    },
     "Close app takes you back to the Home Screen.": {
       "localizations": {
         "fr": {
@@ -567,6 +597,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Action impossible"
+          }
+        }
+      }
+    },
+    "Couldn't reach the App Store. Check your connection and try again.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de joindre l'App Store. Vérifiez votre connexion et réessayez."
           }
         }
       }
@@ -637,6 +677,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "Limites quotidiennes"
+          }
+        }
+      }
+    },
+    "Daily limits are part of the full version.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les limites quotidiennes font partie de la version complète."
+          }
+        }
+      }
+    },
+    "Daily time limits": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limites de temps quotidiennes"
+          }
+        }
+      }
+    },
+    "Daily total in the widget": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total du jour dans le widget"
           }
         }
       }
@@ -891,6 +961,16 @@
         }
       }
     },
+    "Everything StillBit can do, for the price of a coffee.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tout ce que fait StillBit, pour le prix d'un café."
+          }
+        }
+      }
+    },
     "Everything StillBit can do, in a few minutes.": {
       "localizations": {
         "fr": {
@@ -947,6 +1027,56 @@
           "stringUnit": {
             "state": "translated",
             "value": "Par exemple, 30 minutes de réseaux sociaux par jour."
+          }
+        }
+      }
+    },
+    "Free and full version": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version gratuite et complète"
+          }
+        }
+      }
+    },
+    "Free forever: one list and focus sessions.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gratuit pour toujours : une liste et les sessions focus."
+          }
+        }
+      }
+    },
+    "Free trial": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Essai gratuit"
+          }
+        }
+      }
+    },
+    "Free version": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version gratuite"
+          }
+        }
+      }
+    },
+    "Full version": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version complète"
           }
         }
       }
@@ -1271,6 +1401,16 @@
         }
       }
     },
+    "More than one list is part of the full version.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plusieurs listes, c'est dans la version complète."
+          }
+        }
+      }
+    },
     "Name": {
       "localizations": {
         "fr": {
@@ -1317,6 +1457,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nouvelle limite quotidienne"
+          }
+        }
+      }
+    },
+    "New iPhone? Open the same screen and tap Restore purchase.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouvel iPhone ? Ouvrez le même écran et touchez Restaurer l'achat."
           }
         }
       }
@@ -1501,6 +1651,26 @@
         }
       }
     },
+    "One list and focus sessions. Try everything free for 7 days.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une liste et les sessions focus. Essayez tout gratuitement pendant 7 jours."
+          }
+        }
+      }
+    },
+    "One-time purchase. No subscription. Shared with your family through Family Sharing.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Achat unique. Pas d'abonnement. Partagé avec votre famille grâce au Partage familial."
+          }
+        }
+      }
+    },
     "Open a blocked app: StillBit's blocking screen appears instead.": {
       "localizations": {
         "fr": {
@@ -1537,6 +1707,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ouvrir Réglages"
+          }
+        }
+      }
+    },
+    "Open Settings and find the StillBit card.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrez Réglages et trouvez la carte StillBit."
           }
         }
       }
@@ -1587,6 +1767,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Facultatif. Sélectionnez une fois toutes les apps et catégories, et StillBit affichera votre temps d'écran approximatif du jour, à 15 minutes près."
+          }
+        }
+      }
+    },
+    "Our other apps": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nos autres apps"
           }
         }
       }
@@ -1721,6 +1911,16 @@
         }
       }
     },
+    "Restore purchase": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurer l'achat"
+          }
+        }
+      }
+    },
     "Rules": {
       "localizations": {
         "fr": {
@@ -1751,12 +1951,42 @@
         }
       }
     },
+    "Schedules and daily limits are part of the full version.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les horaires et les limites quotidiennes font partie de la version complète."
+          }
+        }
+      }
+    },
     "Schedules and limits that use this list will stop blocking it.": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Les horaires et limites qui utilisent cette liste cesseront de la bloquer."
+          }
+        }
+      }
+    },
+    "Schedules are part of the full version.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les horaires font partie de la version complète."
+          }
+        }
+      }
+    },
+    "Schedules that run by themselves": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Des horaires qui s'appliquent tout seuls"
           }
         }
       }
@@ -1787,6 +2017,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Cherchez StillBit et choisissez la petite ou la moyenne taille."
+          }
+        }
+      }
+    },
+    "See options": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voir les options"
+          }
+        }
+      }
+    },
+    "See the full version": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voir la version complète"
           }
         }
       }
@@ -1931,6 +2181,16 @@
         }
       }
     },
+    "Start the free 7-day trial, or unlock the full version right away.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lancez l'essai gratuit de 7 jours, ou débloquez la version complète tout de suite."
+          }
+        }
+      }
+    },
     "Starts": {
       "localizations": {
         "fr": {
@@ -2031,6 +2291,16 @@
         }
       }
     },
+    "StillBit, for life": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "StillBit, à vie"
+          }
+        }
+      }
+    },
     "Strict focus": {
       "localizations": {
         "fr": {
@@ -2067,6 +2337,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Le mode strict est activé. Ce blocage ne peut pas être allégé avant sa fin."
+          }
+        }
+      }
+    },
+    "Strict mode is part of the full version.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le mode strict fait partie de la version complète."
           }
         }
       }
@@ -2191,6 +2471,26 @@
         }
       }
     },
+    "Thank you for supporting a small studio.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Merci de soutenir un petit studio."
+          }
+        }
+      }
+    },
+    "The App Store couldn't confirm this purchase. Try Restore purchase.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'App Store n'a pas pu confirmer cet achat. Essayez Restaurer l'achat."
+          }
+        }
+      }
+    },
     "The blocking screen has no unlock button, only “Close app”.": {
       "localizations": {
         "fr": {
@@ -2207,6 +2507,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "Le bouton de pause n'est pas disponible en mode strict."
+          }
+        }
+      }
+    },
+    "The daily total is part of the full version.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le total du jour fait partie de la version complète."
+          }
+        }
+      }
+    },
+    "The free version includes one list and focus sessions, for as long as you like.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La version gratuite comprend une liste et les sessions focus, aussi longtemps que vous voulez."
+          }
+        }
+      }
+    },
+    "The full version adds unlimited lists, schedules, daily limits, strict mode and the daily total in the widget. It's a one-time purchase, shared with your family through Family Sharing.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La version complète ajoute les listes illimitées, les horaires, les limites quotidiennes, le mode strict et le total du jour dans le widget. C'est un achat unique, partagé avec votre famille grâce au Partage familial."
           }
         }
       }
@@ -2247,6 +2577,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Cette liste bloque en ce moment. Vous pouvez y ajouter des apps, mais pas en retirer avant la fin du blocage."
+          }
+        }
+      }
+    },
+    "This needs the full version of StillBit.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cette fonction nécessite la version complète de StillBit."
           }
         }
       }
@@ -2331,6 +2671,36 @@
         }
       }
     },
+    "Try everything free for %lld days": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Essayer tout gratuitement pendant %lld jours"
+          }
+        }
+      }
+    },
+    "Try free for 7 days": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Essayer gratuitement 7 jours"
+          }
+        }
+      }
+    },
+    "Try the full version": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Essayer la version complète"
+          }
+        }
+      }
+    },
     "Turn off": {
       "localizations": {
         "fr": {
@@ -2347,6 +2717,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "Activer"
+          }
+        }
+      }
+    },
+    "Unlimited block lists": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listes de blocage illimitées"
+          }
+        }
+      }
+    },
+    "Unlock for %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Débloquer pour %@"
+          }
+        }
+      }
+    },
+    "Unlock the full version": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Débloquer la version complète"
           }
         }
       }
@@ -2421,12 +2821,32 @@
         }
       }
     },
+    "Waiting for approval. StillBit unlocks as soon as it's approved.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En attente d'approbation. StillBit se débloque dès que l'achat est approuvé."
+          }
+        }
+      }
+    },
     "We develop apps with respect for your privacy. No tracking, ever.": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Nous développons des apps qui respectent votre vie privée. Aucun pistage, jamais."
+          }
+        }
+      }
+    },
+    "We're Your Web Squad, a small team in Canada. No investors, no ads, no data to sell. StillBit costs about the price of a coffee, once, and it helps us keep building apps that respect people's lives.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nous sommes Your Web Squad, une petite équipe au Canada. Pas d'investisseurs, pas de pub, aucune donnée à vendre. StillBit coûte environ le prix d'un café, une seule fois, et nous aide à continuer de créer des apps qui respectent la vie des gens."
           }
         }
       }
@@ -2461,6 +2881,16 @@
         }
       }
     },
+    "What's free, and what the one-time purchase adds.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce qui est gratuit, et ce qu'ajoute l'achat unique."
+          }
+        }
+      }
+    },
     "When on, running blocks can't be cancelled, shortened or unlocked from StillBit or the blocking screen.": {
       "localizations": {
         "fr": {
@@ -2477,6 +2907,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "En mode strict, une session focus ne peut être ni terminée ni raccourcie, un horaire ou une limite qui bloque ne peut être ni désactivé ni modifié, aucune app ne peut être retirée d'une liste qui bloque, et l'écran de blocage n'a pas de bouton de pause."
+          }
+        }
+      }
+    },
+    "When the trial ends, nothing is deleted: your schedules and limits pause, and come back as soon as you unlock.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "À la fin de l'essai, rien n'est supprimé : vos horaires et limites se mettent en pause, et reviennent dès que vous débloquez."
           }
         }
       }
@@ -2581,12 +3021,52 @@
         }
       }
     },
+    "Your free trial ends in ^[%lld day](inflect: true).": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre essai gratuit se termine dans ^[%lld jour](inflect: true)."
+          }
+        }
+      }
+    },
+    "Your free trial has ended. Your lists and rules are saved.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre essai gratuit est terminé. Vos listes et vos règles sont conservées."
+          }
+        }
+      }
+    },
+    "Your schedules and limits are saved but paused. They need the full version to run.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vos horaires et limites sont conservés mais en pause. Ils ont besoin de la version complète pour fonctionner."
+          }
+        }
+      }
+    },
     "Your screen time today and over 7 days.": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Votre temps d'écran aujourd'hui et sur 7 jours."
+          }
+        }
+      }
+    },
+    "Your trial has ended. One list and focus sessions stay free.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre essai est terminé. Une liste et les sessions focus restent gratuites."
           }
         }
       }

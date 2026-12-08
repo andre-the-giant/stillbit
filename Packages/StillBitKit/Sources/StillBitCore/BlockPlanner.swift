@@ -11,28 +11,31 @@ public enum BlockPlanner {
         if let s = state.session, s.isRunning(at: now), hasSelection(s.listIDs, in: state) {
             result.insert(.session)
         }
-        for s in state.schedules where ScheduleRule.isActive(s, at: now, calendar: calendar) {
-            if hasSelection(s.listIDs, in: state) { result.insert(.schedule(s.id)) }
-        }
-        for l in state.limits where l.isEnabled && LimitRule.isReached(l, statuses: state.limitStatuses, at: now, calendar: calendar) {
-            if hasSelection([l.listID], in: state) { result.insert(.limit(l.id)) }
+        let full = state.license.isFull(at: now)
+        if full {
+            for s in state.schedules where ScheduleRule.isActive(s, at: now, calendar: calendar) {
+                if hasSelection(s.listIDs, in: state) { result.insert(.schedule(s.id)) }
+            }
+            for l in state.limits where l.isEnabled && LimitRule.isReached(l, statuses: state.limitStatuses, at: now, calendar: calendar) {
+                if hasSelection([l.listID], in: state) { result.insert(.limit(l.id)) }
+            }
         }
 
         for (source, on) in overrides {
-            if on, isConfigured(source, in: state) { result.insert(source) } else if !on { result.remove(source) }
+            if on, isConfigured(source, in: state), full || source == .session { result.insert(source) } else if !on { result.remove(source) }
         }
 
         // A break lifts every block that strict mode does not protect.
         if let b = state.breakState, b.isActive(at: now) {
-            result = result.filter { isStrict($0, state: state) }
+            result = result.filter { isStrict($0, state: state, at: now) }
         }
         return result
     }
 
-    public static func isStrict(_ source: BlockSource, state: BlockingState) -> Bool {
+    public static func isStrict(_ source: BlockSource, state: BlockingState, at now: Date) -> Bool {
         switch source {
         case .session: state.session?.isStrict ?? false
-        case .schedule, .limit: state.settings.strictMode
+        case .schedule, .limit: state.strictModeOn(at: now)
         }
     }
 

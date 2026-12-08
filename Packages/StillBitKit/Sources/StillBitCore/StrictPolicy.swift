@@ -13,7 +13,7 @@ public struct StrictPolicy: Sendable {
         self.state = state; self.activeSources = activeSources; self.now = now; self.calendar = calendar
     }
 
-    private var strictOn: Bool { state.settings.strictMode }
+    private var strictOn: Bool { state.strictModeOn(at: now) }
     private var runningSession: FocusSession? { state.session.flatMap { $0.isRunning(at: now) ? $0 : nil } }
 
     /// Whether any source that is blocking right now is protected by strict mode.

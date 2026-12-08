@@ -10,9 +10,11 @@ struct RulesView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: Theme.Space.xl) {
+                if !model.isFull { PausedBanner() }
                 SchedulesSection(editing: $editingSchedule)
                 LimitsSection()
             }
+
             .padding(.horizontal, Theme.Space.m)
             .padding(.vertical, Theme.Space.s)
             .frame(maxWidth: 640)
@@ -43,7 +45,7 @@ private struct SchedulesSection: View {
                     .foregroundStyle(Theme.ink)
                     .accessibilityAddTraits(.isHeader)
                 Spacer()
-                Button { editing = ScheduleDraft(schedule: ScheduleTemplate.blank(lists: model.sortedLists), isNew: true) } label: {
+                Button { if model.requireFull(.schedules) { editing = ScheduleDraft(schedule: ScheduleTemplate.blank(lists: model.sortedLists), isNew: true) } } label: {
                     Label("New schedule", systemImage: "plus")
                 }
                 .buttonStyle(.stillRing)
@@ -56,7 +58,9 @@ private struct SchedulesSection: View {
                 VStack(spacing: Theme.Space.s) {
                     ForEach(ScheduleTemplate.allCases, id: \.self) { template in
                         Button {
-                            editing = ScheduleDraft(schedule: template.schedule(lists: model.sortedLists), isNew: true)
+                            if model.requireFull(.schedules) {
+                                editing = ScheduleDraft(schedule: template.schedule(lists: model.sortedLists), isNew: true)
+                            }
                         } label: {
                             TemplateRow(template: template)
                         }
@@ -66,7 +70,7 @@ private struct SchedulesSection: View {
             } else {
                 VStack(spacing: Theme.Space.s) {
                     ForEach(model.sortedSchedules) { s in
-                        ScheduleCard(schedule: s) { editing = ScheduleDraft(schedule: s, isNew: false) }
+                        ScheduleCard(schedule: s) { if model.requireFull(.schedules) { editing = ScheduleDraft(schedule: s, isNew: false) } }
                     }
                 }
                 .animation(Theme.Motion.smooth, value: model.sortedSchedules)
@@ -106,7 +110,7 @@ private struct ScheduleCard: View {
             .buttonStyle(.plain)
             .accessibilityHint(Text("Edit schedule"))
 
-            Toggle(isOn: Binding(get: { schedule.isEnabled }, set: { model.setSchedule(schedule.id, enabled: $0) })) {
+            Toggle(isOn: Binding(get: { schedule.isEnabled && model.isFull }, set: { on in if model.requireFull(.schedules) { model.setSchedule(schedule.id, enabled: on) } })) {
                 Text("On")
             }
             .labelsHidden()
@@ -190,5 +194,30 @@ private struct TemplateRow: View {
         .stillCard()
         .accessibilityElement(children: .combine)
         .accessibilityHint(Text("Create this schedule"))
+    }
+}
+
+/// Shown on Rules when the trial is over (or never started): rules are kept but don't run.
+private struct PausedBanner: View {
+    @Environment(AppModel.self) private var model
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: Theme.Space.s) {
+            Label {
+                Text(model.state.schedules.isEmpty && model.state.limits.isEmpty
+                     ? "Schedules and daily limits are part of the full version."
+                     : "Your schedules and limits are saved but paused. They need the full version to run.")
+            } icon: {
+                Image(systemName: "pause.circle")
+            }
+            .font(.subheadline)
+            .foregroundStyle(Theme.ink)
+            .fixedSize(horizontal: false, vertical: true)
+            Button { model.unlockReason = .schedules } label: {
+                Label(model.license.canStartTrial ? "Try free for 7 days" : "See the full version", systemImage: "lock.open")
+            }
+            .buttonStyle(.stillSecondary)
+        }
+        .stillCard()
     }
 }

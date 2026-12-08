@@ -1,0 +1,38 @@
+{
+  "identifier" : "5C1E2B7A",
+  "nonRenewingSubscriptions" : [ ],
+  "products" : [
+    {
+      "displayPrice" : "4.99",
+      "familyShareable" : true,
+      "internalID" : "6739100001",
+      "localizations" : [
+        { "description" : "Every feature of StillBit, for life. One-time purchase.", "displayName" : "StillBit for life", "locale" : "en_CA" },
+        { "description" : "Toutes les fonctions de StillBit, à vie. Achat unique.", "displayName" : "StillBit à vie", "locale" : "fr_CA" }
+      ],
+      "productID" : "com.yourwebsquad.stillbit.unlock",
+      "referenceName" : "StillBit for life",
+      "type" : "NonConsumable"
+    },
+    {
+      "displayPrice" : "0.0",
+      "familyShareable" : false,
+      "internalID" : "6739100002",
+      "localizations" : [
+        { "description" : "Try every feature of StillBit free for 7 days.", "displayName" : "7-Day Trial", "locale" : "en_CA" },
+        { "description" : "Essayez toutes les fonctions de StillBit gratuitement pendant 7 jours.", "displayName" : "Essai de 7 jours", "locale" : "fr_CA" }
+      ],
+      "productID" : "com.yourwebsquad.stillbit.trial7",
+      "referenceName" : "7-Day Trial",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_developerTeamID" : "G3W725JXPX",
+    "_locale" : "en_CA",
+    "_storefront" : "CAN",
+    "_storeKitErrors" : [ ]
+  },
+  "subscriptionGroups" : [ ],
+  "version" : { "major" : 4, "minor" : 0 }
+}

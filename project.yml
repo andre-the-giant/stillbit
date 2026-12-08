@@ -30,6 +30,9 @@ targets:
     platform: iOS
     sources:
       - path: StillBit
+        excludes: [Resources/StillBit.storekit]
+      - path: StillBit/Resources/StillBit.storekit
+        buildPhase: none
     dependencies:
       - package: StillBitKit
         product: StillBitCore
@@ -203,6 +206,7 @@ schemes:
         StillBit: all
     run:
       config: Debug
+      storeKitConfiguration: StillBit/Resources/StillBit.storekit
     test:
       config: Debug
       targets:

@@ -20,6 +20,7 @@ extension BlockingError {
         case .sessionAlreadyRunning: String(localized: "A focus session is already running.")
         case .noSession: String(localized: "No focus session is running.")
         case .forbiddenByStrictMode: String(localized: "Strict mode is on. This block can't be weakened until it ends.")
+        case .needsFullVersion: String(localized: "This needs the full version of StillBit.")
         case .activityLimitReached: String(localized: "You've reached the maximum number of active schedules and limits.")
         case .scheduling: String(localized: "iOS refused to schedule this block. Check that Screen Time access is on, then try again.")
         }

@@ -19,6 +19,9 @@ struct TodayView: View {
                     // First screen: greeting at the top, the photo in the middle, Focus at the bottom.
                     VStack(alignment: .leading, spacing: 0) {
                         greeting
+                        if model.license.trialEndsSoon(at: model.now) {
+                            TrialReminder().padding(.top, Theme.Space.m)
+                        }
                         Spacer(minLength: Theme.Space.xl)
                         Group {
                             if let session = model.runningSession {
@@ -391,5 +394,28 @@ struct FlowLayout: Layout {
             rows[rows.count - 1] = row
         }
         return rows
+    }
+}
+
+// MARK: Trial reminder
+
+/// Shown only in the last days of the free trial. Never blocks anything.
+private struct TrialReminder: View {
+    @Environment(AppModel.self) private var model
+
+    var body: some View {
+        Button { model.unlockReason = .settings } label: {
+            HStack(spacing: Theme.Space.s) {
+                Image(systemName: "leaf").accessibilityHidden(true)
+                Text("Your free trial ends in ^[\(model.license.trialDaysLeft(at: model.now)) day](inflect: true).")
+                    .fixedSize(horizontal: false, vertical: true)
+                Spacer(minLength: Theme.Space.xs)
+                Text("See options").fontWeight(.semibold)
+            }
+            .font(.subheadline)
+            .foregroundStyle(Theme.ink)
+            .stillGlassCard(padding: Theme.Space.m)
+        }
+        .buttonStyle(PressScaleStyle())
     }
 }

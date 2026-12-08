@@ -136,13 +136,19 @@ public struct BlockingState: Hashable, Sendable {
     public var breakState: BreakState?
     public var settings: AppSettings
     public var limitStatuses: [LimitStatus]
+    public var license: License
 
     public init(lists: [BlockList] = [], schedules: [Schedule] = [], limits: [DailyLimit] = [],
                 session: FocusSession? = nil, breakState: BreakState? = nil,
-                settings: AppSettings = AppSettings(), limitStatuses: [LimitStatus] = []) {
+                settings: AppSettings = AppSettings(), limitStatuses: [LimitStatus] = [],
+                license: License = .unlocked) {
         self.lists = lists; self.schedules = schedules; self.limits = limits; self.session = session
         self.breakState = breakState; self.settings = settings; self.limitStatuses = limitStatuses
+        self.license = license
     }
+
+    /// Strict mode only applies with the full version.
+    public func strictModeOn(at now: Date) -> Bool { settings.strictMode && license.isFull(at: now) }
 
     public func list(_ id: UUID) -> BlockList? { lists.first { $0.id == id } }
 }

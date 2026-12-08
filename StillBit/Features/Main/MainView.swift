@@ -24,6 +24,9 @@ struct MainView: View {
                 .tabItem { Label("Settings", systemImage: "gearshape") }
                 .tag(Tab.settings)
         }
+        .sheet(item: Binding(get: { model.unlockReason }, set: { model.unlockReason = $0 })) { reason in
+            UnlockView(reason: reason)
+        }
         .onOpenURL { url in
             // stillbit://today from the widget
             if url.host() == "today" { tab = .today }

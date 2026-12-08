@@ -17,6 +17,8 @@ final class AppModel {
     private(set) var activeSources: Set<BlockSource>
     /// Set by actions that fail, shown as an alert.
     var lastError: BlockingError?
+    /// Set when the user reaches for a full-version feature; shows the unlock screen.
+    var unlockReason: UnlockReason?
 
     init(engine: BlockingEngine, auth: any AuthorizationProviding) {
         self.engine = engine
@@ -66,6 +68,7 @@ final class AppModel {
         // Silent here; errors surface when the user edits something.
         try? engine.syncMonitoring()
         refresh()
+        showTrialEndedOnce()
     }
 
     /// Called with live status updates from iOS.
@@ -103,6 +106,7 @@ final class AppModel {
     }
 
     func setTrackingSelection(_ data: Data?) {
+        if data != nil, !requireFull(.widget) { return }
         store.settings.trackingSelectionData = data
         perform { try engine.syncMonitoring() }
     }
@@ -114,6 +118,10 @@ final class AppModel {
     /// Inserts or updates a list, then re-applies shields and monitoring that use it.
     func saveList(_ list: BlockList) {
         var lists = store.lists
+        let isNew = !lists.contains { $0.id == list.id }
+        if isNew, !FreeTier.canAddList(existing: lists.count, license: store.license, at: now) {
+            lastError = .needsFullVersion; return
+        }
         if let i = lists.firstIndex(where: { $0.id == list.id }) { lists[i] = list } else { lists.append(list) }
         store.lists = lists
         perform { try engine.syncMonitoring() }
@@ -162,6 +170,7 @@ final class AppModel {
             lastError = .forbiddenByStrictMode; return false
         }
         let enablingNew = schedule.isEnabled && !(existing?.isEnabled ?? false)
+        if !isFull { lastError = .needsFullVersion; return false }
         if enablingNew, !ActivityBudget.canEnableAnother(schedules: store.schedules, limits: store.limits) {
             lastError = .activityLimitReached; return false
         }
@@ -206,6 +215,7 @@ final class AppModel {
             if weakens && !policy.canWeakenLimit(limit.id) { lastError = .forbiddenByStrictMode; return false }
         }
         let enablingNew = limit.isEnabled && !(existing?.isEnabled ?? false)
+        if !isFull { lastError = .needsFullVersion; return false }
         if enablingNew, !ActivityBudget.canEnableAnother(schedules: store.schedules, limits: store.limits) {
             lastError = .activityLimitReached; return false
         }
@@ -231,7 +241,43 @@ final class AppModel {
     // MARK: Strict mode
 
     func setStrictMode(_ on: Bool) {
+        if on, !requireFull(.strictMode) { return }
         perform { try engine.setStrictMode(on) }
+    }
+
+    // MARK: Full version
+
+    var license: License { state.license }
+    var isFull: Bool { state.license.isFull(at: now) }
+    var canAddList: Bool { FreeTier.canAddList(existing: state.lists.count, license: state.license, at: now) }
+
+    /// True if the full version is available; otherwise shows the unlock screen.
+    func requireFull(_ reason: UnlockReason) -> Bool {
+        if isFull { return true }
+        unlockReason = reason
+        return false
+    }
+
+    /// Called by `Purchases` with what StoreKit says the user owns.
+    func licenseChanged(_ license: License) {
+        guard store.license != license else { return }
+        store.license = license
+        if authStatus == .approved, state.settings.onboardingDone {
+            try? engine.syncMonitoring()
+        } else {
+            engine.reconcile()
+        }
+        refresh()
+    }
+
+    private static let trialEndedShownKey = "trialEndedShown"
+
+    /// Shows the unlock screen once, the first time the app opens after the trial ended.
+    private func showTrialEndedOnce() {
+        guard case .trialEnded = license.access(at: now),
+              !UserDefaults.standard.bool(forKey: Self.trialEndedShownKey) else { return }
+        UserDefaults.standard.set(true, forKey: Self.trialEndedShownKey)
+        unlockReason = .trialEnded
     }
 
     // MARK: Helpers

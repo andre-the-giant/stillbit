@@ -7,7 +7,7 @@ public final class SharedStore: @unchecked Sendable { // UserDefaults is thread-
 
     enum Key: String, CaseIterable {
         case lists, schedules, limits, session, breakState, settings, limitStatuses
-        case appliedSources, monitoredSpecs, countingSince, trackedUsage, widget, schema
+        case appliedSources, monitoredSpecs, countingSince, trackedUsage, widget, schema, license
         var name: String { "v1.\(rawValue)" }
     }
 
@@ -43,10 +43,12 @@ public final class SharedStore: @unchecked Sendable { // UserDefaults is thread-
     public var countingSince: [String: Date] { get { read(.countingSince) ?? [:] } set { write(newValue, .countingSince) } }
     public var trackedUsage: TrackedUsage? { get { read(.trackedUsage) } set { write(newValue, .trackedUsage) } }
     public var widget: WidgetSnapshot? { get { read(.widget) } set { write(newValue, .widget) } }
+    /// Cached from StoreKit by the app. Free until the app has checked.
+    public var license: License { get { read(.license) ?? License() } set { write(newValue, .license) } }
 
     public func loadState() -> BlockingState {
         BlockingState(lists: lists, schedules: schedules, limits: limits, session: session,
-                      breakState: breakState, settings: settings, limitStatuses: limitStatuses)
+                      breakState: breakState, settings: settings, limitStatuses: limitStatuses, license: license)
     }
 
     /// Erases everything (used by tests and a future "reset" action).

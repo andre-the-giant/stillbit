@@ -11,12 +11,13 @@ struct SettingsView: View {
     @State private var showTrackingPicker = false
     @State private var trackingSelection = FamilyActivitySelection()
 
-    private var strictOn: Bool { model.state.settings.strictMode }
-    private var trackingOn: Bool { model.state.settings.trackingSelectionData != nil }
+    private var strictOn: Bool { model.state.strictModeOn(at: model.now) }
+    private var trackingOn: Bool { model.state.settings.trackingSelectionData != nil && model.isFull }
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: Theme.Space.l) {
+                FullVersionCard()
                 strictCard
                 trackingCard
                 accessCard
@@ -49,7 +50,7 @@ struct SettingsView: View {
             SectionLabel("Strict mode")
             VStack(alignment: .leading, spacing: Theme.Space.s) {
                 Toggle(isOn: Binding(get: { strictOn }, set: { on in
-                    if on { showStrictSheet = true }
+                    if on { if model.requireFull(.strictMode) { showStrictSheet = true } }
                     else if model.policy.canTurnOffStrictMode { model.setStrictMode(false) }
                     else { showStrictLocked = true }
                 })) {
@@ -83,6 +84,7 @@ struct SettingsView: View {
                     .fixedSize(horizontal: false, vertical: true)
                 HStack(spacing: Theme.Space.s) {
                     Button {
+                        guard model.requireFull(.widget) else { return }
                         trackingSelection = model.state.settings.trackingSelectionData.map(SelectionCoding.decode) ?? FamilyActivitySelection()
                         showTrackingPicker = true
                     } label: {

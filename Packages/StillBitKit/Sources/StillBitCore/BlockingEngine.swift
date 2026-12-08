@@ -7,6 +7,7 @@ public enum BlockingError: Error, Equatable, Sendable {
     case noSession
     case forbiddenByStrictMode
     case activityLimitReached
+    case needsFullVersion
     case scheduling(String)
 }
 
@@ -47,6 +48,7 @@ public final class BlockingEngine: Sendable {
     public func setStrictMode(_ on: Bool) throws(BlockingError) {
         var settings = store.settings
         guard settings.strictMode != on else { return }
+        if on, !store.license.isFull(at: now()) { throw .needsFullVersion }
         if !on {
             reconcile()
             guard policy().canTurnOffStrictMode else { throw .forbiddenByStrictMode }
@@ -71,7 +73,7 @@ public final class BlockingEngine: Sendable {
         if let s = state.session, s.isRunning(at: t) { throw .sessionAlreadyRunning }
         let session = FocusSession(listIDs: listIDs, startedAt: t,
                                    endsAt: t.addingTimeInterval(Double(minutes * 60)),
-                                   isStrict: state.settings.strictMode)
+                                   isStrict: state.strictModeOn(at: now()))
         try monitorSession(session)
         store.session = session
         reconcile(overrides: [.session: true])
@@ -124,14 +126,17 @@ public final class BlockingEngine: Sendable {
     public func syncMonitoring() throws(BlockingError) {
         let state = store.loadState()
         var wanted: [ActivitySpec] = []
-        for s in state.schedules where s.isEnabled && ScheduleRule.validate(s).isEmpty {
+        // Without the full version, schedules, limits and the widget total aren't monitored.
+        // Their data is kept, so buying (or restoring) brings them back as they were.
+        let full = state.license.isFull(at: now())
+        for s in state.schedules where full && s.isEnabled && ScheduleRule.validate(s).isEmpty {
             wanted.append(ScheduleRule.activitySpec(for: s))
         }
-        for l in state.limits where l.isEnabled {
+        for l in state.limits where full && l.isEnabled {
             guard let list = state.list(l.listID), !list.isEmpty else { continue }
             wanted.append(LimitRule.activitySpec(for: l, selectionData: list.selectionData))
         }
-        if let tracking = state.settings.trackingSelectionData {
+        if full, let tracking = state.settings.trackingSelectionData {
             wanted.append(TrackingRule.activitySpec(selectionData: tracking))
         }
 
@@ -260,9 +265,9 @@ public final class BlockingEngine: Sendable {
     func widgetSnapshot(state: BlockingState, active: Set<BlockSource>, at t: Date) -> WidgetSnapshot {
         let day = DayKey(t, calendar: calendar)
         let minutes = store.trackedUsage.flatMap { $0.day == day ? $0.minutes : nil }
-        var snap = WidgetSnapshot(approxMinutesToday: state.settings.trackingSelectionData == nil ? nil : (minutes ?? 0),
+        var snap = WidgetSnapshot(approxMinutesToday: state.settings.trackingSelectionData == nil || !state.license.isFull(at: t) ? nil : (minutes ?? 0),
                                   day: day, updatedAt: t)
-        snap.isStrict = active.contains { BlockPlanner.isStrict($0, state: state) }
+        snap.isStrict = active.contains { BlockPlanner.isStrict($0, state: state, at: t) }
 
         if active.contains(.session), let s = state.session {
             snap.activeKind = .session

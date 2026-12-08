@@ -105,6 +105,16 @@ enum Guide {
             .paragraph("No account, no ads, no analytics, no tracking. Your lists, schedules and settings are stored only on this iPhone."),
             .tip("Deleting StillBit erases all of its data and lifts every block."),
         ]),
+        GuideTopic(id: "full", icon: "lock.open", title: "Free and full version", summary: "What's free, and what the one-time purchase adds.", blocks: [
+            .paragraph("The free version includes one list and focus sessions, for as long as you like."),
+            .paragraph("The full version adds unlimited lists, schedules, daily limits, strict mode and the daily total in the widget. It's a one-time purchase, shared with your family through Family Sharing."),
+            .steps([
+                "Open Settings and find the StillBit card.",
+                "Start the free 7-day trial, or unlock the full version right away.",
+                "New iPhone? Open the same screen and tap Restore purchase.",
+            ]),
+            .tip("When the trial ends, nothing is deleted: your schedules and limits pause, and come back as soon as you unlock."),
+        ]),
         GuideTopic(id: "faq", icon: "questionmark.circle", title: "Questions", summary: "Short answers to common questions.", blocks: [
             .question("Why at least 15 minutes?", answer: "It's the shortest block iOS can schedule."),
             .question("Why can't I turn on more schedules or limits?", answer: "iOS lets an app watch about 20 activities. StillBit allows up to 16 schedules and limits switched on at once, so that sessions and breaks always work."),
