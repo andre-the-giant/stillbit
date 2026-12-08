@@ -148,7 +148,7 @@ Each step: build → test → commit → 3-line "test on your phone" summary →
 
 - [x] 0. Plan approved, decisions D1–D5 answered
 - [x] 1. XcodeGen project, all 6 targets, StillBitKit package skeleton, entitlements, App Group, xcstrings, PrivacyInfo, `.gitignore`, `docs/ENTITLEMENTS.md`. `xcodebuild build` for the Simulator passes.
-- [ ] 2. README (build, run on device, Family Controls Distribution request, one request per bundle ID) + `docs/PRIVACY.md`
+- [x] 2. README (build, run on device, Family Controls Distribution request, one request per bundle ID) + `docs/PRIVACY.md`
 - [ ] 3. Core: SharedStore, models, protocols, fakes, BlockingEngine skeleton + first tests
 - [ ] 4. Onboarding + authorization (+ refusal path)
 - [ ] 5. Block lists (FamilyActivityPicker, several named lists)
