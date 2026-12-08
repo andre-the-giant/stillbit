@@ -82,7 +82,13 @@ The Simulator can't show the authorization prompt for real, can't list your apps
 
 ## Requesting the Family Controls (Distribution) entitlement
 
-Apple approves this entitlement **per bundle ID**. StillBit needs **5 requests**, one per bundle ID listed in [docs/ENTITLEMENTS.md](docs/ENTITLEMENTS.md):
+Development signing works without it, but TestFlight and the App Store need **Family Controls (Distribution)**. Since 2026 Apple grants it **once per team**, not per bundle ID.
+
+1. Sign in to developer.apple.com as the Account Holder of team `G3W725JXPX`.
+2. Open <https://developer.apple.com/contact/request/family-controls-distribution>. The form shows your name, email and team, and Apple's terms.
+3. Read the terms (StillBit fits purpose 2: individual focus and personal device usage management), then click **Get Entitlement**.
+4. Wait for Apple: it may be granted right away or after a review by email.
+5. Once granted, open *Certificates, Identifiers & Profiles › Identifiers* and turn on **Family Controls (Distribution)** for these 5 App IDs, then save each one:
 
 ```
 com.yourwebsquad.stillbit
@@ -92,23 +98,7 @@ com.yourwebsquad.stillbit.shield-action
 com.yourwebsquad.stillbit.report
 ```
 
-The widget (`com.yourwebsquad.stillbit.widget`) doesn't need it.
-
-Steps:
-
-1. Run the app once on a device with automatic signing, so that all App IDs exist in your account. You can check them at <https://developer.apple.com/account/resources/identifiers/list>.
-2. Sign in as the **Account Holder** (or an Admin) of team `G3W725JXPX`.
-3. Open <https://developer.apple.com/contact/request/family-controls-distribution>.
-4. Fill in the form for the **first bundle ID**:
-   - App name: StillBit
-   - Bundle ID: `com.yourwebsquad.stillbit`
-   - Description: explain the use case honestly. For example: "StillBit is a personal Screen Time blocker. The user picks apps and websites with FamilyActivityPicker and blocks them during focus sessions, on schedules, or after a daily time budget. Authorization is `.individual`. No data leaves the device, and there is no account, analytics or advertising."
-   - For an extension, say what it does (for example "DeviceActivityMonitor extension of StillBit that applies and removes the shields").
-5. Submit, then **repeat steps 3–4 for each of the other 4 bundle IDs**. Each one is a separate request.
-6. Wait for Apple's emails, one per request. Approval can take from a few days to a few weeks.
-7. When all 5 are approved, check in *Certificates, Identifiers & Profiles* that each App ID shows **Family Controls (Distribution)**. Then archive in Xcode (*Product › Archive*) and upload to App Store Connect.
-
-If you ever change a bundle ID, you need to submit a new request for it.
+The widget (`com.yourwebsquad.stillbit.widget`) doesn't need it. The code needs no change: the targets already declare `com.apple.developer.family-controls`, and automatic signing creates the distribution profiles when you archive.
 
 ## App Store notes
 

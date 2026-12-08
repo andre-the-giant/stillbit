@@ -4,7 +4,7 @@ The steps in order. **Step 1 blocks everything else:** without the Family Contro
 
 ## 1. Family Controls (Distribution) entitlement
 
-You need 5 approvals, one per bundle ID. The steps are in [README › Requesting the Family Controls (Distribution) entitlement](../README.md#requesting-the-family-controls-distribution-entitlement). Approval takes from a few days to a few weeks. You can do steps 2 to 5 while you wait.
+One request for the whole team: open the form, read the terms, click **Get Entitlement**, then turn the capability on for the 5 App IDs once Apple grants it. Details: [README › Requesting the Family Controls (Distribution) entitlement](../README.md#requesting-the-family-controls-distribution-entitlement). You can do steps 2 to 5 while you wait.
 
 ## 2. Business setup (App Store Connect › Business)
 
