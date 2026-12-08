@@ -35,11 +35,10 @@ struct TodayView: View {
 
                 ActiveBlocksSection()
 
-                ZStack {
-                    ProgressView().accessibilityLabel(Text("Loading stats"))
-                    DeviceActivityReport(.todaySummary, filter: ReportFilters.today())
-                }
-                .frame(height: 230)
+                // The report draws transparently on the glass, so no spinner behind it
+                // (it would show through once the stats are loaded).
+                DeviceActivityReport(.todaySummary, filter: ReportFilters.today())
+                    .frame(height: 290)
                 .stillGlassCard(padding: 0)
                 .clipShape(.rect(cornerRadius: Theme.Radius.card, style: .continuous))
             }

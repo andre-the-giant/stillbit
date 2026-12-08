@@ -39,20 +39,33 @@ struct TodaySummaryView: View {
     nonisolated init(summary: UsageSummary) { self.summary = summary }
 
     var body: some View {
+        // Shows as many top apps as fit (3, 2, 1, or none at large text sizes) instead of overflowing.
+        ViewThatFits(in: .vertical) {
+            content(apps: 3)
+            content(apps: 2)
+            content(apps: 1)
+            content(apps: 0)
+        }
+        .padding(.horizontal, Theme.Space.l)
+        .padding(.top, Theme.Space.l)
+        .padding(.bottom, Theme.Space.m)
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
+        .environment(\.colorScheme, .dark) // shown on the photo, inside a glass card
+    }
+
+    private func content(apps count: Int) -> some View {
         VStack(alignment: .leading, spacing: Theme.Space.m) {
             TotalHeader(label: "Screen time today", total: summary.total)
             if summary.apps.isEmpty {
                 Text("No screen time recorded yet today.")
                     .font(.subheadline)
                     .foregroundStyle(Theme.inkSecondary)
-            } else {
-                TopApps(apps: Array(summary.apps.prefix(3)), total: summary.total)
+                    .fixedSize(horizontal: false, vertical: true)
+            } else if count > 0 {
+                TopApps(apps: Array(summary.apps.prefix(count)), total: summary.total)
             }
-            Spacer(minLength: 0)
         }
-        .padding(Theme.Space.l)
-        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
-        .environment(\.colorScheme, .dark) // shown on the photo, inside a glass card
+        .frame(maxWidth: .infinity, alignment: .topLeading)
     }
 }
 
