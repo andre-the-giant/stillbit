@@ -16,3 +16,8 @@ Each finished step adds 3 lines here. Run `xcodegen generate` after pulling.
 1. Nothing new on screen. Core logic only: BlockingEngine, schedule, limit and strict-mode rules (47 unit tests, `swift test`).
 2. Optional: run `cd Packages/StillBitKit && swift test` on the Mac.
 3. Note: one DeviceActivity per schedule (repeating daily, weekdays filtered in code), at most 16 schedules + limits combined.
+
+## Step 4: onboarding and authorization
+1. Fresh install: go through Welcome → How it works → Allow access. The Screen Time prompt appears; approve with Face ID.
+2. Refusal: delete the app, reinstall, tap "Don't Allow". You should see the refusal card, "Try again" and "Open Settings". Then try again and approve.
+3. Tracking step: choose "Choose what to track", select every category, Finish. The app lands on the 5 tabs. Switch the iPhone to French and check the texts.

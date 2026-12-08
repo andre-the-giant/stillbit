@@ -1,5 +1,16 @@
 {
   "sourceLanguage": "en",
-  "strings": {},
+  "strings": {
+    "StillBit": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "StillBit"
+          }
+        }
+      }
+    }
+  },
   "version": "1.0"
 }

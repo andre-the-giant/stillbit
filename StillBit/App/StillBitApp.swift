@@ -1,11 +1,17 @@
-import SwiftUI
 import StillBitCore
+import StillBitDesign
+import StillBitScreenTime
+import SwiftUI
 
 @main
 struct StillBitApp: App {
+    @State private var model = AppModel(engine: ScreenTime.makeEngine(), auth: ScreenTimeAuthorization())
+
     var body: some Scene {
         WindowGroup {
-            Text("StillBit")
+            RootView()
+                .environment(model)
+                .tint(Theme.accent)
         }
     }
 }

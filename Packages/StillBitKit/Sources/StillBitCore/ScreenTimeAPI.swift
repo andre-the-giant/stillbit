@@ -50,7 +50,8 @@ public enum AuthStatus: Sendable, Equatable {
 }
 
 /// Screen Time authorization. Real implementation: `AuthorizationCenter.shared`.
-public protocol AuthorizationProviding: Sendable {
+@MainActor
+public protocol AuthorizationProviding: AnyObject {
     var status: AuthStatus { get }
     func request() async throws
 }

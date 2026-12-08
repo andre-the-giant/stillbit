@@ -1,5 +1,366 @@
 {
   "sourceLanguage": "en",
-  "strings": {},
+  "strings": {
+    "Allow access": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autoriser l'accès"
+          }
+        }
+      }
+    },
+    "Allow Screen Time access": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autoriser l'accès à Temps d'écran"
+          }
+        }
+      }
+    },
+    "Block lists": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listes de blocage"
+          }
+        }
+      }
+    },
+    "Block now, on a timetable, or once a daily budget is used.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bloquez tout de suite, selon un horaire, ou une fois un budget quotidien épuisé."
+          }
+        }
+      }
+    },
+    "Change selection": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifier la sélection"
+          }
+        }
+      }
+    },
+    "Choose what to track": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisir quoi suivre"
+          }
+        }
+      }
+    },
+    "Continue": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuer"
+          }
+        }
+      }
+    },
+    "Finish": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminer"
+          }
+        }
+      }
+    },
+    "Focus, schedules, limits": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Focus, horaires, limites"
+          }
+        }
+      }
+    },
+    "Get started": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Commencer"
+          }
+        }
+      }
+    },
+    "How StillBit works": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comment fonctionne StillBit"
+          }
+        }
+      }
+    },
+    "In the list, select every category.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dans la liste, sélectionnez toutes les catégories."
+          }
+        }
+      }
+    },
+    "iOS turned off StillBit's Screen Time access. This can happen after an iOS update. Your lists and schedules are safe, but nothing is blocked until you allow access again.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iOS a désactivé l'accès de StillBit à Temps d'écran. Cela peut arriver après une mise à jour d'iOS. Vos listes et horaires sont conservés, mais rien n'est bloqué tant que vous n'autorisez pas de nouveau l'accès."
+          }
+        }
+      }
+    },
+    "Lists": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listes"
+          }
+        }
+      }
+    },
+    "Make room for what matters.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faites de la place pour l'essentiel."
+          }
+        }
+      }
+    },
+    "Open Settings": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir Réglages"
+          }
+        }
+      }
+    },
+    "Optional. Select all apps and categories once, and StillBit will show your approximate screen time today, to the nearest 15 minutes.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Facultatif. Sélectionnez une fois toutes les apps et catégories, et StillBit affichera votre temps d'écran approximatif du jour, à 15 minutes près."
+          }
+        }
+      }
+    },
+    "Paid once. No account, no ads, no tracking. Everything stays on your iPhone.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Payé une fois. Pas de compte, pas de pub, aucun pistage. Tout reste sur votre iPhone."
+          }
+        }
+      }
+    },
+    "Pick the apps, categories and websites that distract you.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisissez les apps, catégories et sites qui vous distraient."
+          }
+        }
+      }
+    },
+    "Private by design": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privé par conception"
+          }
+        }
+      }
+    },
+    "Rules": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Règles"
+          }
+        }
+      }
+    },
+    "Screen Time access is off": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'accès à Temps d'écran est désactivé"
+          }
+        }
+      }
+    },
+    "See today's total in the widget": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre total du jour dans le widget"
+          }
+        }
+      }
+    },
+    "Selection saved": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sélection enregistrée"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réglages"
+          }
+        }
+      }
+    },
+    "Skip for now": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plus tard"
+          }
+        }
+      }
+    },
+    "Stats": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stats"
+          }
+        }
+      }
+    },
+    "Step %lld of %lld": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Étape %1$lld sur %2$lld"
+          }
+        }
+      }
+    },
+    "StillBit": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "StillBit"
+          }
+        }
+      }
+    },
+    "StillBit can't block anything without Screen Time access.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "StillBit ne peut rien bloquer sans l'accès à Temps d'écran."
+          }
+        }
+      }
+    },
+    "StillBit never sees which apps you use. iOS keeps that private.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "StillBit ne voit jamais quelles apps vous utilisez. iOS garde cela privé."
+          }
+        }
+      }
+    },
+    "StillBit quiets the apps that pull you away, on your terms.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "StillBit fait taire les apps qui vous dispersent, selon vos règles."
+          }
+        }
+      }
+    },
+    "StillBit uses Apple's Screen Time to block apps. iOS will ask you to confirm with Face ID or your passcode.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "StillBit utilise Temps d'écran d'Apple pour bloquer les apps. iOS vous demandera de confirmer avec Face ID ou votre code."
+          }
+        }
+      }
+    },
+    "Tap Try again and confirm with Face ID or your passcode. If no prompt appears, open Settings › Screen Time and allow StillBit, then come back.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touchez Réessayer et confirmez avec Face ID ou votre code. Si rien ne s'affiche, ouvrez Réglages › Temps d'écran, autorisez StillBit, puis revenez."
+          }
+        }
+      }
+    },
+    "Today": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aujourd'hui"
+          }
+        }
+      }
+    },
+    "Try again": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réessayer"
+          }
+        }
+      }
+    }
+  },
   "version": "1.0"
 }
