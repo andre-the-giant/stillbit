@@ -1191,6 +1191,16 @@
         }
       }
     },
+    "Photos from Unsplash by %@.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photos Unsplash de %@."
+          }
+        }
+      }
+    },
     "Pick the apps, categories and websites that distract you.": {
       "localizations": {
         "fr": {

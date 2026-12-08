@@ -11,8 +11,26 @@ struct BackdropPhoto: Sendable {
 }
 
 enum BackdropCatalog {
-    /// Filled in when the photos are added to Assets.xcassets/Backdrops.
-    static let photos: [BackdropPhoto] = []
+    /// Photos from Unsplash (free Unsplash License), in Assets.xcassets/Backdrops.
+    static let photos: [BackdropPhoto] = [
+        BackdropPhoto(asset: "backdrop-morning-1", slot: .morning, photographer: "G"),
+        BackdropPhoto(asset: "backdrop-morning-2", slot: .morning, photographer: "Colin Watts"),
+        BackdropPhoto(asset: "backdrop-morning-3", slot: .morning, photographer: "Pascal Debrunner"),
+        BackdropPhoto(asset: "backdrop-morning-4", slot: .morning, photographer: "Jaakko Kemppainen"),
+        BackdropPhoto(asset: "backdrop-day-1", slot: .day, photographer: "Lucas van Oort"),
+        BackdropPhoto(asset: "backdrop-day-2", slot: .day, photographer: "Daniel Rauber"),
+        BackdropPhoto(asset: "backdrop-day-3", slot: .day, photographer: "Timothy Black"),
+        BackdropPhoto(asset: "backdrop-evening-1", slot: .evening, photographer: "Ahmet Yüksek"),
+        BackdropPhoto(asset: "backdrop-evening-2", slot: .evening, photographer: "Abigail Ducote"),
+        BackdropPhoto(asset: "backdrop-night-1", slot: .night, photographer: "Sam Burrough"),
+        BackdropPhoto(asset: "backdrop-night-2", slot: .night, photographer: "Kenny"),
+    ]
+
+    /// Unique photographer names, for the credits.
+    static var photographers: [String] {
+        var seen = Set<String>()
+        return photos.map(\.photographer).filter { seen.insert($0).inserted }
+    }
 
     static func photo(for date: Date, calendar: Calendar = .current) -> BackdropPhoto? {
         let slot = DaySlot.at(date, calendar: calendar)

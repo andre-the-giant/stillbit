@@ -1,0 +1,15 @@
+{
+  "images": [
+    {
+      "filename": "backdrop-morning-3.jpg",
+      "idiom": "universal"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  },
+  "properties": {
+    "compression-type": "lossy"
+  }
+}

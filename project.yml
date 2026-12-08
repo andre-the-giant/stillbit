@@ -53,6 +53,7 @@ targets:
         UIApplicationSceneManifest:
           UIApplicationSupportsMultipleScenes: false
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIRequiresFullScreen: true
         CFBundleURLTypes:
           - CFBundleURLName: com.yourwebsquad.stillbit
             CFBundleURLSchemes: [stillbit]

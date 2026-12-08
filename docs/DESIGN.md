@@ -22,7 +22,7 @@ Built from UI UX Pro Max output (SwiftUI stack). Tokens live in `Packages/StillB
 
 ## Photos
 
-Today, onboarding and the permission screens sit on a full-screen nature photo (free Unsplash License) that matches the time of day: morning 05–11, day 11–17, evening 17–21, night 21–05. Each slot rotates daily. These screens are always shown in dark appearance, with a black scrim (35% → 75%) for legibility and frosted-glass cards (solid under Reduce Transparency). Photographers are credited in Settings › About. Until the photos are bundled, a cool gradient per slot stands in.
+Today, onboarding and the permission screens sit on a full-screen nature photo (free Unsplash License) that matches the time of day: morning 05–11, day 11–17, evening 17–21, night 21–05. Each slot rotates daily. These screens are always shown in dark appearance, with a black scrim (35% → 75%) for legibility and frosted-glass cards (solid under Reduce Transparency). Photographers are credited in Settings › About. 11 photos are bundled (morning 4, day 3, evening 2, night 2), center-cropped to 1170×2532 JPEG, about 3.8 MB in total. If an image can't be loaded, a cool gradient for the slot stands in. To change a photo, edit `BackdropCatalog` in `StillBit/Support/Backdrop.swift`.
 
 ## Controls: the "ring and dot" language
 

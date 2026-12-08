@@ -136,6 +136,11 @@ struct SettingsView: View {
                     .font(.subheadline)
                     .foregroundStyle(Theme.inkSecondary)
                     .fixedSize(horizontal: false, vertical: true)
+                Divider().overlay(Theme.hairline)
+                Text("Photos from Unsplash by \(BackdropCatalog.photographers.formatted(.list(type: .and))).")
+                    .font(.footnote)
+                    .foregroundStyle(Theme.inkTertiary)
+                    .fixedSize(horizontal: false, vertical: true)
             }
             .stillCard()
         }
