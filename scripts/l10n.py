@@ -5,7 +5,7 @@ Usage (after an xcodebuild build with -derivedDataPath build/dd):
     python3 scripts/l10n.py [--fr translations.json]
 
 - Adds every key the compiler extracted (*.stringsdata) to its target's Localizable.xcstrings.
-- Marks keys no longer used in code as stale.
+- Removes keys no longer used in code.
 - Applies French translations from the JSON file. A value is either a string, or for plurals
   {"en": {"one": "...", "other": "..."}, "fr": {"one": "...", "other": "..."}}.
 - Prints keys that still miss a French translation and exits 1 if there are any.
@@ -39,7 +39,7 @@ def localization(value):
 
 def extracted_keys(target):
     keys = set()
-    pattern = os.path.join(BUILD, "Build", "Intermediates.noindex", "**", f"{target}.build", "**", "*.stringsdata")
+    pattern = os.path.join(BUILD, "Build", "Intermediates.noindex", "StillBit.build", "*", f"{target}.build", "**", "*.stringsdata")
     for path in glob.glob(pattern, recursive=True):
         with open(path) as f:
             data = json.load(f)
@@ -65,9 +65,9 @@ def main():
         for key in keys:
             entry = strings.setdefault(key, {})
             entry.pop("extractionState", None)
-        for key, entry in strings.items():
-            if key not in keys and entry.get("extractionState") != "manual":
-                entry["extractionState"] = "stale"
+        # Keys no longer used in code are dropped (the code is the source of truth).
+        for key in [k for k, e in strings.items() if k not in keys and e.get("extractionState") != "manual"]:
+            del strings[key]
 
         for key, entry in strings.items():
             if key not in fr:

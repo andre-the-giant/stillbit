@@ -1,5 +1,106 @@
 {
   "sourceLanguage": "en",
-  "strings": {},
+  "strings": {
+    "%@ is paused": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ est en pause"
+          }
+        }
+      }
+    },
+    "Back to what you came here for.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revenez à ce qui compte pour vous."
+          }
+        }
+      }
+    },
+    "Close app": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fermer l'app"
+          }
+        }
+      }
+    },
+    "Paused for now": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En pause pour l'instant"
+          }
+        }
+      }
+    },
+    "Stillness is a skill. You're practicing it.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le calme, ça s'apprend. Vous êtes en train de vous entraîner."
+          }
+        }
+      }
+    },
+    "Take a 15-min break": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faire une pause de 15 min"
+          }
+        }
+      }
+    },
+    "Take a breath. This can wait.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Respirez. Ça peut attendre."
+          }
+        }
+      }
+    },
+    "Until %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jusqu'à %@"
+          }
+        }
+      }
+    },
+    "You set this block for a reason.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous avez mis ce blocage pour une bonne raison."
+          }
+        }
+      }
+    },
+    "Your attention is worth protecting.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre attention mérite d'être protégée."
+          }
+        }
+      }
+    }
+  },
   "version": "1.0"
 }

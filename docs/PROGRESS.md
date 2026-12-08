@@ -46,3 +46,8 @@ Each finished step adds 3 lines here. Run `xcodegen generate` after pulling.
 1. Settings › Strict mode: the warning screen lists the costs; turn it on by holding the button about 1.5 s (letting go early resets it).
 2. Start a 15-min focus: there's no End button, only "+15 min". During a strict schedule, its switch and editor are locked, and the list editor refuses to remove apps.
 3. Try to turn strict mode off while something is blocking: you get an explanation. Once the block ends, it turns off normally.
+
+## Step 10: blocking screen
+1. Start a non-strict focus, open a blocked app: StillBit's screen shows the brass mark, "<App> is paused", a calm line, "Until hh:mm", "Close app" and "Take a 15-min break".
+2. Tap the break button: the app opens; 15 minutes later it's blocked again. Note: if iOS refuses to schedule from the shield, the button does nothing (check Console for "Break refused").
+3. Turn strict mode on and start a session: the blocking screen shows only "Close app". Check light/dark mode and a blocked website in Safari.
