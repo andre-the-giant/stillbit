@@ -168,7 +168,7 @@ struct SettingsView: View {
                     Image("YourWebSquadLogo")
                         .resizable()
                         .scaledToFit()
-                        .frame(height: 30)
+                        .frame(height: 26)
                         .accessibilityLabel(Text(verbatim: "Your Web Squad"))
                     Text("We develop apps with respect for your privacy. No tracking shit.")
                         .font(.subheadline)
