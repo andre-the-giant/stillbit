@@ -58,16 +58,48 @@ struct TodayView: View {
     }
 
     private var greeting: some View {
-        VStack(alignment: .leading, spacing: Theme.Space.xxs) {
-            Text(Greeting.text())
-                .font(.stillDisplay)
-                .foregroundStyle(Theme.ink)
-                .accessibilityAddTraits(.isHeader)
-            Text(Date.now, format: .dateTime.weekday(.wide).day().month(.wide))
-                .font(.subheadline)
-                .foregroundStyle(Theme.inkSecondary)
+        let quote = Quotes.today()
+        return VStack(alignment: .leading, spacing: Theme.Space.l) {
+            // Greeting on the left, date on the right; stacked when the text is large.
+            ViewThatFits(in: .horizontal) {
+                HStack(alignment: .firstTextBaseline, spacing: Theme.Space.s) {
+                    greetingText
+                    Spacer(minLength: Theme.Space.s)
+                    dateText
+                }
+                VStack(alignment: .leading, spacing: Theme.Space.xxs) {
+                    greetingText
+                    dateText
+                }
+            }
+
+            VStack(alignment: .leading, spacing: Theme.Space.xs) {
+                Text("“\(Text(quote.text))”")
+                    .font(.system(.title3, design: .serif).italic())
+                    .foregroundStyle(Theme.ink.opacity(0.92))
+                    .lineSpacing(2)
+                    .fixedSize(horizontal: false, vertical: true)
+                Text(quote.author)
+                    .font(.footnote.weight(.medium))
+                    .foregroundStyle(Theme.inkSecondary)
+                    .frame(maxWidth: .infinity, alignment: .trailing)
+            }
+            .accessibilityElement(children: .combine)
         }
         .padding(.top, Theme.Space.xl)
+    }
+
+    private var greetingText: some View {
+        Text(Greeting.text())
+            .font(.stillDisplay)
+            .foregroundStyle(Theme.ink)
+            .accessibilityAddTraits(.isHeader)
+    }
+
+    private var dateText: some View {
+        Text(Date.now, format: .dateTime.weekday(.wide).day().month(.wide))
+            .font(.subheadline)
+            .foregroundStyle(Theme.inkSecondary)
     }
 }
 

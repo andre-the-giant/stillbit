@@ -331,6 +331,26 @@
         }
       }
     },
+    "Albert Camus": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Albert Camus"
+          }
+        }
+      }
+    },
+    "All of humanity's unhappiness comes from one thing: not knowing how to stay quietly in a room.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tout le malheur des hommes vient d'une seule chose, qui est de ne savoir pas demeurer en repos dans une chambre."
+          }
+        }
+      }
+    },
     "Allow access": {
       "localizations": {
         "fr": {
@@ -361,6 +381,46 @@
         }
       }
     },
+    "Almost everything will work again if you unplug it for a few minutes, including you.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Presque tout refonctionne si on le débranche quelques minutes. Vous aussi."
+          }
+        }
+      }
+    },
+    "Anne Lamott": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anne Lamott"
+          }
+        }
+      }
+    },
+    "Annie Dillard": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annie Dillard"
+          }
+        }
+      }
+    },
+    "Antoine de Saint-Exupéry": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Antoine de Saint-Exupéry"
+          }
+        }
+      }
+    },
     "Apps, categories and websites": {
       "localizations": {
         "fr": {
@@ -371,12 +431,42 @@
         }
       }
     },
+    "Attention is the rarest and purest form of generosity.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'attention est la forme la plus rare et la plus pure de la générosité."
+          }
+        }
+      }
+    },
     "Before you turn on strict mode": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Avant d'activer le mode strict"
+          }
+        }
+      }
+    },
+    "Benjamin Franklin": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Benjamin Franklin"
+          }
+        }
+      }
+    },
+    "Blaise Pascal": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blaise Pascal"
           }
         }
       }
@@ -801,6 +891,16 @@
         }
       }
     },
+    "Do each thing as if it were the last thing you do in your life.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fais chaque action comme si c'était la dernière de ta vie."
+          }
+        }
+      }
+    },
     "Does StillBit work on my other devices?": {
       "localizations": {
         "fr": {
@@ -1161,6 +1261,16 @@
         }
       }
     },
+    "Henry David Thoreau": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Henry David Thoreau"
+          }
+        }
+      }
+    },
     "Hold to turn on strict mode": {
       "localizations": {
         "fr": {
@@ -1191,6 +1301,26 @@
         }
       }
     },
+    "How we spend our days is, of course, how we spend our lives.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La façon dont nous passons nos journées est, bien sûr, la façon dont nous passons notre vie."
+          }
+        }
+      }
+    },
+    "I went to the woods because I wished to live deliberately.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je suis allé dans les bois parce que je voulais vivre délibérément."
+          }
+        }
+      }
+    },
     "If no prompt appears, open Settings › Screen Time and allow StillBit.": {
       "localizations": {
         "fr": {
@@ -1217,6 +1347,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dans Règles › Limites quotidiennes, touchez Ajouter une limite quotidienne."
+          }
+        }
+      }
+    },
+    "In the depths of winter, I finally learned that within me there lay an invincible summer.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Au milieu de l'hiver, j'apprenais enfin qu'il y avait en moi un été invincible."
           }
         }
       }
@@ -1321,6 +1461,26 @@
         }
       }
     },
+    "It is not that we have a short time to live, but that we waste a lot of it.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce n'est pas que nous ayons peu de temps, c'est que nous en perdons beaucoup."
+          }
+        }
+      }
+    },
+    "It is the time you spent on your rose that makes your rose so important.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "C'est le temps que tu as perdu pour ta rose qui fait ta rose si importante."
+          }
+        }
+      }
+    },
     "It's the shortest block iOS can schedule.": {
       "localizations": {
         "fr": {
@@ -1331,12 +1491,72 @@
         }
       }
     },
+    "Jean de La Fontaine": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jean de La Fontaine"
+          }
+        }
+      }
+    },
+    "Jim Elliot": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jim Elliot"
+          }
+        }
+      }
+    },
+    "John Lubbock": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "John Lubbock"
+          }
+        }
+      }
+    },
     "Keep focusing": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Continuer"
+          }
+        }
+      }
+    },
+    "Knowing others is intelligence. Knowing yourself is true wisdom.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connaître les autres est intelligence. Se connaître soi-même est vraie sagesse."
+          }
+        }
+      }
+    },
+    "Lao Tzu": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lao-Tseu"
+          }
+        }
+      }
+    },
+    "Life is long, if you know how to use it.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La vie est longue si l'on sait en user."
           }
         }
       }
@@ -1371,12 +1591,42 @@
         }
       }
     },
+    "Live in each season as it passes; breathe the air, drink the drink, taste the fruit.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vivez chaque saison comme elle vient : respirez l'air, buvez la boisson, goûtez le fruit."
+          }
+        }
+      }
+    },
     "Loading stats": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Chargement des stats"
+          }
+        }
+      }
+    },
+    "Lost time is never found again.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le temps perdu ne se retrouve jamais."
+          }
+        }
+      }
+    },
+    "Make haste slowly, and without losing heart.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hâtez-vous lentement, et sans perdre courage."
           }
         }
       }
@@ -1401,12 +1651,32 @@
         }
       }
     },
+    "Marcus Aurelius": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Marc Aurèle"
+          }
+        }
+      }
+    },
     "More than one list is part of the full version.": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Plusieurs listes, c'est dans la version complète."
+          }
+        }
+      }
+    },
+    "My experience is what I agree to attend to.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mon expérience, c'est ce à quoi j'accepte de prêter attention."
           }
         }
       }
@@ -1497,6 +1767,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Actualités"
+          }
+        }
+      }
+    },
+    "Nicolas Boileau": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicolas Boileau"
           }
         }
       }
@@ -1661,6 +1941,16 @@
         }
       }
     },
+    "One sees clearly only with the heart. What is essential is invisible to the eye.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On ne voit bien qu'avec le cœur. L'essentiel est invisible pour les yeux."
+          }
+        }
+      }
+    },
     "One-time purchase. No subscription. Shared with your family through Family Sharing.": {
       "localizations": {
         "fr": {
@@ -1771,6 +2061,16 @@
         }
       }
     },
+    "Our life is frittered away by detail. Simplify, simplify.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notre vie se gaspille en détails. Simplifiez, simplifiez."
+          }
+        }
+      }
+    },
     "Our other apps": {
       "localizations": {
         "fr": {
@@ -1807,6 +2107,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Payé une fois. Rien ne quitte votre iPhone."
+          }
+        }
+      }
+    },
+    "Perfection is reached not when there is nothing left to add, but when there is nothing left to take away.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il semble que la perfection soit atteinte non quand il n'y a plus rien à ajouter, mais quand il n'y a plus rien à retrancher."
           }
         }
       }
@@ -1907,6 +2217,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Des blocages récurrents, aux jours et heures de votre choix."
+          }
+        }
+      }
+    },
+    "Rest is not idleness.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le repos n'est pas l'oisiveté."
           }
         }
       }
@@ -2061,6 +2381,16 @@
         }
       }
     },
+    "Seneca": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sénèque"
+          }
+        }
+      }
+    },
     "Set the start and end times, the days, and the lists to block.": {
       "localizations": {
         "fr": {
@@ -2117,6 +2447,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Affiche votre temps d'écran approximatif du jour dans le widget, à 15 minutes près. Sélectionnez toutes les catégories pour tout compter."
+          }
+        }
+      }
+    },
+    "Simone Weil": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Simone Weil"
           }
         }
       }
@@ -2541,6 +2881,16 @@
         }
       }
     },
+    "The journey of a thousand miles begins with a single step.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un voyage de mille lieues commence par un premier pas."
+          }
+        }
+      }
+    },
     "The session keeps running and ends on time, even if you close StillBit.": {
       "localizations": {
         "fr": {
@@ -2557,6 +2907,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Le widget affiche le blocage en cours et son compte à rebours, ou votre prochain horaire."
+          }
+        }
+      }
+    },
+    "There's no use running; you have to set off on time.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rien ne sert de courir ; il faut partir à point."
           }
         }
       }
@@ -2821,6 +3181,16 @@
         }
       }
     },
+    "Voltaire": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voltaire"
+          }
+        }
+      }
+    },
     "Waiting for approval. StillBit unlocks as soon as it's approved.": {
       "localizations": {
         "fr": {
@@ -2837,6 +3207,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nous développons des apps qui respectent votre vie privée. Aucun pistage, jamais."
+          }
+        }
+      }
+    },
+    "We must cultivate our garden.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il faut cultiver notre jardin."
           }
         }
       }
@@ -2921,12 +3301,42 @@
         }
       }
     },
+    "Wherever you are, be all there.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Où que vous soyez, soyez-y pleinement."
+          }
+        }
+      }
+    },
     "While a schedule or limit is blocking, you can't turn it off, edit it, or remove apps from its lists.": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Tant qu'un horaire ou une limite bloque, vous ne pouvez ni le désactiver, ni le modifier, ni retirer des apps de ses listes."
+          }
+        }
+      }
+    },
+    "While we put off living, life speeds by.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pendant qu'on remet à plus tard, la vie passe."
+          }
+        }
+      }
+    },
+    "Whoever knows that enough is enough will always have enough.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qui sait se contenter de ce qui suffit a toujours assez."
           }
         }
       }
@@ -2957,6 +3367,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Widget"
+          }
+        }
+      }
+    },
+    "William James": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "William James"
           }
         }
       }
@@ -3067,6 +3487,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Votre essai est terminé. Une liste et les sessions focus restent gratuites."
+          }
+        }
+      }
+    },
+    "“%@”": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "« %@ »"
           }
         }
       }
