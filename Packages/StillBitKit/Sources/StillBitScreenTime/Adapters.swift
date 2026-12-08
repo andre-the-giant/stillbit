@@ -81,6 +81,23 @@ public final class ScreenTimeAuthorization: AuthorizationProviding {
     public func request() async throws {
         try await AuthorizationCenter.shared.requestAuthorization(for: .individual)
     }
+
+    /// Status changes as iOS reports them (including the late update after launch).
+    public func statusUpdates() -> AsyncStream<AuthStatus> {
+        AsyncStream { continuation in
+            let task = Task { @MainActor in
+                for await status in AuthorizationCenter.shared.$authorizationStatus.values {
+                    switch status {
+                    case .approved: continuation.yield(.approved)
+                    case .denied: continuation.yield(.denied)
+                    default: continuation.yield(.notDetermined)
+                    }
+                }
+                continuation.finish()
+            }
+            continuation.onTermination = { _ in task.cancel() }
+        }
+    }
 }
 
 public enum ScreenTime {

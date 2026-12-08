@@ -61,3 +61,8 @@ Each finished step adds 3 lines here. Run `xcodegen generate` after pulling.
 1. Add the StillBit widget (small and medium) to the Home Screen. With nothing running, it shows the next schedule or "Nothing scheduled".
 2. Start a focus session: within a few seconds the widget shows "Focus", the list name and a live countdown (a lock icon in strict mode).
 3. With the daily total on (Settings › Widget), the total rises in 15-minute steps as you use the phone ("≈ 1 hr 15 min").
+
+## Step 13: permission health check
+1. Settings › Screen Time › (apps with Screen Time access) › turn StillBit off, then return to StillBit: the "Screen Time access is off" screen appears with Try again / Open Settings.
+2. Tap Try again and approve: the app returns to the tabs, and schedules and limits are monitored again (check that a schedule still fires).
+3. Cold launch with access granted: no permission screen flashes (at most a brief brass mark).

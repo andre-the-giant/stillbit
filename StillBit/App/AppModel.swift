@@ -6,12 +6,13 @@ import StillBitCore
 @MainActor
 @Observable
 final class AppModel {
-    enum Route: Equatable { case onboarding, permissionLost, main }
-
     let engine: BlockingEngine
     let auth: any AuthorizationProviding
 
     private(set) var authStatus: AuthStatus
+    /// False during the first moments after launch, while iOS may still report a stale status.
+    private(set) var statusSettled = false
+    private var wasApproved: Bool
     private(set) var state: BlockingState
     private(set) var activeSources: Set<BlockSource>
     /// Set by actions that fail, shown as an alert.
@@ -21,6 +22,7 @@ final class AppModel {
         self.engine = engine
         self.auth = auth
         authStatus = auth.status
+        wasApproved = auth.status == .approved
         state = engine.store.loadState()
         activeSources = engine.store.appliedSources
     }
@@ -28,9 +30,8 @@ final class AppModel {
     var store: SharedStore { engine.store }
     var now: Date { Date() }
 
-    var route: Route {
-        if !state.settings.onboardingDone { return .onboarding }
-        return authStatus == .approved ? .main : .permissionLost
+    var route: AppRoute {
+        AppRoute.resolve(onboardingDone: state.settings.onboardingDone, status: authStatus, statusSettled: statusSettled)
     }
 
     var policy: StrictPolicy {
@@ -44,12 +45,39 @@ final class AppModel {
         activeSources = store.appliedSources
     }
 
+    /// Permission health check, run on every launch and every return to the foreground.
     /// Repairs shields and monitoring (missed callbacks, edits from extensions), then refreshes.
     func becameActive() {
         refresh()
+        if authStatus != .approved && !statusSettled {
+            // Give iOS a moment to report the real status before showing the "access lost" screen.
+            Task {
+                try? await Task.sleep(for: .seconds(1.2))
+                statusSettled = true
+                refresh()
+                handleStatusChange()
+            }
+        } else {
+            statusSettled = true
+        }
+        handleStatusChange()
         guard authStatus == .approved else { return }
         engine.reconcile()
         refresh()
+    }
+
+    /// Called with live status updates from iOS.
+    func authorizationChanged(_ status: AuthStatus) {
+        authStatus = status
+        handleStatusChange()
+    }
+
+    /// When access comes back after being lost, re-register all monitoring (iOS may have dropped it).
+    private func handleStatusChange() {
+        let approved = authStatus == .approved
+        defer { wasApproved = approved }
+        guard approved, !wasApproved, state.settings.onboardingDone else { return }
+        perform { try engine.syncMonitoring() }
     }
 
     // MARK: Authorization

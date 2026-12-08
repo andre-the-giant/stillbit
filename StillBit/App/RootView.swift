@@ -1,3 +1,4 @@
+import StillBitCore
 import StillBitDesign
 import SwiftUI
 
@@ -12,6 +13,12 @@ struct RootView: View {
             case .onboarding:
                 OnboardingView()
                     .transition(.opacity)
+            case .checking:
+                ZStack { StillMark(size: 64) }
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+                    .stillBackground()
+                    .accessibilityElement()
+                    .accessibilityLabel(Text("Checking Screen Time access"))
             case .permissionLost:
                 PermissionView(mode: .lost)
                     .transition(.opacity)

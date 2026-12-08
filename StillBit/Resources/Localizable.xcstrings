@@ -411,6 +411,16 @@
         }
       }
     },
+    "Checking Screen Time access": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vérification de l'accès à Temps d'écran"
+          }
+        }
+      }
+    },
     "Choose apps and websites": {
       "localizations": {
         "fr": {

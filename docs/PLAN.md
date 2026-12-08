@@ -159,7 +159,7 @@ Each step: build → test → commit → 3-line "test on your phone" summary →
 - [x] 10. Blocking screen (ShieldConfig + ShieldAction)
 - [x] 11. Stats (report extension)
 - [x] 12. Widget
-- [ ] 13. Permission health check (PermissionLost screen, deep link to Settings)
+- [x] 13. Permission health check (PermissionLost screen, deep link to Settings)
 - [ ] 14. Accessibility + French copy pass, final review
 
 Notes:
