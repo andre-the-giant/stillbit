@@ -23,7 +23,10 @@ struct TodayView: View {
 
                 ActiveBlocksSection()
 
-                DeviceActivityReport(.todaySummary, filter: ReportFilters.today())
+                ZStack {
+                    ProgressView().accessibilityLabel(Text("Loading stats"))
+                    DeviceActivityReport(.todaySummary, filter: ReportFilters.today())
+                }
                     .frame(height: 250)
                     .clipShape(.rect(cornerRadius: Theme.Radius.card, style: .continuous))
                     .overlay(RoundedRectangle(cornerRadius: Theme.Radius.card, style: .continuous).strokeBorder(Theme.hairline))
@@ -187,10 +190,15 @@ private struct ActiveSessionCard: View {
                         .font(.stillNumber(.largeTitle))
                         .foregroundStyle(Theme.ink)
                         .multilineTextAlignment(.center)
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.5)
                     Text("until \(session.endsAt, format: .dateTime.hour().minute())")
                         .font(.subheadline)
                         .foregroundStyle(Theme.inkSecondary)
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.7)
                 }
+                .frame(maxWidth: 170)
                 .accessibilityElement(children: .combine)
             }
             .frame(maxWidth: .infinity)
@@ -332,7 +340,7 @@ struct Chip: View {
                 .font(.subheadline.weight(isOn ? .semibold : .regular))
                 .foregroundStyle(isOn ? Theme.onAccent : Theme.ink)
                 .padding(.horizontal, Theme.Space.m)
-                .frame(minHeight: 40)
+                .frame(minHeight: 44)
                 .background(isOn ? Theme.accent : Theme.surfaceRaised, in: .capsule)
                 .contentShape(.capsule)
         }

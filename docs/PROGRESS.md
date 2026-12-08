@@ -66,3 +66,8 @@ Each finished step adds 3 lines here. Run `xcodegen generate` after pulling.
 1. Settings › Screen Time › (apps with Screen Time access) › turn StillBit off, then return to StillBit: the "Screen Time access is off" screen appears with Try again / Open Settings.
 2. Tap Try again and approve: the app returns to the tabs, and schedules and limits are monitored again (check that a schedule still fires).
 3. Cold launch with access granted: no permission screen flashes (at most a brief brass mark).
+
+## Step 14: polish
+1. Check the new app icon on the Home Screen in light, dark and tinted modes (long-press the Home Screen › Edit › Customize).
+2. With Settings › Accessibility › Larger Text at maximum, walk through Today, Lists, Rules and Settings: no clipped text, and the countdown scales down inside its ring.
+3. Turn on Reduce Motion: screen changes crossfade and the session ring stops breathing. Switch the iPhone to French and check a few screens.

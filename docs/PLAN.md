@@ -1,6 +1,6 @@
 # StillBit — v1 Plan
 
-Status: **approved 2026-12-07**. Decisions are recorded in §9.
+Status: **v1 built 2026-12-07; next: on-device testing (docs/PROGRESS.md)**. Decisions are recorded in §9.
 
 ## 1. Product summary
 
@@ -160,7 +160,7 @@ Each step: build → test → commit → 3-line "test on your phone" summary →
 - [x] 11. Stats (report extension)
 - [x] 12. Widget
 - [x] 13. Permission health check (PermissionLost screen, deep link to Settings)
-- [ ] 14. Accessibility + French copy pass, final review
+- [x] 14. Accessibility + French copy pass, final review
 
 Notes:
 

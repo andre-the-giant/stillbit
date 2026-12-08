@@ -6,7 +6,7 @@ A calm, honest Screen Time blocker for iPhone. Paid once: no subscription, no ac
 - Apple frameworks only: FamilyControls, ManagedSettings, ManagedSettingsUI, DeviceActivity, WidgetKit
 - English and French
 
-See [docs/PLAN.md](docs/PLAN.md) for architecture and roadmap, [docs/ENTITLEMENTS.md](docs/ENTITLEMENTS.md) for bundle IDs and entitlements, and [docs/PRIVACY.md](docs/PRIVACY.md) for the privacy policy.
+See [docs/PLAN.md](docs/PLAN.md) for architecture and roadmap, [docs/DESIGN.md](docs/DESIGN.md) for the design system, [docs/PROGRESS.md](docs/PROGRESS.md) for what to test on the iPhone, [docs/ENTITLEMENTS.md](docs/ENTITLEMENTS.md) for bundle IDs and entitlements, and [docs/PRIVACY.md](docs/PRIVACY.md) for the privacy policy.
 
 ## Requirements
 
@@ -38,6 +38,21 @@ xcodebuild -project StillBit.xcodeproj -scheme StillBit \
 ```
 
 To add a file, add it to the right folder and run `xcodegen generate`. Don't add files through the Xcode UI: the next generate overwrites the project.
+
+### Localization (English and French)
+
+Every user-facing string is a literal in SwiftUI or `String(localized:)`, stored in the target's `Localizable.xcstrings`. After a command-line build, sync the catalogs and list missing French translations:
+
+```sh
+python3 scripts/l10n.py                     # adds new keys, removes unused ones, lists missing fr
+python3 scripts/l10n.py --fr new-fr.json    # applies {"English key": "French text"} translations
+```
+
+You can also edit translations in Xcode's String Catalog editor.
+
+### App icon
+
+`swift scripts/make_icon.swift StillBit/Resources/Assets.xcassets/AppIcon.appiconset` regenerates the three icon appearances (default, dark, tinted).
 
 ## Project layout
 

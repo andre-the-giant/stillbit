@@ -72,7 +72,7 @@ private struct WelcomeStep: View {
 
     var body: some View {
         OnboardingPage {
-            StillMark(size: 88, breathing: true)
+            StillMark(size: 88)
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(.top, Theme.Space.xl)
                 .padding(.bottom, Theme.Space.m)

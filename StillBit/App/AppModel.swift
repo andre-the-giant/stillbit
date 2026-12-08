@@ -61,8 +61,10 @@ final class AppModel {
             statusSettled = true
         }
         handleStatusChange()
-        guard authStatus == .approved else { return }
-        engine.reconcile()
+        guard authStatus == .approved, state.settings.onboardingDone else { return }
+        // Re-registers any activity iOS dropped (cheap: unchanged ones aren't restarted), then reconciles.
+        // Silent here; errors surface when the user edits something.
+        try? engine.syncMonitoring()
         refresh()
     }
 

@@ -86,7 +86,7 @@ struct ListEditorView: View {
                                 Text(suggestion)
                                     .font(.subheadline)
                                     .padding(.horizontal, Theme.Space.s)
-                                    .frame(minHeight: 36)
+                                    .frame(minHeight: 44)
                                     .background(Theme.surfaceRaised, in: .capsule)
                             }
                             .buttonStyle(.plain)

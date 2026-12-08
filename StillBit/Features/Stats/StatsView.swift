@@ -21,11 +21,15 @@ struct StatsView: View {
             .padding(.horizontal, Theme.Space.m)
             .padding(.vertical, Theme.Space.xs)
 
-            switch period {
-            case .today:
-                DeviceActivityReport(.today, filter: ReportFilters.today())
-            case .week:
-                DeviceActivityReport(.week, filter: ReportFilters.lastSevenDays())
+            ZStack {
+                // Shown until iOS finishes drawing the report on top.
+                ProgressView().accessibilityLabel(Text("Loading stats"))
+                switch period {
+                case .today:
+                    DeviceActivityReport(.today, filter: ReportFilters.today())
+                case .week:
+                    DeviceActivityReport(.week, filter: ReportFilters.lastSevenDays())
+                }
             }
         }
         .stillBackground()

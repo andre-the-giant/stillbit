@@ -941,6 +941,16 @@
         }
       }
     },
+    "Loading stats": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chargement des stats"
+          }
+        }
+      }
+    },
     "Make room for what matters.": {
       "localizations": {
         "fr": {

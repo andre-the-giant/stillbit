@@ -24,6 +24,10 @@ struct MainView: View {
                 .tabItem { Label("Settings", systemImage: "gearshape") }
                 .tag(Tab.settings)
         }
+        .onOpenURL { url in
+            // stillbit://today from the widget
+            if url.host() == "today" { tab = .today }
+        }
         .alert(Text("Couldn't do that"), isPresented: Binding(
             get: { model.lastError != nil },
             set: { if !$0 { model.lastError = nil } })) {
