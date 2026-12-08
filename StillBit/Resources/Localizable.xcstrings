@@ -251,6 +251,16 @@
         }
       }
     },
+    "A happy life must be to a great extent a quiet life.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une vie heureuse doit être, dans une large mesure, une vie tranquille."
+          }
+        }
+      }
+    },
     "A list groups the apps, categories and websites you want to block together, like “Social” or “Games”.": {
       "localizations": {
         "fr": {
@@ -311,12 +321,32 @@
         }
       }
     },
+    "A wealth of information creates a poverty of attention.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une profusion d'informations crée une pauvreté d'attention."
+          }
+        }
+      }
+    },
     "About": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "À propos"
+          }
+        }
+      }
+    },
+    "Absolutely unmixed attention is prayer.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'attention absolument sans mélange est prière."
           }
         }
       }
@@ -341,6 +371,16 @@
         }
       }
     },
+    "Alain": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alain"
+          }
+        }
+      }
+    },
     "Albert Camus": {
       "localizations": {
         "fr": {
@@ -357,6 +397,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tout le malheur des hommes vient d'une seule chose, qui est de ne savoir pas demeurer en repos dans une chambre."
+          }
+        }
+      }
+    },
+    "All that we are is the result of what we have thought.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tout ce que nous sommes est le fruit de ce que nous avons pensé."
+          }
+        }
+      }
+    },
+    "All truly great thoughts are conceived while walking.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seules les pensées que l'on a en marchant valent quelque chose."
           }
         }
       }
@@ -397,6 +457,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "Presque tout refonctionne si on le débranche quelques minutes. Vous aussi."
+          }
+        }
+      }
+    },
+    "Alphonse de Lamartine": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alphonse de Lamartine"
+          }
+        }
+      }
+    },
+    "André Gide": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "André Gide"
+          }
+        }
+      }
+    },
+    "Anne Frank": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anne Frank"
           }
         }
       }
@@ -451,12 +541,52 @@
         }
       }
     },
+    "Aristotle": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aristote"
+          }
+        }
+      }
+    },
+    "As if you could kill time without injuring eternity.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comme si l'on pouvait tuer le temps sans blesser l'éternité."
+          }
+        }
+      }
+    },
+    "Attention is the beginning of devotion.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'attention est le commencement de la dévotion."
+          }
+        }
+      }
+    },
     "Attention is the rarest and purest form of generosity.": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "L'attention est la forme la plus rare et la plus pure de la générosité."
+          }
+        }
+      }
+    },
+    "Be patient toward all that is unsolved in your heart.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Soyez patient envers tout ce qui n'est pas résolu dans votre cœur."
           }
         }
       }
@@ -477,6 +607,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Benjamin Franklin"
+          }
+        }
+      }
+    },
+    "Bertrand Russell": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bertrand Russell"
           }
         }
       }
@@ -671,6 +811,16 @@
         }
       }
     },
+    "Cicero": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cicéron"
+          }
+        }
+      }
+    },
     "Close": {
       "localizations": {
         "fr": {
@@ -687,6 +837,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Fermer l'app vous ramène à l'écran d'accueil."
+          }
+        }
+      }
+    },
+    "Confucius": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confucius"
           }
         }
       }
@@ -951,12 +1111,42 @@
         }
       }
     },
+    "Do not spoil what you have by desiring what you have not.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ne gâche pas ce que tu as en désirant ce que tu n'as pas."
+          }
+        }
+      }
+    },
+    "Do the difficult while it is easy; do the great while it is small.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fais ce qui est difficile tant que c'est facile ; fais ce qui est grand tant que c'est petit."
+          }
+        }
+      }
+    },
     "Does StillBit work on my other devices?": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "StillBit fonctionne-t-il sur mes autres appareils ?"
+          }
+        }
+      }
+    },
+    "Dripping water hollows out stone.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La goutte d'eau creuse la pierre."
           }
         }
       }
@@ -1091,6 +1281,26 @@
         }
       }
     },
+    "Epictetus": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Épictète"
+          }
+        }
+      }
+    },
+    "Epicurus": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Épicure"
+          }
+        }
+      }
+    },
     "Evening": {
       "localizations": {
         "fr": {
@@ -1107,6 +1317,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tous les jours"
+          }
+        }
+      }
+    },
+    "Everything can be taken from us but one thing: the freedom to choose our attitude in any circumstances.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On peut tout nous enlever, sauf une chose : la liberté de choisir notre attitude face aux circonstances."
           }
         }
       }
@@ -1151,6 +1371,16 @@
         }
       }
     },
+    "First say to yourself what you would be; then do what you have to do.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dis-toi d'abord ce que tu veux être, puis fais ce que tu as à faire."
+          }
+        }
+      }
+    },
     "Focus now": {
       "localizations": {
         "fr": {
@@ -1191,6 +1421,16 @@
         }
       }
     },
+    "Franz Kafka": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Franz Kafka"
+          }
+        }
+      }
+    },
     "Free and full version": {
       "localizations": {
         "fr": {
@@ -1227,6 +1467,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Version gratuite"
+          }
+        }
+      }
+    },
+    "Friedrich Nietzsche": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Friedrich Nietzsche"
           }
         }
       }
@@ -1311,6 +1561,36 @@
         }
       }
     },
+    "Happiness is being happy, not making others believe that you are.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le bonheur, c'est d'être heureux ; ce n'est pas de faire croire aux autres qu'on l'est."
+          }
+        }
+      }
+    },
+    "Heaven is under our feet as well as over our heads.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le ciel est sous nos pieds aussi bien qu'au-dessus de nos têtes."
+          }
+        }
+      }
+    },
+    "Helen Keller": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Helen Keller"
+          }
+        }
+      }
+    },
     "Help": {
       "localizations": {
         "fr": {
@@ -1331,12 +1611,52 @@
         }
       }
     },
+    "Heraclitus": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Héraclite"
+          }
+        }
+      }
+    },
+    "Herbert Simon": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Herbert Simon"
+          }
+        }
+      }
+    },
+    "Hold every hour in your grasp.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saisis-toi de chaque heure."
+          }
+        }
+      }
+    },
     "Hold to turn on strict mode": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Maintenez pour activer le mode strict"
+          }
+        }
+      }
+    },
+    "Horace": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Horace"
           }
         }
       }
@@ -1371,6 +1691,46 @@
         }
       }
     },
+    "I bend, and do not break.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je plie, et ne romps pas."
+          }
+        }
+      }
+    },
+    "I loafe and invite my soul.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je flâne et j'invite mon âme."
+          }
+        }
+      }
+    },
+    "I love a broad margin to my life.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "J'aime laisser une large marge à ma vie."
+          }
+        }
+      }
+    },
+    "I made this letter longer only because I did not have the leisure to make it shorter.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je n'ai fait celle-ci plus longue que parce que je n'ai pas eu le loisir de la faire plus courte."
+          }
+        }
+      }
+    },
     "I went to the woods because I wished to live deliberately.": {
       "localizations": {
         "fr": {
@@ -1397,6 +1757,56 @@
           "stringUnit": {
             "state": "translated",
             "value": "Si l'heure de fin est avant l'heure de début, l'horaire passe la nuit et se termine le lendemain. Il compte pour le jour où il commence."
+          }
+        }
+      }
+    },
+    "If you can spend a perfectly useless afternoon in a perfectly useless manner, you have learned how to live.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si vous savez passer un après-midi parfaitement inutile d'une manière parfaitement inutile, vous avez appris à vivre."
+          }
+        }
+      }
+    },
+    "If you have a garden and a library, you have everything you need.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si tu as un jardin et une bibliothèque, tu as tout ce qu'il te faut."
+          }
+        }
+      }
+    },
+    "In an age of distraction, nothing can feel more luxurious than paying attention.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "À l'ère de la distraction, rien ne paraît plus luxueux que de prêter attention."
+          }
+        }
+      }
+    },
+    "In an age of speed, nothing could be more invigorating than going slow.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "À l'ère de la vitesse, rien ne pourrait être plus revigorant que d'aller lentement."
+          }
+        }
+      }
+    },
+    "In every walk with nature, one receives far more than one seeks.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "À chaque promenade dans la nature, on reçoit bien plus que ce que l'on cherche."
           }
         }
       }
@@ -1531,6 +1941,16 @@
         }
       }
     },
+    "It is not the one who has too little, but the one who craves more, who is poor.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce n'est pas celui qui a trop peu, mais celui qui désire davantage, qui est pauvre."
+          }
+        }
+      }
+    },
     "It is the time you spent on your rose that makes your rose so important.": {
       "localizations": {
         "fr": {
@@ -1551,12 +1971,32 @@
         }
       }
     },
+    "Jean de La Bruyère": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jean de La Bruyère"
+          }
+        }
+      }
+    },
     "Jean de La Fontaine": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Jean de La Fontaine"
+          }
+        }
+      }
+    },
+    "Jean-Jacques Rousseau": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jean-Jacques Rousseau"
           }
         }
       }
@@ -1581,6 +2021,36 @@
         }
       }
     },
+    "John Muir": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "John Muir"
+          }
+        }
+      }
+    },
+    "Jules Renard": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jules Renard"
+          }
+        }
+      }
+    },
+    "Kahlil Gibran": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khalil Gibran"
+          }
+        }
+      }
+    },
     "Keep focusing": {
       "localizations": {
         "fr": {
@@ -1601,12 +2071,52 @@
         }
       }
     },
+    "Knowing when to stop, you will come to no harm.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qui sait s'arrêter ne court aucun danger."
+          }
+        }
+      }
+    },
     "Lao Tzu": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Lao-Tseu"
+          }
+        }
+      }
+    },
+    "Let the importance be in your gaze, not in the thing you look at.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Que l'importance soit dans ton regard, non dans la chose regardée."
+          }
+        }
+      }
+    },
+    "Life can only be understood backwards, but it must be lived forwards.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La vie ne peut être comprise qu'en regardant en arrière, mais elle doit être vécue en regardant en avant."
+          }
+        }
+      }
+    },
+    "Life is either a daring adventure or nothing.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La vie est une aventure audacieuse, ou elle n'est rien."
           }
         }
       }
@@ -1627,6 +2137,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Limite activée"
+          }
+        }
+      }
+    },
+    "Lin Yutang": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lin Yutang"
           }
         }
       }
@@ -1657,6 +2177,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Vivez chaque saison comme elle vient : respirez l'air, buvez la boisson, goûtez le fruit."
+          }
+        }
+      }
+    },
+    "Live the questions now.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vivez maintenant les questions."
           }
         }
       }
@@ -1711,12 +2241,52 @@
         }
       }
     },
+    "Marcel Proust": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Marcel Proust"
+          }
+        }
+      }
+    },
     "Marcus Aurelius": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Marc Aurèle"
+          }
+        }
+      }
+    },
+    "Mary Oliver": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mary Oliver"
+          }
+        }
+      }
+    },
+    "Matsuo Bashō": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Matsuo Bashō"
+          }
+        }
+      }
+    },
+    "Michel de Montaigne": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Michel de Montaigne"
           }
         }
       }
@@ -1911,6 +2481,16 @@
         }
       }
     },
+    "No one ever steps in the same river twice.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On ne se baigne jamais deux fois dans le même fleuve."
+          }
+        }
+      }
+    },
     "Not allowed": {
       "localizations": {
         "fr": {
@@ -1941,12 +2521,52 @@
         }
       }
     },
+    "Nothing can bring you peace but yourself.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rien ne peut vous apporter la paix, sinon vous-même."
+          }
+        }
+      }
+    },
+    "Nothing is ours, except time.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rien ne nous appartient, sauf le temps."
+          }
+        }
+      }
+    },
     "Nothing selected yet.": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Rien de sélectionné pour l'instant."
+          }
+        }
+      }
+    },
+    "Nowhere can you find a quieter retreat than in your own soul.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nulle part on ne trouve de retraite plus tranquille que dans sa propre âme."
+          }
+        }
+      }
+    },
+    "O time, suspend your flight!": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ô temps ! suspends ton vol."
           }
         }
       }
@@ -2027,6 +2647,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "On ne voit bien qu'avec le cœur. L'essentiel est invisible pour les yeux."
+          }
+        }
+      }
+    },
+    "One swallow does not make a summer, nor does one day.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une hirondelle ne fait pas le printemps, ni un seul jour."
           }
         }
       }
@@ -2141,6 +2771,26 @@
         }
       }
     },
+    "Oscar Wilde": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oscar Wilde"
+          }
+        }
+      }
+    },
+    "Our great and glorious masterpiece is to live fittingly.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notre grand et glorieux chef-d'œuvre, c'est vivre à propos."
+          }
+        }
+      }
+    },
     "Our life is frittered away by detail. Simplify, simplify.": {
       "localizations": {
         "fr": {
@@ -2157,6 +2807,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nos autres apps"
+          }
+        }
+      }
+    },
+    "Ovid": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ovide"
           }
         }
       }
@@ -2181,6 +2841,36 @@
         }
       }
     },
+    "Patience and time do more than strength or rage.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Patience et longueur de temps font plus que force ni que rage."
+          }
+        }
+      }
+    },
+    "Paul Valéry": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paul Valéry"
+          }
+        }
+      }
+    },
+    "Pay attention. Be astonished. Tell about it.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sois attentif. Émerveille-toi. Raconte-le."
+          }
+        }
+      }
+    },
     "Perfection is reached not when there is nothing left to add, but when there is nothing left to take away.": {
       "localizations": {
         "fr": {
@@ -2197,6 +2887,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Période"
+          }
+        }
+      }
+    },
+    "Pessimism is a matter of mood; optimism is a matter of will.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le pessimisme est d'humeur ; l'optimisme est de volonté."
           }
         }
       }
@@ -2237,6 +2937,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Choisissez les apps, catégories et sites qui vous distraient."
+          }
+        }
+      }
+    },
+    "Pico Iyer": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pico Iyer"
           }
         }
       }
@@ -2287,6 +2997,36 @@
           "stringUnit": {
             "state": "translated",
             "value": "Citations"
+          }
+        }
+      }
+    },
+    "Rachel Carson": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rachel Carson"
+          }
+        }
+      }
+    },
+    "Rainer Maria Rilke": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rainer Maria Rilke"
+          }
+        }
+      }
+    },
+    "Ralph Waldo Emerson": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ralph Waldo Emerson"
           }
         }
       }
@@ -2471,6 +3211,16 @@
         }
       }
     },
+    "Seize the day, and put as little trust as you can in tomorrow.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cueille le jour, et fie-toi le moins possible au lendemain."
+          }
+        }
+      }
+    },
     "Selection saved": {
       "localizations": {
         "fr": {
@@ -2577,6 +3327,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Réseaux sociaux"
+          }
+        }
+      }
+    },
+    "Some things are within our power, and some are not.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il y a ce qui dépend de nous, et ce qui ne dépend pas de nous."
           }
         }
       }
@@ -2881,6 +3641,16 @@
         }
       }
     },
+    "Søren Kierkegaard": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Søren Kierkegaard"
+          }
+        }
+      }
+    },
     "Take a 15-min break lifts your blocks for 15 minutes. They come back by themselves.": {
       "localizations": {
         "fr": {
@@ -2931,6 +3701,16 @@
         }
       }
     },
+    "Tell me, what is it you plan to do with your one wild and precious life?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dis-moi, que comptes-tu faire de ton unique vie, sauvage et précieuse ?"
+          }
+        }
+      }
+    },
     "Thank you for supporting a small studio.": {
       "localizations": {
         "fr": {
@@ -2957,6 +3737,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Les photos de fond viennent d'Unsplash et sont utilisées sous la licence Unsplash. Merci à :"
+          }
+        }
+      }
+    },
+    "The best is the enemy of the good.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le mieux est l'ennemi du bien."
           }
         }
       }
@@ -2991,6 +3781,16 @@
         }
       }
     },
+    "The Dhammapada": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le Dhammapada"
+          }
+        }
+      }
+    },
     "The free version includes one list and focus sessions, for as long as you like.": {
       "localizations": {
         "fr": {
@@ -3011,12 +3811,92 @@
         }
       }
     },
+    "The greatest obstacle to living is expectancy, which hangs upon tomorrow and loses today.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le plus grand obstacle à la vie est l'attente, qui dépend du lendemain et perd l'aujourd'hui."
+          }
+        }
+      }
+    },
+    "The greatest thing in the world is to know how to belong to oneself.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La plus grande chose du monde, c'est de savoir être à soi."
+          }
+        }
+      }
+    },
+    "The heart has its reasons which reason knows nothing of.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le cœur a ses raisons que la raison ne connaît point."
+          }
+        }
+      }
+    },
+    "The highest good is like water.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La bonté suprême est comme l'eau."
+          }
+        }
+      }
+    },
     "The journey of a thousand miles begins with a single step.": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Un voyage de mille lieues commence par un premier pas."
+          }
+        }
+      }
+    },
+    "The mountains are calling and I must go.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les montagnes m'appellent, et je dois y aller."
+          }
+        }
+      }
+    },
+    "The old pond; a frog jumps in: the sound of water.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le vieil étang ; une grenouille plonge : le bruit de l'eau."
+          }
+        }
+      }
+    },
+    "The only true voyage would be not to visit new landscapes, but to have other eyes.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le seul véritable voyage… ce ne serait pas d'aller vers de nouveaux paysages, mais d'avoir d'autres yeux."
+          }
+        }
+      }
+    },
+    "The present is the only thing of which anyone can be deprived.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le présent est la seule chose dont on puisse être privé."
           }
         }
       }
@@ -3031,6 +3911,26 @@
         }
       }
     },
+    "The soul becomes dyed with the colour of its thoughts.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'âme prend la couleur de ses pensées."
+          }
+        }
+      }
+    },
+    "The universe is change; our life is what our thoughts make it.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le monde n'est que changement ; la vie n'est qu'opinion."
+          }
+        }
+      }
+    },
     "The widget shows the current block and its countdown, or your next schedule.": {
       "localizations": {
         "fr": {
@@ -3041,12 +3941,42 @@
         }
       }
     },
+    "The wind is rising; we must try to live.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le vent se lève !… Il faut tenter de vivre !"
+          }
+        }
+      }
+    },
+    "The world is too much with us; late and soon, getting and spending, we lay waste our powers.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le monde nous accapare trop ; tôt ou tard, à gagner et à dépenser, nous gaspillons nos forces."
+          }
+        }
+      }
+    },
     "There's no use running; you have to set off on time.": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Rien ne sert de courir ; il faut partir à point."
+          }
+        }
+      }
+    },
+    "Think of all the beauty still left around you and be happy.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pense à toute la beauté qui reste encore autour de toi, et sois heureuse."
           }
         }
       }
@@ -3081,6 +4011,26 @@
         }
       }
     },
+    "Those who contemplate the beauty of the earth find reserves of strength that will endure as long as life lasts.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ceux qui contemplent la beauté de la terre y trouvent des réserves de force qui dureront autant que la vie."
+          }
+        }
+      }
+    },
+    "Those who make poor use of their time are the first to complain of its brevity.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ceux qui emploient mal leur temps sont les premiers à se plaindre de sa brièveté."
+          }
+        }
+      }
+    },
     "Time": {
       "localizations": {
         "fr": {
@@ -3091,12 +4041,72 @@
         }
       }
     },
+    "Time is but the stream I go a-fishing in.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le temps n'est que le ruisseau où je vais pêcher."
+          }
+        }
+      }
+    },
+    "To be everywhere is to be nowhere.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Être partout, c'est n'être nulle part."
+          }
+        }
+      }
+    },
     "To be honest with you": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "En toute honnêteté"
+          }
+        }
+      }
+    },
+    "To know what you know and to know what you do not know: that is true knowledge.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Savoir ce que l'on sait et savoir ce que l'on ne sait pas, voilà le vrai savoir."
+          }
+        }
+      }
+    },
+    "To live is not to breathe, but to act.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vivre, ce n'est pas respirer, c'est agir."
+          }
+        }
+      }
+    },
+    "To live is the rarest thing in the world. Most people exist, that is all.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vivre est la chose la plus rare au monde. La plupart des gens existent, c'est tout."
+          }
+        }
+      }
+    },
+    "To see a world in a grain of sand, and a heaven in a wild flower.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voir un monde dans un grain de sable, et un ciel dans une fleur sauvage."
           }
         }
       }
@@ -3311,12 +4321,32 @@
         }
       }
     },
+    "Very little is needed to make a happy life.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il faut très peu de chose pour vivre heureux."
+          }
+        }
+      }
+    },
     "Video": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Vidéo"
+          }
+        }
+      }
+    },
+    "Viktor Frankl": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viktor Frankl"
           }
         }
       }
@@ -3341,6 +4371,26 @@
         }
       }
     },
+    "Walt Whitman": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Walt Whitman"
+          }
+        }
+      }
+    },
+    "We are disturbed not by things, but by the views we take of them.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce qui trouble les hommes, ce ne sont pas les choses, mais les jugements qu'ils portent sur les choses."
+          }
+        }
+      }
+    },
     "We develop apps with respect for your privacy. No tracking, ever.": {
       "localizations": {
         "fr": {
@@ -3357,6 +4407,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Il faut cultiver notre jardin."
+          }
+        }
+      }
+    },
+    "We never live, but we hope to live.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nous ne vivons jamais, mais nous espérons de vivre."
           }
         }
       }
@@ -3387,6 +4447,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Le week-end"
+          }
+        }
+      }
+    },
+    "What makes the desert beautiful is that somewhere it hides a well.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce qui embellit le désert, c'est qu'il cache un puits quelque part."
           }
         }
       }
@@ -3427,6 +4497,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ce qui est gratuit, et ce qu'ajoute l'achat unique."
+          }
+        }
+      }
+    },
+    "When I dance, I dance; when I sleep, I sleep.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quand je danse, je danse ; quand je dors, je dors."
           }
         }
       }
@@ -3491,6 +4571,16 @@
         }
       }
     },
+    "Who can wait quietly while the mud settles?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qui sait attendre en silence que la boue se dépose ?"
+          }
+        }
+      }
+    },
     "Whoever knows that enough is enough will always have enough.": {
       "localizations": {
         "fr": {
@@ -3531,6 +4621,16 @@
         }
       }
     },
+    "William Blake": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "William Blake"
+          }
+        }
+      }
+    },
     "William James": {
       "localizations": {
         "fr": {
@@ -3541,12 +4641,42 @@
         }
       }
     },
+    "William Wordsworth": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "William Wordsworth"
+          }
+        }
+      }
+    },
     "Work hours": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Heures de travail"
+          }
+        }
+      }
+    },
+    "Write it on your heart that every day is the best day in the year.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écrivez dans votre cœur que chaque jour est le meilleur de l'année."
+          }
+        }
+      }
+    },
+    "Yesterday is but today's memory, and tomorrow is today's dream.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hier n'est que le souvenir d'aujourd'hui, et demain n'est que le rêve d'aujourd'hui."
           }
         }
       }
@@ -3567,6 +4697,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Vous ne pouvez ni terminer ni raccourcir une session focus une fois lancée. Vous pouvez toujours la prolonger."
+          }
+        }
+      }
+    },
+    "You do not need to leave your room. Remain sitting at your table and listen.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il n'est pas nécessaire que tu sortes de ta chambre. Reste assis à ta table et écoute."
+          }
+        }
+      }
+    },
+    "You need a change of soul rather than a change of climate.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "C'est d'âme qu'il faut changer, non de climat."
           }
         }
       }

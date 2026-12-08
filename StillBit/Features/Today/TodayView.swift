@@ -59,7 +59,7 @@ struct TodayView: View {
 
     private var greeting: some View {
         let quote = Quotes.today()
-        return VStack(alignment: .leading, spacing: Theme.Space.l) {
+        return VStack(alignment: .leading, spacing: Theme.Space.m) {
             // Greeting on the left, date on the right; stacked when the text is large.
             ViewThatFits(in: .horizontal) {
                 HStack(alignment: .firstTextBaseline, spacing: Theme.Space.s) {
@@ -73,17 +73,19 @@ struct TodayView: View {
                 }
             }
 
-            VStack(alignment: .leading, spacing: Theme.Space.xs) {
+            // Kept small and quiet: a line to notice, not a headline.
+            VStack(alignment: .leading, spacing: Theme.Space.xxs) {
                 Text("“\(Text(quote.text))”")
-                    .font(.system(.title3, design: .serif).italic())
-                    .foregroundStyle(Theme.ink.opacity(0.92))
-                    .lineSpacing(2)
+                    .font(.system(.footnote, design: .serif).italic())
+                    .foregroundStyle(Theme.inkSecondary)
+                    .lineSpacing(1)
                     .fixedSize(horizontal: false, vertical: true)
                 Text(quote.author)
-                    .font(.footnote.weight(.medium))
-                    .foregroundStyle(Theme.inkSecondary)
+                    .font(.caption2)
+                    .foregroundStyle(Theme.inkTertiary)
                     .frame(maxWidth: .infinity, alignment: .trailing)
             }
+            .frame(maxWidth: 420, alignment: .leading)
             .accessibilityElement(children: .combine)
         }
         .padding(.top, Theme.Space.xl)
