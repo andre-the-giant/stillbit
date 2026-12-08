@@ -27,8 +27,6 @@ struct UnlockView: View {
     @Environment(Purchases.self) private var purchases
     @Environment(\.dismiss) private var dismiss
 
-    static let studioURL = URL(string: "https://yourwebsquad.com/apps")!
-
     private var license: License { model.state.license }
 
     var body: some View {
@@ -94,7 +92,7 @@ struct UnlockView: View {
                 .font(.subheadline)
                 .foregroundStyle(Theme.inkSecondary)
                 .fixedSize(horizontal: false, vertical: true)
-            Link(destination: Self.studioURL) {
+            Link(destination: Website.apps) {
                 Label("Our other apps", systemImage: "arrow.up.right")
             }
             .buttonStyle(.stillQuiet)

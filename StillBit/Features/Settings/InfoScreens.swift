@@ -138,8 +138,6 @@ struct PrivacyView: View {
 // MARK: About
 
 struct AboutView: View {
-    static let website = URL(string: "https://yourwebsquad.com")!
-
     var body: some View {
         InfoPage(title: "About") {
             VStack(spacing: Theme.Space.s) {
@@ -173,7 +171,7 @@ struct AboutView: View {
                     .font(.subheadline)
                     .foregroundStyle(Theme.inkSecondary)
                     .fixedSize(horizontal: false, vertical: true)
-                Link(destination: Self.website) {
+                Link(destination: Website.home) {
                     Label { Text(verbatim: "yourwebsquad.com") } icon: { Image(systemName: "arrow.up.right") }
                 }
                 .buttonStyle(.stillQuiet)
@@ -186,4 +184,14 @@ struct AboutView: View {
 
 extension Bundle {
     var buildNumber: String { infoDictionary?["CFBundleVersion"] as? String ?? "1" }
+}
+
+/// Pages on yourwebsquad.com. They live under /{locale}/apps/, in the app's current language.
+enum Website {
+    static let home = URL(string: "https://yourwebsquad.com")!
+
+    /// "fr" when StillBit runs in French, "en" otherwise.
+    static var locale: String { Bundle.main.preferredLocalizations.first == "fr" ? "fr" : "en" }
+
+    static var apps: URL { home.appending(path: "\(locale)/apps/") }
 }

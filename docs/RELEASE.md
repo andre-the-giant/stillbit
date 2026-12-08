@@ -13,13 +13,15 @@ One request for the whole team: open the form, read the terms, click **Get Entit
 
 ## 3. Web pages (yourwebsquad.com)
 
-App Store Connect requires a privacy policy URL and a support URL. The app also links to the apps page.
+App Store Connect requires a privacy policy URL and a support URL. The app also links to the apps page. Every page lives under `/{locale}/apps/`, in English (`en`) and French (`fr`).
 
-| Page | Suggested URL | Content |
-|---|---|---|
-| Privacy policy | `https://yourwebsquad.com/stillbit/privacy` | [PRIVACY.md](PRIVACY.md). Add a contact email first (look for ‹contact email›). |
-| Support | `https://yourwebsquad.com/stillbit` | A short page with a contact email. You can link the in-app user guide topics. |
-| Apps | `https://yourwebsquad.com/apps` | Linked from the unlock screen ("Our other apps"). It must exist before release. |
+| Page | English | French | Content |
+|---|---|---|---|
+| StillBit (support) | `https://yourwebsquad.com/en/apps/stillbit/` | `https://yourwebsquad.com/fr/apps/stillbit/` | A short page about the app with a contact email. You can link the in-app user guide topics. |
+| Privacy policy | `https://yourwebsquad.com/en/apps/stillbit/privacy/` | `https://yourwebsquad.com/fr/apps/stillbit/privacy/` | [PRIVACY.md](PRIVACY.md). Add a contact email first (look for ‹contact email›). |
+| Apps | `https://yourwebsquad.com/en/apps/` | `https://yourwebsquad.com/fr/apps/` | Linked from the unlock screen ("Our other apps"), in the app's language. It must exist before release. |
+
+In App Store Connect, the privacy policy URL (*App Information*) and the support URL (*version page*) are set per language: give the English URLs in English (U.S.) and the French ones in each French localization.
 
 ## 4. App record (App Store Connect › Apps › +)
 
