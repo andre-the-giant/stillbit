@@ -221,6 +221,16 @@
         }
       }
     },
+    "A calm Screen Time blocker, made to give you back your time.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un bloqueur Temps d'écran tout en douceur, pour vous rendre votre temps."
+          }
+        }
+      }
+    },
     "A daily time budget for a list.": {
       "localizations": {
         "fr": {
@@ -417,6 +427,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Antoine de Saint-Exupéry"
+          }
+        }
+      }
+    },
+    "Apple handles the free trial and the purchase through the App Store. StillBit never sees your payment details or your Apple ID.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple gère l'essai gratuit et l'achat via l'App Store. StillBit ne voit jamais vos informations de paiement ni votre identifiant Apple."
           }
         }
       }
@@ -741,6 +761,16 @@
         }
       }
     },
+    "Credits": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crédits"
+          }
+        }
+      }
+    },
     "Daily budget": {
       "localizations": {
         "fr": {
@@ -861,6 +891,16 @@
         }
       }
     },
+    "Delete StillBit to erase all of its data and lift every block. You can also turn off its Screen Time access at any time in Settings › Screen Time.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimez StillBit pour effacer toutes ses données et lever tous les blocages. Vous pouvez aussi retirer son accès à Temps d'écran à tout moment dans Réglages › Temps d'écran."
+          }
+        }
+      }
+    },
     "Delete this limit?": {
       "localizations": {
         "fr": {
@@ -887,6 +927,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Supprimer StillBit efface toutes ses données et lève tous les blocages."
+          }
+        }
+      }
+    },
+    "Design and development": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conception et développement"
           }
         }
       }
@@ -937,6 +987,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "ex. Réseaux sociaux"
+          }
+        }
+      }
+    },
+    "Each daily quote is shown with its author. Quotes come from their published works.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chaque citation du jour est affichée avec son auteur. Les citations sont tirées de leurs œuvres publiées."
           }
         }
       }
@@ -1761,6 +1821,16 @@
         }
       }
     },
+    "New York and SF Pro, by Apple.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New York et SF Pro, par Apple."
+          }
+        }
+      }
+    },
     "News": {
       "localizations": {
         "fr": {
@@ -1797,6 +1867,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Pas de compte, pas de pub, pas de statistiques d'usage, pas de pistage. Vos listes, horaires et réglages sont enregistrés uniquement sur cet iPhone."
+          }
+        }
+      }
+    },
+    "No account. No ads. No analytics. No tracking. No third-party code. Nothing is sent to us or to anyone else.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas de compte. Pas de pub. Pas de statistiques d'usage. Pas de pistage. Pas de code tiers. Rien ne nous est envoyé, ni à personne d'autre."
           }
         }
       }
@@ -2091,16 +2171,6 @@
         }
       }
     },
-    "Paid once. No subscription, no account, no ads, no tracking. Everything you set up stays on this iPhone.": {
-      "localizations": {
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Payé une fois. Pas d'abonnement, pas de compte, pas de pub, aucun pistage. Tous vos réglages restent sur cet iPhone."
-          }
-        }
-      }
-    },
     "Paid once. Nothing leaves your iPhone.": {
       "localizations": {
         "fr": {
@@ -2131,12 +2201,12 @@
         }
       }
     },
-    "Photos from Unsplash by %@.": {
+    "Photos": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Photos Unsplash de %@."
+            "value": "Photos"
           }
         }
       }
@@ -2191,12 +2261,32 @@
         }
       }
     },
+    "Purchases": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Achats"
+          }
+        }
+      }
+    },
     "Questions": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Questions"
+          }
+        }
+      }
+    },
+    "Quotes": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Citations"
           }
         }
       }
@@ -2327,6 +2417,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "L'accès à Temps d'écran est désactivé"
+          }
+        }
+      }
+    },
+    "Screen Time data": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Données de Temps d'écran"
           }
         }
       }
@@ -2581,6 +2681,26 @@
         }
       }
     },
+    "StillBit collects no data. Nothing leaves your iPhone.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "StillBit ne collecte aucune donnée. Rien ne quitte votre iPhone."
+          }
+        }
+      }
+    },
+    "StillBit is made by Your Web Squad LTD, Canada.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "StillBit est créé par Your Web Squad LTD, Canada."
+          }
+        }
+      }
+    },
     "StillBit needs it to block anything.": {
       "localizations": {
         "fr": {
@@ -2827,6 +2947,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "L'App Store n'a pas pu confirmer cet achat. Essayez Restaurer l'achat."
+          }
+        }
+      }
+    },
+    "The backdrops are photos from Unsplash, used under the Unsplash License. Thank you to:": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les photos de fond viennent d'Unsplash et sont utilisées sous la licence Unsplash. Merci à :"
           }
         }
       }
@@ -3081,6 +3211,16 @@
         }
       }
     },
+    "Typefaces": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Polices"
+          }
+        }
+      }
+    },
     "Unlimited block lists": {
       "localizations": {
         "fr": {
@@ -3161,12 +3301,12 @@
         }
       }
     },
-    "Version %@": {
+    "Version %@ (%@)": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Version %@"
+            "value": "Version %1$@ (%2$@)"
           }
         }
       }
@@ -3247,6 +3387,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Le week-end"
+          }
+        }
+      }
+    },
+    "What stays on your iPhone": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce qui reste sur votre iPhone"
+          }
+        }
+      }
+    },
+    "What StillBit doesn't do": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce que StillBit ne fait pas"
           }
         }
       }
@@ -3431,6 +3591,16 @@
         }
       }
     },
+    "Your control": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous gardez le contrôle"
+          }
+        }
+      }
+    },
     "Your day at a glance on the Home Screen.": {
       "localizations": {
         "fr": {
@@ -3461,6 +3631,16 @@
         }
       }
     },
+    "Your lists, schedules, daily limits, focus sessions and settings are stored only on this iPhone. The apps and websites you pick are saved as private tokens created by iOS: StillBit can't read their names or send them anywhere.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vos listes, horaires, limites quotidiennes, sessions focus et réglages sont enregistrés uniquement sur cet iPhone. Les apps et sites que vous choisissez sont enregistrés sous forme de jetons privés créés par iOS : StillBit ne peut ni lire leur nom ni les envoyer où que ce soit."
+          }
+        }
+      }
+    },
     "Your schedules and limits are saved but paused. They need the full version to run.": {
       "localizations": {
         "fr": {
@@ -3487,6 +3667,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Votre essai est terminé. Une liste et les sessions focus restent gratuites."
+          }
+        }
+      }
+    },
+    "Your usage statistics are computed by iOS and shown in a protected Apple view. StillBit can't export them, and never tries to.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vos statistiques d'utilisation sont calculées par iOS et affichées dans une vue Apple protégée. StillBit ne peut pas les exporter, et n'essaie jamais."
+          }
+        }
+      }
+    },
+    "Your Web Squad is a small studio in Canada. We make simple, honest apps: no subscriptions, no ads, and no data collected.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your Web Squad est un petit studio au Canada. Nous créons des apps simples et honnêtes : sans abonnement, sans pub et sans collecte de données."
           }
         }
       }

@@ -22,7 +22,7 @@ struct SettingsView: View {
                 trackingCard
                 accessCard
                 helpCard
-                aboutCard
+                infoCard
             }
             .padding(.horizontal, Theme.Space.m)
             .padding(.vertical, Theme.Space.s)
@@ -147,53 +147,15 @@ struct SettingsView: View {
         }
     }
 
-    private static let website = URL(string: "https://yourwebsquad.com")!
-
-    private var aboutCard: some View {
-        VStack(alignment: .leading, spacing: Theme.Space.s) {
-            SectionLabel("About")
-            VStack(alignment: .leading, spacing: Theme.Space.s) {
-                HStack(spacing: Theme.Space.m) {
-                    StillMark(size: 36)
-                    VStack(alignment: .leading, spacing: 2) {
-                        Text("StillBit").font(.headline).foregroundStyle(Theme.ink)
-                        Text("Version \(Bundle.main.shortVersion)")
-                            .font(.subheadline).foregroundStyle(Theme.inkSecondary)
-                    }
-                }
-                Text("Paid once. No subscription, no account, no ads, no tracking. Everything you set up stays on this iPhone.")
-                    .font(.subheadline)
-                    .foregroundStyle(Theme.inkSecondary)
-                    .fixedSize(horizontal: false, vertical: true)
-                Divider().overlay(Theme.hairline)
-                VStack(alignment: .leading, spacing: Theme.Space.s) {
-                    Image("YourWebSquadLogo")
-                        .resizable()
-                        .scaledToFit()
-                        .frame(height: 26)
-                        .accessibilityLabel(Text(verbatim: "Your Web Squad"))
-                    Text("We develop apps with respect for your privacy. No tracking, ever.")
-                        .font(.subheadline)
-                        .foregroundStyle(Theme.ink)
-                        .fixedSize(horizontal: false, vertical: true)
-                    Link(destination: Self.website) {
-                        Label {
-                            Text(verbatim: "yourwebsquad.com")
-                        } icon: {
-                            Image(systemName: "arrow.up.right")
-                        }
-                    }
-                    .buttonStyle(.stillQuiet)
-                    .accessibilityHint(Text("Opens our website in Safari."))
-                }
-                Divider().overlay(Theme.hairline)
-                Text("Photos from Unsplash by \(BackdropCatalog.photographers.formatted(.list(type: .and))).")
-                    .font(.footnote)
-                    .foregroundStyle(Theme.inkTertiary)
-                    .fixedSize(horizontal: false, vertical: true)
-            }
-            .stillCard()
+    private var infoCard: some View {
+        VStack(spacing: 0) {
+            InfoRow(title: "Credits", icon: "camera.aperture") { CreditsView() }
+            Divider().overlay(Theme.hairline)
+            InfoRow(title: "Privacy", icon: "lock.shield") { PrivacyView() }
+            Divider().overlay(Theme.hairline)
+            InfoRow(title: "About", icon: "info.circle") { AboutView() }
         }
+        .stillCard(padding: Theme.Space.m)
     }
 }
 
