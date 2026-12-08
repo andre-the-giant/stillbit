@@ -1,5 +1,7 @@
+import DeviceActivity
 import StillBitCore
 import StillBitDesign
+import StillBitScreenTime
 import SwiftUI
 
 struct TodayView: View {
@@ -20,6 +22,11 @@ struct TodayView: View {
                 .animation(Theme.Motion.animation(Theme.Motion.smooth, reduceMotion: reduceMotion), value: model.runningSession?.id)
 
                 ActiveBlocksSection()
+
+                DeviceActivityReport(.todaySummary, filter: ReportFilters.today())
+                    .frame(height: 250)
+                    .clipShape(.rect(cornerRadius: Theme.Radius.card, style: .continuous))
+                    .overlay(RoundedRectangle(cornerRadius: Theme.Radius.card, style: .continuous).strokeBorder(Theme.hairline))
             }
             .padding(.horizontal, Theme.Space.m)
             .padding(.vertical, Theme.Space.s)

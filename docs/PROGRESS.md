@@ -51,3 +51,8 @@ Each finished step adds 3 lines here. Run `xcodegen generate` after pulling.
 1. Start a non-strict focus, open a blocked app: StillBit's screen shows the brass mark, "<App> is paused", a calm line, "Until hh:mm", "Close app" and "Take a 15-min break".
 2. Tap the break button: the app opens; 15 minutes later it's blocked again. Note: if iOS refuses to schedule from the shield, the button does nothing (check Console for "Break refused").
 3. Turn strict mode on and start a session: the blocking screen shows only "Close app". Check light/dark mode and a blocked website in Safari.
+
+## Step 11: stats
+1. Today tab: the bottom card shows today's screen time and your top 3 apps (with icons) after a few minutes of normal use.
+2. Stats tab: "7 days" shows a bar chart (today in full brass), the total, the daily average and top apps; "Today" shows the top 10 and pickups.
+3. VoiceOver on the chart reads each day and its duration. Note: the first report can take a few seconds to appear, since iOS computes it.

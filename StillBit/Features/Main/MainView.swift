@@ -33,6 +33,3 @@ struct MainView: View {
         }
     }
 }
-
-// Placeholders, replaced feature by feature.
-struct StatsView: View { var body: some View { Color.clear.stillBackground().navigationTitle("Stats") } }

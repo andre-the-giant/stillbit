@@ -171,6 +171,16 @@
         }
       }
     },
+    "7 days": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "7 jours"
+          }
+        }
+      }
+    },
     "A block must last at least 15 minutes.": {
       "localizations": {
         "fr": {
@@ -1127,6 +1137,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Payé une fois. Pas d'abonnement, pas de compte, pas de pub, aucun pistage. Tous vos réglages restent sur cet iPhone."
+          }
+        }
+      }
+    },
+    "Period": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Période"
           }
         }
       }

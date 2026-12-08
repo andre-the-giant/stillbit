@@ -99,6 +99,24 @@ public enum ScreenTime {
 
 public extension DeviceActivityReport.Context {
     static let today = Self("today")
+    static let todaySummary = Self("todaySummary")
     static let week = Self("week")
+}
+#endif
+
+#if os(iOS)
+public enum ReportFilters {
+    /// Today, midnight to midnight.
+    public static func today(calendar: Calendar = .current, now: Date = .now) -> DeviceActivityFilter {
+        let interval = calendar.dateInterval(of: .day, for: now) ?? DateInterval(start: now, duration: 1)
+        return DeviceActivityFilter(segment: .daily(during: interval))
+    }
+
+    /// The last 7 days including today, one segment per day.
+    public static func lastSevenDays(calendar: Calendar = .current, now: Date = .now) -> DeviceActivityFilter {
+        let end = calendar.dateInterval(of: .day, for: now)?.end ?? now
+        let start = calendar.date(byAdding: .day, value: -7, to: end) ?? now
+        return DeviceActivityFilter(segment: .daily(during: DateInterval(start: start, end: end)))
+    }
 }
 #endif
