@@ -3,7 +3,7 @@
 One page for all our apps, published in English and French:
 
 - `https://yourwebsquad.com/en/apps/privacy/`
-- `https://yourwebsquad.com/fr/apps/privacy/`
+- `https://yourwebsquad.com/fr/apps/confidentialite/`
 
 Every app's App Store record points to this page. For a new app, add a section under "App by app" in both languages, and update the date.
 
