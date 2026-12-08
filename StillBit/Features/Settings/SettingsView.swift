@@ -55,7 +55,9 @@ struct SettingsView: View {
                     Label("Strict mode", systemImage: strictOn ? "lock.fill" : "lock.open")
                         .font(.headline)
                         .foregroundStyle(Theme.ink)
+                        .frame(maxWidth: .infinity, alignment: .leading)
                 }
+                .toggleStyle(.still)
                 Text(strictOn
                      ? "On. Running blocks can't be cancelled, shortened or unlocked."
                      : "When on, running blocks can't be cancelled, shortened or unlocked from StillBit or the blocking screen.")
@@ -79,13 +81,19 @@ struct SettingsView: View {
                     .foregroundStyle(Theme.inkSecondary)
                     .fixedSize(horizontal: false, vertical: true)
                 HStack(spacing: Theme.Space.s) {
-                    Button(trackingOn ? "Change" : "Turn on") {
+                    Button {
                         trackingSelection = model.state.settings.trackingSelectionData.map(SelectionCoding.decode) ?? FamilyActivitySelection()
                         showTrackingPicker = true
+                    } label: {
+                        if trackingOn {
+                            Label("Change", systemImage: "slider.horizontal.3")
+                        } else {
+                            Label("Turn on", systemImage: "power")
+                        }
                     }
                     .buttonStyle(.stillSecondary)
                     if trackingOn {
-                        Button("Turn off") { model.setTrackingSelection(nil) }
+                        Button { model.setTrackingSelection(nil) } label: { Label("Turn off", systemImage: "xmark") }
                             .buttonStyle(.stillSecondary)
                     }
                 }

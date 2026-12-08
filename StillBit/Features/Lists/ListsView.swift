@@ -18,7 +18,7 @@ struct ListsView: View {
                         Button { editing = list } label: {
                             ListCard(list: list, isBlocking: model.policy.isListInActiveBlock(list.id))
                         }
-                        .buttonStyle(CardPressStyle())
+                        .buttonStyle(PressScaleStyle())
                     }
                 }
                 .padding(.horizontal, Theme.Space.m)
@@ -30,8 +30,8 @@ struct ListsView: View {
         .navigationTitle("Lists")
         .toolbar {
             ToolbarItem(placement: .primaryAction) {
-                Button { creating = true } label: { Image(systemName: "plus") }
-                    .accessibilityLabel(Text("New list"))
+                Button { creating = true } label: { Label("New list", systemImage: "plus") }
+                    .buttonStyle(.stillRing)
             }
         }
         .sheet(isPresented: $creating) { ListEditorView(list: nil) }
@@ -79,16 +79,6 @@ struct BlockingBadge: View {
     }
 }
 
-/// Subtle press feedback for tappable cards.
-struct CardPressStyle: ButtonStyle {
-    func makeBody(configuration: Configuration) -> some View {
-        configuration.label
-            .scaleEffect(configuration.isPressed ? 0.98 : 1)
-            .opacity(configuration.isPressed ? 0.85 : 1)
-            .animation(Theme.Motion.snappy, value: configuration.isPressed)
-    }
-}
-
 private struct EmptyListsView: View {
     var create: () -> Void
 
@@ -104,7 +94,7 @@ private struct EmptyListsView: View {
                 .foregroundStyle(Theme.inkSecondary)
                 .multilineTextAlignment(.center)
                 .fixedSize(horizontal: false, vertical: true)
-            Button("Create a list", action: create)
+            Button(action: create) { Label("Create a list", systemImage: "plus") }
                 .buttonStyle(.stillPrimary)
                 .padding(.top, Theme.Space.s)
         }

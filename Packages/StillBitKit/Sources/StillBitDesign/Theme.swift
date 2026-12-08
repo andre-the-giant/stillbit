@@ -1,22 +1,26 @@
 import SwiftUI
 
-/// StillBit design tokens: "Midnight & Brass". Dark-first, warm stone neutrals, one brass accent.
+/// StillBit design tokens: "Mist". Cool graphite neutrals and a monochrome accent
+/// (white on dark, deep slate on light), so the nature photos bring the color.
 /// Views use these semantic names only, never raw colors.
 public enum Theme {
     // MARK: Colors
 
-    public static let background = Color(light: 0xFAFAF9, dark: 0x0C0A09)
-    public static let surface = Color(light: 0xFFFFFF, dark: 0x1C1917)
-    public static let surfaceRaised = Color(light: 0xF5F5F4, dark: 0x292524)
-    public static let ink = Color(light: 0x1C1917, dark: 0xFAFAF9)
-    public static let inkSecondary = Color(light: 0x57534E, dark: 0xD6D3D1)
-    public static let inkTertiary = Color(light: 0x78716C, dark: 0xA8A29E)
-    public static let hairline = Color(light: 0xE7E5E4, dark: 0x34302D)
-    public static let accent = Color(light: 0xA16207, dark: 0xCA8A04)
-    public static let accentSoft = Color(light: 0xFEF3C7, dark: 0x2A2010)
-    public static let onAccent = Color(light: 0xFFFFFF, dark: 0x0C0A09)
+    public static let background = Color(light: 0xF5F6F8, dark: 0x0B0D10)
+    public static let surface = Color(light: 0xFFFFFF, dark: 0x15181C)
+    public static let surfaceRaised = Color(light: 0xEEF0F3, dark: 0x1F2329)
+    public static let ink = Color(light: 0x0F172A, dark: 0xF8FAFC)
+    public static let inkSecondary = Color(light: 0x475569, dark: 0xCBD5E1)
+    public static let inkTertiary = Color(light: 0x64748B, dark: 0x94A3B8)
+    public static let hairline = Color(light: 0xE2E8F0, dark: 0x2A2F36)
+    /// Primary actions, selection, progress.
+    public static let accent = Color(light: 0x0F172A, dark: 0xF8FAFC)
+    public static let accentSoft = Color(light: 0xE2E8F0, dark: 0x252A31)
+    public static let onAccent = Color(light: 0xFFFFFF, dark: 0x0B0D10)
+    /// Switch "on" track: a muted lake blue that keeps the white knob visible in both modes.
+    public static let toggleOn = Color(light: 0x4F6D8A, dark: 0x6B8BA8)
     public static let danger = Color(light: 0xB91C1C, dark: 0xF87171)
-    public static let calm = Color(light: 0x4D7C5F, dark: 0x86B49A)
+    public static let calm = Color(light: 0x15803D, dark: 0x4ADE80)
 
     // MARK: Spacing (4-pt rhythm)
 
@@ -31,9 +35,9 @@ public enum Theme {
     }
 
     public enum Radius {
-        public static let card: CGFloat = 22
+        public static let card: CGFloat = 24
         public static let control: CGFloat = 16
-        public static let chip: CGFloat = 10
+        public static let chip: CGFloat = 12
     }
 
     // MARK: Motion
@@ -89,11 +93,11 @@ public extension UIColor {
 
     /// Resolved colors for places that can't use SwiftUI (the shield configuration).
     enum Still {
-        public static let background = UIColor { $0.userInterfaceStyle == .dark ? UIColor(hex: 0x0C0A09) : UIColor(hex: 0xFAFAF9) }
-        public static let ink = UIColor { $0.userInterfaceStyle == .dark ? UIColor(hex: 0xFAFAF9) : UIColor(hex: 0x1C1917) }
-        public static let inkSecondary = UIColor { $0.userInterfaceStyle == .dark ? UIColor(hex: 0xD6D3D1) : UIColor(hex: 0x57534E) }
-        public static let accent = UIColor { $0.userInterfaceStyle == .dark ? UIColor(hex: 0xCA8A04) : UIColor(hex: 0xA16207) }
-        public static let onAccent = UIColor { $0.userInterfaceStyle == .dark ? UIColor(hex: 0x0C0A09) : UIColor(hex: 0xFFFFFF) }
+        public static let background = UIColor { $0.userInterfaceStyle == .dark ? UIColor(hex: 0x0B0D10) : UIColor(hex: 0xF5F6F8) }
+        public static let ink = UIColor { $0.userInterfaceStyle == .dark ? UIColor(hex: 0xF8FAFC) : UIColor(hex: 0x0F172A) }
+        public static let inkSecondary = UIColor { $0.userInterfaceStyle == .dark ? UIColor(hex: 0xCBD5E1) : UIColor(hex: 0x475569) }
+        public static let accent = UIColor { $0.userInterfaceStyle == .dark ? UIColor(hex: 0xF8FAFC) : UIColor(hex: 0x0F172A) }
+        public static let onAccent = UIColor { $0.userInterfaceStyle == .dark ? UIColor(hex: 0x0B0D10) : UIColor(hex: 0xFFFFFF) }
     }
 }
 #endif

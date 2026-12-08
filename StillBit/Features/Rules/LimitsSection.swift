@@ -15,10 +15,10 @@ struct LimitsSection: View {
                     .accessibilityAddTraits(.isHeader)
                 Spacer()
                 Button { editing = LimitDraft(limit: newLimit(), isNew: true) } label: {
-                    Image(systemName: "plus").frame(width: 44, height: 44)
+                    Label("New daily limit", systemImage: "plus")
                 }
+                .buttonStyle(.stillRing)
                 .disabled(model.sortedLists.isEmpty)
-                .accessibilityLabel(Text("New daily limit"))
             }
             Text("A time budget per list. Once it's used up, the list is blocked until midnight.")
                 .font(.subheadline)
@@ -40,7 +40,7 @@ struct LimitsSection: View {
                     .stillCard()
                     .accessibilityElement(children: .combine)
                 }
-                .buttonStyle(CardPressStyle())
+                .buttonStyle(PressScaleStyle())
                 .disabled(model.sortedLists.isEmpty)
             } else {
                 VStack(spacing: Theme.Space.s) {
@@ -100,6 +100,7 @@ private struct LimitCard: View {
 
             Toggle(isOn: Binding(get: { limit.isEnabled }, set: { model.setLimit(limit.id, enabled: $0) })) { Text("On") }
                 .labelsHidden()
+                .toggleStyle(.still)
                 .disabled(locked && limit.isEnabled)
                 .accessibilityLabel(Text("Limit enabled"))
         }
@@ -146,9 +147,9 @@ struct LimitEditorView: View {
                         .fixedSize(horizontal: false, vertical: true)
                     if !isNew {
                         Button(role: .destructive) { confirmDelete = true } label: {
-                            Text("Delete limit").frame(maxWidth: .infinity, minHeight: 44)
+                            Label("Delete limit", systemImage: "trash")
                         }
-                        .foregroundStyle(Theme.danger)
+                        .buttonStyle(.stillDestructive)
                         .disabled(locked)
                     }
                 }
@@ -180,7 +181,7 @@ struct LimitEditorView: View {
             VStack(alignment: .leading, spacing: Theme.Space.s) {
                 FlowLayout(spacing: Theme.Space.xs) {
                     ForEach(model.sortedLists) { list in
-                        Chip(title: list.name, isOn: limit.listID == list.id) { limit.listID = list.id }
+                        DotChip(list.name, isOn: limit.listID == list.id) { limit.listID = list.id }
                     }
                 }
                 if duplicate {
@@ -205,17 +206,15 @@ struct LimitEditorView: View {
                 ScrollView(.horizontal, showsIndicators: false) {
                     HStack(spacing: Theme.Space.xs) {
                         ForEach(LimitRule.presets, id: \.self) { m in
-                            Chip(title: DurationText.minutes(m), isOn: limit.budgetMinutes == m) { limit.budgetMinutes = m }
+                            DotChip(DurationText.minutes(m), isOn: limit.budgetMinutes == m) { limit.budgetMinutes = m }
                                 .disabled(!isNew && !policy.canChangeBudget(of: original, to: m))
                         }
                     }
                 }
-                Stepper(value: $limit.budgetMinutes,
-                        in: LimitRule.minimumBudget...(locked ? original.budgetMinutes : LimitRule.maximumBudget),
-                        step: LimitRule.budgetStep) {
-                    Text("Adjust")
-                }
-                .accessibilityValue(Text(DurationText.minutes(limit.budgetMinutes)))
+                StillStepper(value: $limit.budgetMinutes,
+                             in: LimitRule.minimumBudget...(locked ? original.budgetMinutes : LimitRule.maximumBudget),
+                             step: LimitRule.budgetStep, format: DurationText.minutes)
+                    .accessibilityLabel(Text("Daily budget"))
             }
             .stillCard()
         }

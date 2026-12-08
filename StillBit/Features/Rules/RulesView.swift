@@ -44,9 +44,9 @@ private struct SchedulesSection: View {
                     .accessibilityAddTraits(.isHeader)
                 Spacer()
                 Button { editing = ScheduleDraft(schedule: ScheduleTemplate.blank(lists: model.sortedLists), isNew: true) } label: {
-                    Image(systemName: "plus").frame(width: 44, height: 44)
+                    Label("New schedule", systemImage: "plus")
                 }
-                .accessibilityLabel(Text("New schedule"))
+                .buttonStyle(.stillRing)
             }
             Text("Recurring blocks on the days and hours you choose.")
                 .font(.subheadline)
@@ -60,7 +60,7 @@ private struct SchedulesSection: View {
                         } label: {
                             TemplateRow(template: template)
                         }
-                        .buttonStyle(CardPressStyle())
+                        .buttonStyle(PressScaleStyle())
                     }
                 }
             } else {
@@ -110,6 +110,7 @@ private struct ScheduleCard: View {
                 Text("On")
             }
             .labelsHidden()
+            .toggleStyle(.still)
             .disabled(locked && schedule.isEnabled)
             .accessibilityLabel(Text("\(schedule.name) enabled"))
         }

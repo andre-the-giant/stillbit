@@ -11,14 +11,9 @@ struct StatsView: View {
 
     var body: some View {
         VStack(spacing: 0) {
-            Picker(selection: $period) {
-                Text("Today").tag(Period.today)
-                Text("7 days").tag(Period.week)
-            } label: {
-                Text("Period")
-            }
-            .pickerStyle(.segmented)
-            .padding(.horizontal, Theme.Space.m)
+            StillSegmented([("Today", Period.today), ("7 days", Period.week)], selection: $period)
+                .accessibilityLabel(Text("Period"))
+                .padding(.horizontal, Theme.Space.m)
             .padding(.vertical, Theme.Space.xs)
 
             ZStack {

@@ -28,9 +28,9 @@ struct ScheduleEditorView: View {
                     listsSection
                     if !isNew {
                         Button(role: .destructive) { confirmDelete = true } label: {
-                            Text("Delete schedule").frame(maxWidth: .infinity, minHeight: 44)
+                            Label("Delete schedule", systemImage: "trash")
                         }
-                        .foregroundStyle(Theme.danger)
+                        .buttonStyle(.stillDestructive)
                         .disabled(locked)
                     }
                 }
@@ -124,18 +124,19 @@ struct ScheduleEditorView: View {
                                 .font(.subheadline.weight(.semibold))
                                 .frame(maxWidth: .infinity, minHeight: 44)
                                 .foregroundStyle(on ? Theme.onAccent : Theme.ink)
-                                .background(on ? Theme.accent : Theme.surfaceRaised, in: .circle)
+                                .background(on ? Theme.accent : .clear, in: .circle)
+                                .overlay(Circle().strokeBorder(on ? .clear : Theme.inkTertiary.opacity(0.5), lineWidth: 1.5))
                         }
-                        .buttonStyle(CardPressStyle())
+                        .buttonStyle(PressScaleStyle())
                         .accessibilityLabel(Text(WeekdayText.full(d)))
                         .accessibilityAddTraits(on ? .isSelected : [])
                         .sensoryFeedback(.selection, trigger: on)
                     }
                 }
                 HStack(spacing: Theme.Space.xs) {
-                    Chip(title: String(localized: "Weekdays"), isOn: schedule.weekdays == Weekday.weekdays) { schedule.weekdays = Weekday.weekdays }
-                    Chip(title: String(localized: "Weekends"), isOn: schedule.weekdays == Weekday.weekend) { schedule.weekdays = Weekday.weekend }
-                    Chip(title: String(localized: "Every day"), isOn: schedule.weekdays == Weekday.everyDay) { schedule.weekdays = Weekday.everyDay }
+                    DotChip(String(localized: "Weekdays"), isOn: schedule.weekdays == Weekday.weekdays) { schedule.weekdays = Weekday.weekdays }
+                    DotChip(String(localized: "Weekends"), isOn: schedule.weekdays == Weekday.weekend) { schedule.weekdays = Weekday.weekend }
+                    DotChip(String(localized: "Every day"), isOn: schedule.weekdays == Weekday.everyDay) { schedule.weekdays = Weekday.everyDay }
                 }
                 if issues.contains(.noWeekday) { issueText("Choose at least one day.") }
             }
@@ -152,7 +153,7 @@ struct ScheduleEditorView: View {
                 } else {
                     FlowLayout(spacing: Theme.Space.xs) {
                         ForEach(model.sortedLists) { list in
-                            Chip(title: list.name, isOn: schedule.listIDs.contains(list.id)) {
+                            DotChip(list.name, isOn: schedule.listIDs.contains(list.id)) {
                                 if let i = schedule.listIDs.firstIndex(of: list.id) { schedule.listIDs.remove(at: i) } else { schedule.listIDs.append(list.id) }
                             }
                         }

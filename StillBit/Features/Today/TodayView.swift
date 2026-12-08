@@ -12,6 +12,18 @@ struct TodayView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: Theme.Space.l) {
+                VStack(alignment: .leading, spacing: Theme.Space.xxs) {
+                    Text(Greeting.text())
+                        .font(.stillDisplay)
+                        .foregroundStyle(Theme.ink)
+                        .accessibilityAddTraits(.isHeader)
+                    Text(Date.now, format: .dateTime.weekday(.wide).day().month(.wide))
+                        .font(.subheadline)
+                        .foregroundStyle(Theme.inkSecondary)
+                }
+                .padding(.top, Theme.Space.xl)
+                .padding(.bottom, Theme.Space.s)
+
                 Group {
                     if let session = model.runningSession {
                         ActiveSessionCard(session: session, namespace: focusSpace)
@@ -27,17 +39,19 @@ struct TodayView: View {
                     ProgressView().accessibilityLabel(Text("Loading stats"))
                     DeviceActivityReport(.todaySummary, filter: ReportFilters.today())
                 }
-                    .frame(height: 250)
-                    .clipShape(.rect(cornerRadius: Theme.Radius.card, style: .continuous))
-                    .overlay(RoundedRectangle(cornerRadius: Theme.Radius.card, style: .continuous).strokeBorder(Theme.hairline))
+                .frame(height: 230)
+                .stillGlassCard(padding: 0)
+                .clipShape(.rect(cornerRadius: Theme.Radius.card, style: .continuous))
             }
             .padding(.horizontal, Theme.Space.m)
             .padding(.vertical, Theme.Space.s)
             .frame(maxWidth: 640)
             .frame(maxWidth: .infinity)
         }
-        .stillBackground()
+        .scrollIndicators(.hidden)
+        .onBackdrop()
         .navigationTitle("Today")
+        .toolbar(.hidden, for: .navigationBar)
     }
 }
 
@@ -88,7 +102,7 @@ private struct StartFocusCard: View {
                 .disabled(selectedLists.isEmpty)
             }
         }
-        .stillCard(padding: Theme.Space.l)
+        .stillGlassCard()
         .matchedGeometryEffect(id: "card", in: namespace)
         .onAppear(perform: restoreLists)
         .sensoryFeedback(.start, trigger: started)
@@ -104,7 +118,7 @@ private struct StartFocusCard: View {
         VStack(alignment: .leading, spacing: Theme.Space.s) {
             Text("Create a list of apps to block first.")
                 .foregroundStyle(Theme.inkSecondary)
-            Button("Create a list") { creatingList = true }
+            Button { creatingList = true } label: { Label("Create a list", systemImage: "plus") }
                 .buttonStyle(.stillSecondary)
         }
     }
@@ -115,18 +129,13 @@ private struct StartFocusCard: View {
             ScrollView(.horizontal, showsIndicators: false) {
                 HStack(spacing: Theme.Space.xs) {
                     ForEach(Self.presets, id: \.self) { m in
-                        Chip(title: DurationText.minutes(m), isOn: minutes == m) { minutes = m }
+                        DotChip(DurationText.minutes(m), isOn: minutes == m) { minutes = m }
                     }
                 }
             }
-            Stepper(value: $minutes, in: BlockingEngine.minimumSessionMinutes...(12 * 60), step: 5) {
-                Text(DurationText.minutes(minutes))
-                    .font(.stillNumber(.title2))
-                    .foregroundStyle(Theme.ink)
-                    .contentTransition(.numericText(value: Double(minutes)))
-                    .animation(Theme.Motion.snappy, value: minutes)
-            }
-            .accessibilityValue(Text(DurationText.minutes(minutes)))
+            StillStepper(value: $minutes, in: BlockingEngine.minimumSessionMinutes...(12 * 60), step: 5,
+                         format: DurationText.minutes)
+                .accessibilityLabel(Text("Duration"))
         }
     }
 
@@ -135,7 +144,7 @@ private struct StartFocusCard: View {
             SectionLabel("Block")
             FlowLayout(spacing: Theme.Space.xs) {
                 ForEach(lists) { list in
-                    Chip(title: list.name, isOn: selectedLists.contains(list.id)) {
+                    DotChip(list.name, isOn: selectedLists.contains(list.id)) {
                         if selectedLists.contains(list.id) { selectedLists.remove(list.id) } else { selectedLists.insert(list.id) }
                     }
                 }
@@ -221,7 +230,7 @@ private struct ActiveSessionCard: View {
                 .accessibilityLabel(Text("Add 15 minutes"))
 
                 if policy.canEndSession {
-                    Button("End") { confirmEnd = true }
+                    Button { confirmEnd = true } label: { Label("End", systemImage: "stop.fill") }
                         .buttonStyle(.stillSecondary)
                 }
             }
@@ -233,7 +242,7 @@ private struct ActiveSessionCard: View {
                     .multilineTextAlignment(.center)
             }
         }
-        .stillCard(padding: Theme.Space.l)
+        .stillGlassCard()
         .matchedGeometryEffect(id: "card", in: namespace)
         .sensoryFeedback(.success, trigger: ended)
         .task(id: session.endsAt) {
@@ -320,36 +329,13 @@ private struct ActiveBlocksSection: View {
                         if index < rows.count - 1 { Divider().overlay(Theme.hairline) }
                     }
                 }
-                .stillCard()
+                .stillGlassCard(padding: Theme.Space.m)
             }
         }
     }
 }
 
 // MARK: Small components
-
-/// A selectable capsule.
-struct Chip: View {
-    let title: String
-    let isOn: Bool
-    let action: () -> Void
-
-    var body: some View {
-        Button(action: action) {
-            Text(title)
-                .font(.subheadline.weight(isOn ? .semibold : .regular))
-                .foregroundStyle(isOn ? Theme.onAccent : Theme.ink)
-                .padding(.horizontal, Theme.Space.m)
-                .frame(minHeight: 44)
-                .background(isOn ? Theme.accent : Theme.surfaceRaised, in: .capsule)
-                .contentShape(.capsule)
-        }
-        .buttonStyle(CardPressStyle())
-        .animation(Theme.Motion.snappy, value: isOn)
-        .accessibilityAddTraits(isOn ? .isSelected : [])
-        .sensoryFeedback(.selection, trigger: isOn)
-    }
-}
 
 /// Wraps children onto several lines.
 struct FlowLayout: Layout {

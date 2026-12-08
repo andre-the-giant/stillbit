@@ -50,9 +50,9 @@ struct TodaySummaryView: View {
             }
             Spacer(minLength: 0)
         }
-        .padding(Theme.Space.m)
+        .padding(Theme.Space.l)
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
-        .background(Theme.surface)
+        .environment(\.colorScheme, .dark) // shown on the photo, inside a glass card
     }
 }
 

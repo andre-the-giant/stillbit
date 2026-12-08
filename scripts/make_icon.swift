@@ -24,7 +24,7 @@ func render(_ name: String, background: [CGColor]?, ring: CGColor, dot: CGColor,
     }
     let center = CGPoint(x: s / 2, y: s / 2)
     if glow {
-        let g = CGGradient(colorsSpace: space, colors: [color(0xCA8A04, 0.22), color(0xCA8A04, 0)] as CFArray, locations: [0, 1])!
+        let g = CGGradient(colorsSpace: space, colors: [color(0xC7D2DE, 0.20), color(0xC7D2DE, 0)] as CFArray, locations: [0, 1])!
         ctx.drawRadialGradient(g, startCenter: center, startRadius: 0, endCenter: center, endRadius: s * 0.48, options: [])
     }
     let radius = s * 0.30
@@ -41,9 +41,9 @@ func render(_ name: String, background: [CGColor]?, ring: CGColor, dot: CGColor,
     CGImageDestinationFinalize(dest)
 }
 
-// Default (light) appearance: warm stone to near-black, brass mark.
-render("AppIcon.png", background: [color(0x292524), color(0x0C0A09)], ring: color(0xCA8A04), dot: color(0xE0A82E), glow: true)
-// Dark appearance: deeper background.
-render("AppIcon-Dark.png", background: [color(0x1C1917), color(0x000000)], ring: color(0xCA8A04), dot: color(0xE0A82E), glow: true)
+// Default appearance ("Mist"): fog-blue slate to graphite, white mark.
+render("AppIcon.png", background: [color(0x3A4A5C), color(0x0B0D10)], ring: color(0xF8FAFC), dot: color(0xFFFFFF), glow: true)
+// Dark appearance: deeper graphite.
+render("AppIcon-Dark.png", background: [color(0x1B2433), color(0x000000)], ring: color(0xF8FAFC), dot: color(0xFFFFFF), glow: true)
 // Tinted appearance: grayscale mark on black, tinted by iOS.
 render("AppIcon-Tinted.png", background: [color(0x000000), color(0x000000)], ring: color(0xFFFFFF), dot: color(0xFFFFFF), glow: false)

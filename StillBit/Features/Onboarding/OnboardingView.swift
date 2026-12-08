@@ -29,7 +29,7 @@ struct OnboardingView: View {
                 insertion: .move(edge: .trailing).combined(with: .opacity),
                 removal: .move(edge: .leading).combined(with: .opacity)))
         }
-        .stillBackground()
+        .onBackdrop()
         .onAppear {
             // Resume at the right place if access was granted in an earlier launch.
             if model.authStatus == .approved && step == .permission { step = .tracking }
@@ -86,7 +86,7 @@ private struct WelcomeStep: View {
                 .foregroundStyle(Theme.inkSecondary)
                 .fixedSize(horizontal: false, vertical: true)
         } actions: {
-            Button("Get started", action: next).buttonStyle(.stillPrimary)
+            Button(action: next) { Label("Get started", systemImage: "arrow.right") }.buttonStyle(.stillPrimary)
         }
         .opacity(appeared ? 1 : 0)
         .offset(y: appeared || reduceMotion ? 0 : 12)
@@ -113,7 +113,7 @@ private struct HowItWorksStep: View {
             }
             .padding(.top, Theme.Space.xs)
         } actions: {
-            Button("Continue", action: next).buttonStyle(.stillPrimary)
+            Button(action: next) { Label("Continue", systemImage: "arrow.right") }.buttonStyle(.stillPrimary)
         }
     }
 }
@@ -176,12 +176,12 @@ private struct TrackingStep: View {
             }
         } actions: {
             if hasSelection {
-                Button("Finish") { finish(SelectionCoding.encode(selection)) }
+                Button { finish(SelectionCoding.encode(selection)) } label: { Label("Finish", systemImage: "checkmark") }
                     .buttonStyle(.stillPrimary)
                 Button("Change selection") { showPicker = true }
                     .buttonStyle(.stillQuiet)
             } else {
-                Button("Choose what to track") { showPicker = true }
+                Button { showPicker = true } label: { Label("Choose what to track", systemImage: "chart.bar.xaxis") }
                     .buttonStyle(.stillPrimary)
                 Button("Skip for now") { finish(nil) }
                     .buttonStyle(.stillQuiet)

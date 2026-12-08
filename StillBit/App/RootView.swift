@@ -16,11 +16,12 @@ struct RootView: View {
             case .checking:
                 ZStack { StillMark(size: 64) }
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
-                    .stillBackground()
+                    .onBackdrop()
                     .accessibilityElement()
                     .accessibilityLabel(Text("Checking Screen Time access"))
             case .permissionLost:
                 PermissionView(mode: .lost)
+                    .onBackdrop()
                     .transition(.opacity)
             case .main:
                 MainView()

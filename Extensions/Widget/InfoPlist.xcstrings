@@ -1,23 +1,35 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    "CFBundleDisplayName": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "StillBit"
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "StillBit"
           }
         },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "StillBit"
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "StillBit"
+          }
+        }
+      }
+    },
+    "CFBundleName" : {
+      "comment" : "Bundle name",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "StillBitWidget"
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.0"
 }

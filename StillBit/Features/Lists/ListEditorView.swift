@@ -116,7 +116,13 @@ struct ListEditorView: View {
                         .font(.subheadline)
                         .foregroundStyle(Theme.inkSecondary)
                 }
-                Button(itemCount == 0 ? "Choose apps and websites" : "Change selection") { showPicker = true }
+                Button { showPicker = true } label: {
+                    if itemCount == 0 {
+                        Label("Choose apps and websites", systemImage: "square.grid.2x2")
+                    } else {
+                        Label("Change selection", systemImage: "slider.horizontal.3")
+                    }
+                }
                     .buttonStyle(itemCount == 0 ? AnyButtonStyle(.stillPrimary) : AnyButtonStyle(.stillSecondary))
             }
             .stillCard()
@@ -132,9 +138,9 @@ struct ListEditorView: View {
 
     private var deleteButton: some View {
         Button(role: .destructive) { confirmDelete = true } label: {
-            Text("Delete list").frame(maxWidth: .infinity, minHeight: 44)
+            Label("Delete list", systemImage: "trash")
         }
-        .foregroundStyle(Theme.danger)
+        .buttonStyle(.stillDestructive)
         .disabled(isLocked)
         .padding(.top, Theme.Space.l)
     }

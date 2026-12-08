@@ -42,9 +42,11 @@ struct PermissionView: View {
                 Task { await request() }
             } label: {
                 if isRequesting {
-                    ProgressView().tint(Theme.onAccent)
+                    Label { Text("Allow access") } icon: { ProgressView().tint(Theme.onAccent) }
+                } else if refused {
+                    Label("Try again", systemImage: "arrow.clockwise")
                 } else {
-                    Text(refused ? "Try again" : "Allow access")
+                    Label("Allow access", systemImage: "hourglass")
                 }
             }
             .buttonStyle(.stillPrimary)
@@ -89,7 +91,7 @@ private struct RefusalCard: View {
                 .foregroundStyle(Theme.inkSecondary)
                 .fixedSize(horizontal: false, vertical: true)
         }
-        .stillCard()
+        .stillGlassCard(padding: Theme.Space.m)
         .accessibilityElement(children: .combine)
     }
 }
