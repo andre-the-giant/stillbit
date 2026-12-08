@@ -26,3 +26,8 @@ Each finished step adds 3 lines here. Run `xcodegen generate` after pulling.
 1. Lists tab: create "Social media" (use a suggestion chip), pick 2–3 apps and a website, Save. The card shows icons and "3 apps · 1 website".
 2. Create a second list, edit it (change the selection, rename), then delete it from the editor (confirmation dialog).
 3. Check VoiceOver on a list card (reads name, summary, "Edit list") and the largest Dynamic Type size.
+
+## Step 6: focus session
+1. Today tab: choose 15 min and a list, Start. The card turns into a countdown ring, and opening a blocked app shows the system shield (custom design comes in step 10).
+2. Tap "+ 15 min" (the end time moves), then End → confirm. The apps open again right away.
+3. Start a 15-min session and leave it alone: when it ends, the apps unlock even with StillBit closed, and the card is back to "Focus now".

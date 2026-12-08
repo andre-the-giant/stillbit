@@ -25,3 +25,10 @@ extension BlockingError {
         }
     }
 }
+
+enum DurationText {
+    /// "45 min", "1 hr 30 min" (localized).
+    static func minutes(_ m: Int) -> String {
+        Duration.seconds(m * 60).formatted(.units(allowed: [.hours, .minutes], width: .abbreviated))
+    }
+}

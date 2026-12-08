@@ -104,6 +104,22 @@ final class AppModel {
         perform { try engine.syncMonitoring() }
     }
 
+    // MARK: Focus session
+
+    var runningSession: FocusSession? { state.session.flatMap { $0.isRunning(at: now) ? $0 : nil } }
+
+    func startSession(listIDs: [UUID], minutes: Int) {
+        perform { try engine.startSession(listIDs: listIDs, minutes: minutes) }
+    }
+
+    func extendSession(minutes: Int) {
+        perform { try engine.extendSession(byMinutes: minutes) }
+    }
+
+    func endSession() {
+        perform { try engine.endSession() }
+    }
+
     // MARK: Helpers
 
     /// Runs an engine action, records its error, and refreshes the state.

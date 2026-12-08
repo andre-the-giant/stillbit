@@ -131,6 +131,16 @@
         }
       }
     },
+    "15 min": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "15 min"
+          }
+        }
+      }
+    },
     "A block must last at least 15 minutes.": {
       "localizations": {
         "fr": {
@@ -157,6 +167,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Une liste regroupe les apps, catégories et sites que vous voulez bloquer ensemble, comme « Réseaux sociaux » ou « Jeux »."
+          }
+        }
+      }
+    },
+    "Add 15 minutes": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajouter 15 minutes"
           }
         }
       }
@@ -191,6 +211,16 @@
         }
       }
     },
+    "Block": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bloquer"
+          }
+        }
+      }
+    },
     "Block lists": {
       "localizations": {
         "fr": {
@@ -211,12 +241,32 @@
         }
       }
     },
+    "Block your lists for a while.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bloquez vos listes pour un moment."
+          }
+        }
+      }
+    },
     "Blocking": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Bloqué"
+          }
+        }
+      }
+    },
+    "Blocking now": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bloqué en ce moment"
           }
         }
       }
@@ -301,6 +351,26 @@
         }
       }
     },
+    "Create a list of apps to block first.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Créez d'abord une liste d'apps à bloquer."
+          }
+        }
+      }
+    },
+    "Daily limit reached": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limite quotidienne atteinte"
+          }
+        }
+      }
+    },
     "Delete list": {
       "localizations": {
         "fr": {
@@ -317,6 +387,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Supprimer « %@ » ?"
+          }
+        }
+      }
+    },
+    "Duration": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Durée"
           }
         }
       }
@@ -351,6 +431,36 @@
         }
       }
     },
+    "End": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminer"
+          }
+        }
+      }
+    },
+    "End session": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminer la session"
+          }
+        }
+      }
+    },
+    "End this focus session?": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminer cette session focus ?"
+          }
+        }
+      }
+    },
     "Finish": {
       "localizations": {
         "fr": {
@@ -361,12 +471,32 @@
         }
       }
     },
+    "Focus now": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Focus maintenant"
+          }
+        }
+      }
+    },
     "Focus, schedules, limits": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Focus, horaires, limites"
+          }
+        }
+      }
+    },
+    "Focusing": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Focus en cours"
           }
         }
       }
@@ -427,6 +557,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "iOS a désactivé l'accès de StillBit à Temps d'écran. Cela peut arriver après une mise à jour d'iOS. Vos listes et horaires sont conservés, mais rien n'est bloqué tant que vous n'autorisez pas de nouveau l'accès."
+          }
+        }
+      }
+    },
+    "Keep focusing": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continuer"
           }
         }
       }
@@ -681,6 +821,26 @@
         }
       }
     },
+    "Start %@ focus": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lancer %@ de focus"
+          }
+        }
+      }
+    },
+    "Start strict focus": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lancer le focus strict"
+          }
+        }
+      }
+    },
     "Stats": {
       "localizations": {
         "fr": {
@@ -751,6 +911,16 @@
         }
       }
     },
+    "Strict focus": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Focus strict"
+          }
+        }
+      }
+    },
     "Strict mode is on": {
       "localizations": {
         "fr": {
@@ -767,6 +937,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Le mode strict est activé. Ce blocage ne peut pas être allégé avant sa fin."
+          }
+        }
+      }
+    },
+    "Strict mode: this session can't be ended early.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mode strict : cette session ne peut pas être terminée plus tôt."
           }
         }
       }
@@ -821,12 +1001,32 @@
         }
       }
     },
+    "until %@": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "jusqu'à %@"
+          }
+        }
+      }
+    },
     "Video": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Vidéo"
+          }
+        }
+      }
+    },
+    "You won't be able to end or shorten this session until it's over.": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous ne pourrez ni terminer ni raccourcir cette session avant sa fin."
           }
         }
       }
