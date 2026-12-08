@@ -18,7 +18,7 @@ App Store Connect requires a privacy policy URL and a support URL. The app also 
 | Page | English | French | Content |
 |---|---|---|---|
 | StillBit (support) | `https://yourwebsquad.com/en/apps/stillbit/` | `https://yourwebsquad.com/fr/apps/stillbit/` | A short page about the app with a contact email. You can link the in-app user guide topics. |
-| Privacy policy | `https://yourwebsquad.com/en/apps/stillbit/privacy/` | `https://yourwebsquad.com/fr/apps/stillbit/privacy/` | [PRIVACY.md](PRIVACY.md). Add a contact email first (look for ‹contact email›). |
+| Privacy policy (all our apps) | `https://yourwebsquad.com/en/apps/privacy/` | `https://yourwebsquad.com/fr/apps/privacy/` | [PRIVACY.md](PRIVACY.md): one page for StillBit and Sleepknoiz, in both languages. Add a contact email first (look for ‹contact email›). |
 | Apps | `https://yourwebsquad.com/en/apps/` | `https://yourwebsquad.com/fr/apps/` | Linked from the unlock screen ("Our other apps"), in the app's language. It must exist before release. |
 
 In App Store Connect, the privacy policy URL (*App Information*) and the support URL (*version page*) are set per language: give the English URLs in English (U.S.) and the French ones in each French localization.
