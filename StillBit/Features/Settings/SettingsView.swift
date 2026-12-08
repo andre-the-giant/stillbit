@@ -170,7 +170,7 @@ struct SettingsView: View {
                         .scaledToFit()
                         .frame(height: 26)
                         .accessibilityLabel(Text(verbatim: "Your Web Squad"))
-                    Text("We develop apps with respect for your privacy. No tracking shit.")
+                    Text("We develop apps with respect for your privacy. No tracking, ever.")
                         .font(.subheadline)
                         .foregroundStyle(Theme.ink)
                         .fixedSize(horizontal: false, vertical: true)

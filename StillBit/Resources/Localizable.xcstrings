@@ -2421,12 +2421,12 @@
         }
       }
     },
-    "We develop apps with respect for your privacy. No tracking shit.": {
+    "We develop apps with respect for your privacy. No tracking, ever.": {
       "localizations": {
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nous développons des apps qui respectent votre vie privée. Pas de pistage à la con."
+            "value": "Nous développons des apps qui respectent votre vie privée. Aucun pistage, jamais."
           }
         }
       }
