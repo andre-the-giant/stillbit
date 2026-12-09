@@ -152,10 +152,10 @@ Paste into *App Review Information › Notes*:
 > StillBit is a personal Screen Time blocker. It uses FamilyControls with individual authorization (`AuthorizationCenter.requestAuthorization(for: .individual)`), ManagedSettings to apply shields, DeviceActivity to start and stop schedules and daily limits, and a DeviceActivityReport extension for statistics. No data leaves the device. There is no account, no server, no analytics and no advertising.
 >
 > How to test:
-> 1. Open the app, go through the 3 onboarding screens and allow Screen Time access (Face ID or passcode).
+> 1. Open the app, go through the onboarding screens and allow Screen Time access (Face ID or passcode). The last screen (widget tracking) is optional: tap "Skip for now".
 > 2. In Lists, create a list and pick one or more apps (for example Safari).
 > 3. In Today, start a 15-minute focus session, then open the blocked app: StillBit's blocking screen appears.
-> 4. Purchases: Settings › StillBit › "Try the full version". "7-Day Trial" is a free non-consumable that starts the trial (Guideline 3.1.1). "StillBit for life" is the one-time unlock. Restore purchase is on the same screen.
+> 4. Purchases: in the Settings tab, tap the "Try the full version" card at the top. "Try everything free for 7 days" buys the free non-consumable "7-Day Trial", which starts the trial (Guideline 3.1.1). "Unlock for …" buys "StillBit for life", the one-time unlock. "Restore purchase" is on the same screen.
 >
 > The free version includes one list and focus sessions. Schedules, daily limits, strict mode and the widget's daily total need the trial or the unlock.
 
