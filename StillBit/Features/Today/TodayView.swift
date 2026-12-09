@@ -9,14 +9,12 @@ struct TodayView: View {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @Namespace private var focusSpace
 
-    /// How much of the next section peeks above the bottom edge, to hint that the screen scrolls.
-    private let peek: CGFloat = 28
-
     var body: some View {
         GeometryReader { geo in
             ScrollView {
                 VStack(alignment: .leading, spacing: Theme.Space.l) {
-                    // First screen: greeting at the top, the photo in the middle, Focus at the bottom.
+                    // First screen: greeting at the top, the photo in the middle, Focus pinned
+                    // just above the tab bar. The rest starts below the fold.
                     VStack(alignment: .leading, spacing: 0) {
                         greeting
                         if model.license.trialEndsSoon(at: model.now) {
@@ -33,7 +31,7 @@ struct TodayView: View {
                         .animation(Theme.Motion.animation(Theme.Motion.smooth, reduceMotion: reduceMotion),
                                    value: model.runningSession?.id)
                     }
-                    .frame(minHeight: max(geo.size.height - peek - Theme.Space.l, 0), alignment: .top)
+                    .frame(minHeight: max(geo.size.height - Theme.Space.m, 0), alignment: .top)
 
                     // Below the fold.
                     ActiveBlocksSection()
