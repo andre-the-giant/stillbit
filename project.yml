@@ -13,7 +13,7 @@ settings:
     DEVELOPMENT_TEAM: G3W725JXPX
     CODE_SIGN_STYLE: Automatic
     MARKETING_VERSION: "1.0"
-    CURRENT_PROJECT_VERSION: "3"
+    CURRENT_PROJECT_VERSION: "4"
     TARGETED_DEVICE_FAMILY: "1"
     LOCALIZATION_PREFERS_STRING_CATALOGS: YES
     SWIFT_EMIT_LOC_STRINGS: YES
@@ -75,6 +75,7 @@ targets:
           - group.com.yourwebsquad.stillbit
     settings:
       base:
+        TARGETED_DEVICE_FAMILY: "1"
         PRODUCT_BUNDLE_IDENTIFIER: com.yourwebsquad.stillbit
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
@@ -103,6 +104,7 @@ targets:
           NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).MonitorExtension
     settings:
       base:
+        TARGETED_DEVICE_FAMILY: "1"
         PRODUCT_BUNDLE_IDENTIFIER: com.yourwebsquad.stillbit.monitor
 
   StillBitShieldConfig:
@@ -131,6 +133,7 @@ targets:
           NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).ShieldConfigurationExtension
     settings:
       base:
+        TARGETED_DEVICE_FAMILY: "1"
         PRODUCT_BUNDLE_IDENTIFIER: com.yourwebsquad.stillbit.shield-config
 
   StillBitShieldAction:
@@ -157,6 +160,7 @@ targets:
           NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).ShieldActionExtension
     settings:
       base:
+        TARGETED_DEVICE_FAMILY: "1"
         PRODUCT_BUNDLE_IDENTIFIER: com.yourwebsquad.stillbit.shield-action
 
   StillBitReport:
@@ -184,6 +188,7 @@ targets:
           EXExtensionPointIdentifier: com.apple.deviceactivityui.report-extension
     settings:
       base:
+        TARGETED_DEVICE_FAMILY: "1"
         PRODUCT_BUNDLE_IDENTIFIER: com.yourwebsquad.stillbit.report
 
   StillBitWidget:
@@ -213,6 +218,7 @@ targets:
           NSExtensionPointIdentifier: com.apple.widgetkit-extension
     settings:
       base:
+        TARGETED_DEVICE_FAMILY: "1"
         PRODUCT_BUNDLE_IDENTIFIER: com.yourwebsquad.stillbit.widget
         ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME: WidgetBackground
 
