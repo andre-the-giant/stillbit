@@ -82,9 +82,29 @@ struct Backdrop: View {
 
 extension View {
     /// Places the view on the time-of-day photo, in dark appearance (white text on the photo).
-    func onBackdrop() -> some View {
-        background { Backdrop() }
-            .environment(\.colorScheme, .dark)
+    /// `textScrim` adds a darker fade over the upper part, for screens that are mostly text.
+    func onBackdrop(textScrim: Bool = false) -> some View {
+        background {
+            ZStack {
+                Backdrop()
+                if textScrim { TextScrim() }
+            }
+        }
+        .environment(\.colorScheme, .dark)
+    }
+}
+
+/// Extra dark fade where text sits (the backdrop already darkens the bottom).
+private struct TextScrim: View {
+    var body: some View {
+        LinearGradient(stops: [
+            .init(color: .black.opacity(0.5), location: 0),
+            .init(color: .black.opacity(0.4), location: 0.55),
+            .init(color: .black.opacity(0), location: 0.9),
+        ], startPoint: .top, endPoint: .bottom)
+        .ignoresSafeArea()
+        .allowsHitTesting(false)
+        .accessibilityHidden(true)
     }
 }
 

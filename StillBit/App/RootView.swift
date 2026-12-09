@@ -21,7 +21,7 @@ struct RootView: View {
                     .accessibilityLabel(Text("Checking Screen Time access"))
             case .permissionLost:
                 PermissionView(mode: .lost)
-                    .onBackdrop()
+                    .onBackdrop(textScrim: true)
                     .transition(.opacity)
             case .main:
                 MainView()

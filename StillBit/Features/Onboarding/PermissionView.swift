@@ -30,7 +30,7 @@ struct PermissionView: View {
                 .fixedSize(horizontal: false, vertical: true)
             Label("StillBit never sees which apps you use. iOS keeps that private.", systemImage: "eye.slash")
                 .font(.callout)
-                .foregroundStyle(Theme.inkTertiary)
+                .foregroundStyle(Theme.inkSecondary)
                 .fixedSize(horizontal: false, vertical: true)
 
             if refused || mode == .lost {

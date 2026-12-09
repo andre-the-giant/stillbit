@@ -29,7 +29,7 @@ struct OnboardingView: View {
                 insertion: .move(edge: .trailing).combined(with: .opacity),
                 removal: .move(edge: .leading).combined(with: .opacity)))
         }
-        .onBackdrop()
+        .onBackdrop(textScrim: true)
         .onAppear {
             // Resume at the right place if access was granted in an earlier launch.
             if model.authStatus == .approved && step == .permission { step = .tracking }
@@ -50,6 +50,7 @@ struct OnboardingPage<Content: View, Actions: View>: View {
         VStack(spacing: 0) {
             ScrollView {
                 VStack(alignment: .leading, spacing: Theme.Space.l) { content }
+                    .shadow(color: .black.opacity(0.35), radius: 4, y: 1)
                     .padding(.horizontal, Theme.Space.l)
                     .padding(.top, Theme.Space.xl)
                     .padding(.bottom, Theme.Space.l)
@@ -167,7 +168,7 @@ private struct TrackingStep: View {
                 .fixedSize(horizontal: false, vertical: true)
             Text("In the list, select every category.")
                 .font(.callout)
-                .foregroundStyle(Theme.inkTertiary)
+                .foregroundStyle(Theme.inkSecondary)
             if hasSelection {
                 Label("Selection saved", systemImage: "checkmark.circle.fill")
                     .font(.callout.weight(.semibold))

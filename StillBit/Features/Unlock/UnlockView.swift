@@ -43,13 +43,21 @@ struct UnlockView: View {
             .frame(maxWidth: .infinity)
         }
         .scrollBounceBehavior(.basedOnSize)
-        // Inside onBackdrop so the button gets the dark appearance (white icon); the dark disc
-        // keeps it visible over any photo.
+        // White icon and ring on a dark disc: visible over any photo.
         .overlay(alignment: .topTrailing) {
-            Button { dismiss() } label: { Label("Close", systemImage: "xmark") }
-                .buttonStyle(.stillRing)
-                .background(.black.opacity(0.4), in: .circle)
-                .padding(Theme.Space.m)
+            Button { dismiss() } label: {
+                Label("Close", systemImage: "xmark")
+                    .labelStyle(.iconOnly)
+                    .font(.body.weight(.semibold))
+                    .foregroundStyle(.white)
+                    .frame(width: 40, height: 40)
+                    .background(.black.opacity(0.5), in: .circle)
+                    .overlay(Circle().strokeBorder(.white.opacity(0.7), lineWidth: 1.5))
+                    .frame(width: 44, height: 44)
+                    .contentShape(.circle)
+            }
+            .buttonStyle(.plain)
+            .padding(Theme.Space.m)
         }
         .onBackdrop()
         .onChange(of: license.isUnlocked) { _, unlocked in if unlocked { dismiss() } }
