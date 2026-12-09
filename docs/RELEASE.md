@@ -28,7 +28,7 @@ In App Store Connect, the privacy policy URL (*App Information*) and the support
 - Platform iOS, name **StillBit: Screen Time Blocker**, primary language English (U.S.), bundle ID `com.yourwebsquad.stillbit`, SKU `stillbit`.
 - Add the **French (Canada)** localization, and **French (France)** too if you want to sell in France. The texts below work for both.
 - **Category:** Productivity. Secondary: Health & Fitness.
-- **Price:** Free. **Availability:** every country, or start with Canada.
+- **Price:** Free. **Availability:** every country except **China mainland**. China requires an ICP filing number, which needs a local company or partner; Hong Kong, Macau and Taiwan are fine.
 - **Age rating:** answer "None" everywhere. Result: 4+.
 - **App Privacy:** "Data Not Collected".
 - **In-app purchases:** create the two products listed in [README › App Store notes](../README.md#app-store-notes). For each one, add an English and a French display name, a short description and a review screenshot of the unlock screen.
