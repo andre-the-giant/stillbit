@@ -79,14 +79,31 @@ struct TodayView: View {
                     .lineSpacing(1)
                     .fixedSize(horizontal: false, vertical: true)
                 Text(quote.author)
-                    .font(.caption2)
-                    .foregroundStyle(Theme.inkTertiary)
+                    .font(.caption.weight(.medium))
+                    .foregroundStyle(Theme.inkSecondary)
                     .frame(maxWidth: .infinity, alignment: .trailing)
             }
             .frame(maxWidth: 420, alignment: .leading)
+            .shadow(color: .black.opacity(0.35), radius: 4, y: 1)
             .accessibilityElement(children: .combine)
         }
         .padding(.top, Theme.Space.xl)
+        .padding(.bottom, Theme.Space.s)
+        .background(alignment: .top) { headerScrim }
+    }
+
+    /// Subtle dark fade behind the greeting, date and quote, so they stay legible over bright photos.
+    private var headerScrim: some View {
+        LinearGradient(stops: [
+            .init(color: .black.opacity(0.45), location: 0),
+            .init(color: .black.opacity(0.30), location: 0.6),
+            .init(color: .black.opacity(0), location: 1),
+        ], startPoint: .top, endPoint: .bottom)
+        .padding(.horizontal, -Theme.Space.m)
+        .padding(.top, -160)
+        .padding(.bottom, -Theme.Space.xl)
+        .allowsHitTesting(false)
+        .accessibilityHidden(true)
     }
 
     private var greetingText: some View {
